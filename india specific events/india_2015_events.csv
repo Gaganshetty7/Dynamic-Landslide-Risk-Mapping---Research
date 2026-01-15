@@ -1,0 +1,221 @@
+OID,event_date,event_time,event_title,location_description,landslide_category,landslide_trigger,fatality_count,injury_count,latitude,longitude,country_name,country_code,admin_division_name
+-1,2015-08-28 01:45:00,02:00,"Mizoram, India","Mizoram, India",landslide,downpour,0.0,0.0,23.4495,92.81120000000001,India,IN,Mizoram
+-1,2015-07-11 00:00:00,,"Srinigar-Jammu Highway, Gangroo, Udhampur","Srinigar-Jammu Highway, Gangroo, Udhampur",landslide,continuous_rain,0.0,0.0,32.9262,75.1447,India,IN,Jammu and Kashmir
+-1,2015-03-15 00:00:00,,Poonch district,Poonch district,mudslide,rain,1.0,0.0,33.7732,74.1011,India,IN,Jammu and Kashmir
+-1,2015-06-27 23:00:00,23:00,"Old Monastery Road, Ghum","Old Monastery Road, Ghum",landslide,downpour,1.0,0.0,27.0076,88.251,India,IN,West Bengal
+-1,2015-09-05 00:00:00,,Bhojpur,Bhojpur,landslide,unknown,1.0,1.0,25.4551,84.5322,India,IN,Bihar
+-1,2015-04-16 01:26:39,unknown,Mebar Landslide,Along National Highway 22 near Mebar Village and above Barang Village,landslide,construction,,,31.49911602,78.22419099000001,India,IN,Himachal Pradesh
+-1,2015-03-21 00:00:00,,Chena Bhati in Karara,Chena Bhati in Karara,landslide,continuous_rain,0.0,0.0,33.1754,75.8103,India,IN,Jammu and Kashmir
+-1,2015-09-01 00:00:00,,Maligaon,Maligaon,rock_fall,rain,2.0,0.0,26.1868,91.6739,India,IN,Assam
+-1,2015-06-16 00:00:00,,Akonggre,Akonggre,rock_fall,downpour,1.0,0.0,25.5084,90.2191,India,IN,Meghalaya
+-1,2015-06-30 00:00:00,,Mahindra,Mahindra,landslide,downpour,3.0,0.0,25.4243,88.2746,India,IN,West Bengal
+-1,2015-12-20 09:00:00,09:00,sanjeevinagar area,sanjeevinagar area,landslide,unknown,4.0,0.0,10.8319,78.70749999999998,India,IN,Tamil Nadu
+-1,2015-08-08 00:00:00,,"Dharampur, Mandi district","Dharampur, Mandi district",landslide,downpour,3.0,0.0,31.8028,76.757,India,IN,Himachal Pradesh
+-1,2015-07-18 00:00:00,,Jheol village in Dharamsala subdivision,Jheol village in Dharamsala subdivision,landslide,monsoon,0.0,0.0,32.2239,76.32259999999998,India,IN,Himachal Pradesh
+-1,2015-03-23 00:00:00,,Uri,Uri,landslide,continuous_rain,0.0,0.0,34.0796,74.0357,India,IN,Jammu and Kashmir
+-1,2015-07-26 00:00:00,,Shimla,Shimla,landslide,continuous_rain,0.0,0.0,31.1003,77.1751,India,IN,Himachal Pradesh
+-1,2015-03-30 00:00:00,,Karewas sink,Charar-Sharief,landslide,continuous_rain,0.0,0.0,33.854839809999994,74.76317442999998,India,IN,Jammu and Kashmir
+-1,2015-07-19 00:00:00,,"Varunavat Mountain, Uttarkashi","Varunavat Mountain, Uttarkashi",landslide,continuous_rain,0.0,0.0,30.73,78.43779999999998,India,IN,Uttaranchal
+-1,2015-09-14 03:10:00,03:00,"Aizawl, Mizoram, India","Aizawl, Mizoram, India",landslide,downpour,0.0,0.0,23.7348,92.7187,India,IN,Mizoram
+-1,2015-09-07 00:00:00,,"Manjakuttai, Tamil Nadu, India","Manjakuttai, Tamil Nadu, India",landslide,unknown,2.0,0.0,11.81,78.2253,India,IN,Tamil Nadu
+-1,2015-09-01 00:00:00,,Amingaon,Amingaon,landslide,rain,2.0,0.0,26.49349035,91.72137514,India,IN,Assam
+-1,2015-03-15 00:00:00,,Doda-Bhaderwah highway,Doda-Bhaderwah highway,landslide,unknown,0.0,0.0,33.0977,75.5787,India,IN,Jammu and Kashmir
+-1,2015-08-15 00:00:00,,Lambagadh,Lambagadh,landslide,continuous_rain,0.0,0.0,30.6494,79.5269,India,IN,Uttaranchal
+-1,2015-03-30 00:00:00,,Three houses had sunk,Khansahib,landslide,continuous_rain,0.0,0.0,33.9344,74.65659999999998,India,IN,Jammu and Kashmir
+-1,2015-08-01 00:00:00,,Chandel,Chandel,landslide,unknown,0.0,0.0,24.3481,94.1146,India,IN,Manipur
+-1,2015-07-26 00:00:00,,"Klibi Patwar, Theog","Klibi Patwar, Theog",landslide,continuous_rain,3.0,2.0,31.1263,77.3525,India,IN,Himachal Pradesh
+-1,2015-08-01 06:30:00,06:00,Joumol of Chandel district,Joumol of Chandel district,landslide,continuous_rain,21.0,0.0,24.1077,94.0396,India,IN,Manipur
+-1,2015-06-21 00:00:00,00:00,"Ekvira Devi temple, Karla near Khandala","Ekvira Devi temple, Karla near Khandala",landslide,continuous_rain,0.0,0.0,18.7833,73.47029999999998,India,IN,Maharashtra
+-1,2015-04-26 00:00:00,,"Head Water Works, Kummaripalem, Vijayawada","Head Water Works, Kummaripalem, Vijayawada",landslide,unknown,0.0,0.0,16.5172,80.6024,India,IN,Andhra Pradesh
+-1,2015-08-20 18:00:00,18:00,between Phesama and Kuima in Nagaland,between Phesama and Kuima in Nagaland,landslide,continuous_rain,0.0,0.0,25.6263,94.10570000000001,India,IN,Nagaland
+-1,2015-03-10 04:00:00,04:00,"2 MW Sal-II hydropower project, on the outskirts of Chamba","2 MW Sal-II hydropower project, on the outskirts of Chamba",mudslide,downpour,0.0,0.0,32.5612,76.1238,India,IN,Himachal Pradesh
+-1,2015-08-27 00:00:00,,three graveyards within Aizawl,three graveyards within Aizawl,landslide,downpour,0.0,0.0,23.7269,92.7265,India,IN,Mizoram
+-1,2015-08-01 00:00:00,,"Wayang, Khengjoi","Wayang, Khengjoi",landslide,rain,0.0,0.0,23.9278,94.0906,India,IN,Manipur
+-1,2015-07-22 00:00:00,,Willong-Yangkhullen stretch,Willong-Yangkhullen stretch,landslide,continuous_rain,0.0,0.0,25.5007,93.9854,India,IN,Manipur
+-1,2015-08-01 00:00:00,,between Maku village and Kamjong sub division,between Maku village and Kamjong sub division,landslide,continuous_rain,,,24.9111,94.4759,India,IN,Manipur
+-1,2015-07-01 00:00:00,,Sukhiapokhari,Sukhiapokhari,landslide,downpour,1.0,0.0,26.9978,88.167,India,IN,West Bengal
+-1,2015-08-15 07:30:00,07:00,Adoshi Tunnel,Adoshi Tunnel,rock_fall,monsoon,0.0,3.0,18.7631,73.3471,India,IN,Maharashtra
+-1,2015-08-15 00:00:00,,Gagnani,Gagnani,landslide,continuous_rain,0.0,0.0,30.9111,78.68139999999998,India,IN,Uttaranchal
+-1,2015-11-07 00:00:00,,Nilgiri Mountain Rail's Mettupalayam-Kallar sectors,Nilgiri Mountain Rail's Mettupalayam-Kallar sectors,rock_fall,unknown,0.0,0.0,11.3237,76.9101,India,IN,Tamil Nadu
+-1,2015-07-01 00:00:00,,"Khahare Khola, Kurseong","Khahare Khola, Kurseong",landslide,downpour,0.0,0.0,26.8781,88.28069999999998,India,IN,West Bengal
+-1,2015-04-28 00:00:00,,"Vishnuprayag, Joshimath","Vishnuprayag, Joshimath",landslide,continuous_rain,0.0,0.0,30.5631,79.57649999999998,India,IN,Uttaranchal
+-1,2015-07-15 08:00:00,08:00,Type-IV Colony of Seppa in East Kameng,Type-IV Colony of Seppa in East Kameng,landslide,monsoon,3.0,0.0,27.36,93.03850000000001,India,IN,Arunachal Pradesh
+-1,2015-09-23 15:00:00,15:00,"Shillong, Meghalaya, India","Shillong, Meghalaya, India",landslide,downpour,2.0,1.0,25.583,91.893,India,IN,Meghalaya
+-1,2015-06-25 09:00:00,09:00,"NH-1A, 7km from Srinigar","NH-1A, 7km from Srinigar",mudslide,downpour,0.0,0.0,34.141,74.6568,India,IN,Jammu and Kashmir
+-1,2015-08-01 00:00:00,,Senam,Senam,landslide,continuous_rain,0.0,0.0,24.416,94.0984,India,IN,Manipur
+-1,2015-09-23 00:00:00,,Kamakhya Temple,Kamakhya Temple,landslide,continuous_rain,0.0,0.0,26.1666,91.7042,India,IN,Assam
+-1,2015-08-27 00:00:00,,the state highway which links the rest of the state to eastern Champhai district,the state highway which links the rest of the state to eastern Champhai district,landslide,downpour,0.0,0.0,23.6866,93.017,India,IN,Mizoram
+-1,2015-08-18 00:00:00,,Arunachal Pradesh,Arunachal Pradesh,landslide,unknown,1.0,0.0,28.1737,94.7596,India,IN,Arunachal Pradesh
+-1,2015-07-18 17:30:00,17:00,Kharganjuwa hill near Barki Lami pahar 30km from Daltonganj,Kharganjuwa hill near Barki Lami pahar 30km from Daltonganj,mudslide,continuous_rain,0.0,0.0,24.0406,84.06959999999998,India,IN,Jharkhand
+-1,2015-03-22 23:00:00,23:00,Jammu-Srinagar national highway,Jammu-Srinagar national highway,landslide,snowfall_snowmelt,0.0,0.0,33.3343,75.1969,India,IN,Jammu and Kashmir
+-1,2015-03-30 00:00:00,00:00,16 dead in Chadoora,Laden in Chadoora,landslide,continuous_rain,16.0,0.0,33.9445,74.799,India,IN,Jammu and Kashmir
+-1,2015-08-13 00:00:00,,IIT Campus in Mandi,IIT Campus in Mandi,landslide,unknown,0.0,0.0,31.7756,76.9876,India,IN,Himachal Pradesh
+-1,2015-07-26 00:00:00,,"Sirobagad, Rishikesh-Badrinath highway","Sirobagad, Rishikesh-Badrinath highway",landslide,continuous_rain,0.0,0.0,30.2411,78.90139999999998,India,IN,Uttaranchal
+-1,2015-09-14 01:30:00,01:00,"Aizawl, Mizoram, India","Aizawl, Mizoram, India",landslide,downpour,0.0,0.0,23.7313,92.7187,India,IN,Mizoram
+-1,2015-06-13 06:30:00,06:00,"Darjeeling Heritage Railway, Darjeeling","Darjeeling Heritage Railway, Darjeeling",landslide,downpour,0.0,0.0,27.0165,88.2476,India,IN,West Bengal
+-1,2015-08-19 00:00:00,,National Highway at Kuliang,National Highway at Kuliang,landslide,rain,0.0,0.0,25.0728,92.3636,India,IN,Meghalaya
+-1,2015-08-27 00:00:00,,"National Highway 54, at Kawnpui town","National Highway 54, at Kawnpui town",landslide,downpour,0.0,0.0,24.042,92.6724,India,IN,Mizoram
+-1,2015-07-21 00:00:00,,"Miru, Manali-Leh highway","Miru, Manali-Leh highway",landslide,continuous_rain,0.0,0.0,33.7403,77.75589999999998,India,IN,Jammu and Kashmir
+-1,2015-08-02 00:00:00,,Meluri Sub-Division in Phek District of Nagaland,Meluri Sub-Division in Phek District of Nagaland,landslide,continuous_rain,0.0,0.0,25.72,94.6219,India,IN,Nagaland
+-1,2015-06-17 00:00:00,,"National Highway 31A, Darjeeling Hills","National Highway 31A, Darjeeling Hills",landslide,downpour,0.0,0.0,27.0087,88.443,India,IN,West Bengal
+-1,2015-08-16 00:00:00,,Hawai,Hawai,landslide,continuous_rain,0.0,0.0,27.8835,96.9262,India,IN,Arunachal Pradesh
+-1,2015-08-11 00:00:00,,Gamraula near Bilaspur,Gamraula near Bilaspur,landslide,downpour,0.0,0.0,31.3237,76.7622,India,IN,Himachal Pradesh
+-1,2015-09-16 00:00:00,,"railway between Koraput and Rayagada in Odisha, India","railway between Koraput and Rayagada in Odisha, India",landslide,downpour,0.0,0.0,19.316,83.2414,India,IN,Orissa
+-1,2015-07-22 00:00:00,,"15 kms from Maram, National Highway-102/A (Maram Peren road)","15 kms from Maram, National Highway-102/A (Maram Peren road)",landslide,continuous_rain,0.0,0.0,25.4477,94.0489,India,IN,Manipur
+-1,2015-09-05 00:00:00,,Byrnihat,Byrnihat,landslide,unknown,0.0,0.0,26.048,91.8695,India,IN,Meghalaya
+-1,2015-08-01 00:00:00,,near S Lamphei Lamkhai and Sehlon village,near S Lamphei Lamkhai and Sehlon village,landslide,continuous_rain,0.0,0.0,23.9939,94.0573,India,IN,Manipur
+-1,2015-06-09 00:00:00,,"Itanagar, Arunachal Pradesh","Itanagar, Arunachal Pradesh",landslide,continuous_rain,2.0,2.0,27.0987,93.816,India,IN,Arunachal Pradesh
+-1,2015-07-10 00:00:00,,"Baliyanala, Nainithal","Baliyanala, Nainithal",landslide,continuous_rain,0.0,0.0,29.3908,79.4552,India,IN,Uttaranchal
+-1,2015-07-24 00:00:00,,Baltal,Baltal,landslide,continuous_rain,0.0,0.0,34.258,75.41889999999998,India,IN,Jammu and Kashmir
+-1,2015-06-22 00:00:00,,Mumbai-Pune Expressway near Khandala Tunnel,Mumbai-Pune Expressway near Khandala Tunnel,rock_fall,monsoon,0.0,0.0,18.7686,73.3678,India,IN,Maharashtra
+-1,2015-08-09 13:00:00,01:00,Houses damaged,Khwas tehsil of Rajouri district,landslide,downpour,0.0,0.0,33.29475374,74.56644559,India,IN,Jammu and Kashmir
+-1,2015-03-28 00:00:00,,Srinagar-Jammu national highway,Srinagar-Jammu national highway,landslide,downpour,0.0,0.0,33.0186,75.24049999999998,India,IN,Jammu and Kashmir
+-1,2015-06-29 00:00:00,,NH-55 at Merry Villa,NH-55 at Merry Villa,landslide,downpour,0.0,0.0,27.0161,88.2478,India,IN,West Bengal
+-1,2015-10-25 00:00:00,,highway blocked,Ramsoo area of Ramban district,landslide,downpour,0.0,0.0,33.33827658,75.19548806,India,IN,Jammu and Kashmir
+-1,2015-07-24 00:00:00,,Kempty Road near Kandikhal,Kempty Road near Kandikhal,landslide,continuous_rain,0.0,0.0,30.416,78.34149999999998,India,IN,Uttaranchal
+-1,2015-09-03 00:00:00,,Poonch,Poonch,landslide,unknown,1.0,1.0,33.6794,74.2525,India,IN,Jammu and Kashmir
+-1,2015-01-05 09:00:00,09:00,Hindon River in Ghaziabad,Hindon River in Ghaziabad,other,unknown,0.0,0.0,28.6363,77.3957,India,IN,Uttar Pradesh
+-1,2015-07-28 00:00:00,,Mount Abu,Mount Abu,landslide,continuous_rain,0.0,0.0,24.5938,72.7308,India,IN,Rajasthan
+-1,2015-12-29 00:00:00,,Hill collapses during construction,National Highway-21 near Rani-Ki-Bain,complex,construction,0.0,0.0,31.46626719,76.86927482,India,IN,Himachal Pradesh
+-1,2015-09-06 15:00:00,15:00,"Umling, Meghalaya 793102, India","Umling, Meghalaya 793102, India",landslide,unknown,0.0,0.0,25.9703,91.8584,India,IN,Meghalaya
+-1,2015-08-01 00:00:00,,between Moltuk to New Songjang village,between Moltuk to New Songjang village,landslide,continuous_rain,0.0,0.0,24.1419,94.1078,India,IN,Manipur
+-1,2015-03-30 00:00:00,,Karewas sink,Beerwah,landslide,continuous_rain,0.0,0.0,34.0096,74.59149999999998,India,IN,Jammu and Kashmir
+-1,2015-01-29 10:00:00,10:00,construction site in East Kidwai Nagar,construction site in East Kidwai Nagar,mudslide,unknown,1.0,3.0,28.5714,77.21349999999998,India,IN,Delhi
+-1,2015-06-19 00:00:00,,"amei to Kangpokpi via Imphal road, 0.5 km from Tamei, Tamenglang District","amei to Kangpokpi via Imphal road, 0.5 km from Tamei, Tamenglang District",landslide,monsoon,0.0,0.0,25.16,93.686,India,IN,Manipur
+-1,2015-07-26 00:00:00,,Kullu,Kullu,landslide,continuous_rain,0.0,0.0,31.9563,77.1135,India,IN,Himachal Pradesh
+-1,2015-03-23 00:00:00,,Shopian district,Shopian district,landslide,continuous_rain,0.0,0.0,33.7099,74.7959,India,IN,Jammu and Kashmir
+-1,2015-07-31 09:00:00,09:00,Phungyar road,Phungyar road,landslide,continuous_rain,0.0,0.0,24.819,94.3551,India,IN,Manipur
+-1,2015-07-24 00:00:00,,Pithoragarh,Pithoragarh,landslide,continuous_rain,0.0,0.0,29.5863,80.21859999999998,India,IN,Uttaranchal
+-1,2015-08-20 00:00:00,,Morha-Chuhara village in Billawar tehsil,Morha-Chuhara village in Billawar tehsil,landslide,unknown,0.0,0.0,32.6175,75.6157,India,IN,Jammu and Kashmir
+-1,2015-03-19 00:00:00,,Ratacherra,Ratacherra,landslide,rain,0.0,0.0,25.0318,92.4584,India,IN,Assam
+-1,2015-11-07 00:00:00,,Nilgiri Mountain Rail's Barliar-Coonoor sector,Nilgiri Mountain Rail's Barliar-Coonoor sector,rock_fall,unknown,0.0,0.0,11.3432,76.8285,India,IN,Tamil Nadu
+-1,2015-04-05 00:00:00,,"Wadpora, Budgam near Vidyala School","Wadpora, Budgam near Vidyala School",landslide,continuous_rain,0.0,0.0,33.9243,74.61629999999998,India,IN,Jammu and Kashmir
+-1,2015-07-19 15:00:00,15:00,"Adoshi Tunnel, Mumbai-Pune Expressway","Adoshi Tunnel, Mumbai-Pune Expressway",landslide,continuous_rain,3.0,4.0,18.7632,73.34699999999998,India,IN,Maharashtra
+-1,2015-08-26 00:00:00,,Phullen’s main road,Phullen’s main road,mudslide,continuous_rain,0.0,0.0,23.8447,93.0514,India,IN,Mizoram
+-1,2015-07-22 00:00:00,,Yangkhullen-Tamphung road till Nagaland border,Yangkhullen-Tamphung road till Nagaland border,landslide,continuous_rain,0.0,0.0,25.5098,93.8794,India,IN,Manipur
+-1,2015-03-15 00:00:00,,Bandibala,Bandibala,landslide,continuous_rain,0.0,0.0,34.0786,74.3836,India,IN,Jammu and Kashmir
+-1,2015-07-28 00:00:00,,Kedarnath Yatra,Kedarnath Yatra,landslide,continuous_rain,0.0,0.0,30.7204,79.0758,India,IN,Uttaranchal
+-1,2015-08-11 23:00:00,23:00,Himachal Pradesh School Education Board,Himachal Pradesh School Education Board,landslide,rain,0.0,0.0,32.1967,76.3194,India,IN,Himachal Pradesh
+-1,2015-07-12 00:00:00,,Between Batote and Ramban,Between Batote and Ramban,landslide,continuous_rain,0.0,0.0,33.2049,75.28449999999998,India,IN,Jammu and Kashmir
+-1,2015-07-01 00:00:00,,"Mahendra village, Thana Line, Tingling Garden village in Mirik","Mahendra village, Thana Line, Tingling Garden village in Mirik",landslide,downpour,42.0,0.0,26.8352,88.1881,India,IN,West Bengal
+-1,2015-07-09 00:00:00,,Kodaikanal-Palani Ghat Road,Kodaikanal-Palani Ghat Road,landslide,unknown,0.0,0.0,10.3448,77.56659999999998,India,IN,Tamil Nadu
+-1,2015-07-22 00:00:00,,22 kms to 30 kms between Sangkungmai and Willong,22 kms to 30 kms between Sangkungmai and Willong,landslide,continuous_rain,0.0,0.0,25.4538,93.9827,India,IN,Manipur
+-1,2015-03-15 18:00:00,18:00,Haari village of Poonch district,Haari village of Poonch district,mudslide,snowfall_snowmelt,1.0,0.0,33.6846,74.2453,India,IN,Jammu and Kashmir
+-1,2015-06-13 00:00:00,,"Ratacherra village along the NH-44 connecting to Barak Valley in Assam and Tripura, Meghalaya, Mizoramon","Ratacherra village along the NH-44 connecting to Barak Valley in Assam and Tripura, Meghalaya, Mizoramon",landslide,continuous_rain,4.0,2.0,25.463,92.2121,India,IN,Meghalaya
+-1,2015-05-24 00:00:00,,"Bop, Sikkim","Bop, Sikkim",landslide,unknown,0.0,0.0,27.6163,88.6586,India,IN,Sikkim
+-1,2015-08-19 00:00:00,,Tongseng,Tongseng,landslide,rain,0.0,0.0,25.1416,92.3807,India,IN,Meghalaya
+-1,2015-07-31 23:00:00,23:00,Naga Gate along the Ukhrul-Imphal route,Naga Gate along the Ukhrul-Imphal route,mudslide,continuous_rain,0.0,0.0,25.0634,94.3415,India,IN,Manipur
+-1,2015-08-01 00:00:00,,Ukhrul town Circular road from Rayotang to Viewland Zone II,Ukhrul town Circular road from Rayotang to Viewland Zone II,landslide,continuous_rain,0.0,0.0,25.1122,94.3591,India,IN,Manipur
+-1,2015-07-04 18:00:00,18:00,near Kalijhora,near Kalijhora,landslide,unknown,0.0,0.0,26.9282,88.45529999999998,India,IN,West Bengal
+-1,2015-07-21 00:00:00,,Kullan,Kullan,landslide,continuous_rain,0.0,0.0,34.2689,75.1495,India,IN,Jammu and Kashmir
+-1,2015-08-18 15:00:00,15:00,the Sikh shrine in Manikaran,the Sikh shrine in Manikaran,rock_fall,rain,8.0,10.0,32.0275,77.3446,India,IN,Himachal Pradesh
+-1,2015-04-07 00:00:00,,Khanpora,Khanpora,landslide,continuous_rain,0.0,1.0,34.2088,74.3279,India,IN,Jammu and Kashmir
+-1,2015-08-08 00:00:00,,Jammu-Srinagar National Highway at Kheri in Udhampur district,Jammu-Srinagar National Highway at Kheri in Udhampur district,landslide,downpour,0.0,0.0,32.9961,75.19939999999998,India,IN,Jammu and Kashmir
+-1,2015-07-22 00:00:00,,Lakhipur,Lakhipur,landslide,continuous_rain,5.0,0.0,24.7979,92.99740000000001,India,IN,Assam
+-1,2015-05-14 09:00:00,09:00,"Poshiana, 27 km point of road from Bafliaz","Poshiana, 27 km point of road from Bafliaz",landslide,downpour,0.0,0.0,33.6303,74.4838,India,IN,Jammu and Kashmir
+-1,2015-07-14 00:00:00,,Farangipete,Farangipete,landslide,continuous_rain,3.0,0.0,12.8747,74.95659999999998,India,IN,Karnataka
+-1,2015-06-18 22:00:00,22:00,Dhaktebhat in Dongri village of St Andre constituency,Dhaktebhat in Dongri village of St Andre constituency,landslide,continuous_rain,0.0,0.0,15.4465,73.927,India,IN,Goa
+-1,2015-08-01 15:15:00,15:00,Khandala tunnel,Khandala tunnel,rock_fall,continuous_rain,0.0,0.0,18.7687,73.3679,India,IN,Maharashtra
+-1,2015-06-30 00:00:00,,"Lava, Kalimpong","Lava, Kalimpong",landslide,downpour,1.0,0.0,27.0875,88.6556,India,IN,West Bengal
+-1,2015-07-21 00:00:00,,Rumtse along the Manali-Leh highwa,Rumtse along the Manali-Leh highwa,landslide,continuous_rain,0.0,0.0,33.616,77.76519999999998,India,IN,Jammu and Kashmir
+-1,2015-07-22 00:00:00,,NH-2 between Senapati and Mao,NH-2 between Senapati and Mao,landslide,continuous_rain,0.0,0.0,25.3908,94.0926,India,IN,Manipur
+-1,2015-08-01 00:00:00,,"Tuitung village, Khengjoi","Tuitung village, Khengjoi",landslide,rain,0.0,0.0,23.899,94.1434,India,IN,Manipur
+-1,2015-06-17 00:00:00,,"National Highway 31A, Darjeeling Hills","National Highway 31A, Darjeeling Hills",landslide,downpour,0.0,0.0,26.9974,88.43139999999998,India,IN,West Bengal
+-1,2015-07-24 00:00:00,,Kempty Road near Sia village,Kempty Road near Sia village,landslide,continuous_rain,0.0,0.0,30.4517,78.1443,India,IN,Uttaranchal
+-1,2015-04-30 00:00:00,,Rishikesh-Badrinath National Highway near Joshimath,Rishikesh-Badrinath National Highway near Joshimath,landslide,continuous_rain,0.0,0.0,30.5568,79.5541,India,IN,Uttaranchal
+-1,2015-09-16 00:00:00,,"Dumuriput, Odisha 764021, India","Dumuriput, Odisha 764021, India",landslide,downpour,0.0,0.0,18.7828,82.79349999999998,India,IN,Orissa
+-1,2015-12-19 00:00:00,,Thatichetlapalem,Thatichetlapalem,landslide,downpour,4.0,4.0,17.7345,83.28839999999998,India,IN,Andhra Pradesh
+-1,2015-07-07 23:00:00,23:00,Kurseong,Kurseong,landslide,continuous_rain,1.0,0.0,26.8826,88.2806,India,IN,West Bengal
+-1,2015-08-06 00:00:00,,Atlanta Point,Atlanta Point,other,downpour,0.0,0.0,11.6753,92.749,India,IN,Andaman and Nicobar Islands
+-1,2015-04-03 00:00:00,,"3km ahead of Palchan, Manali-Palchan","3km ahead of Palchan, Manali-Palchan",landslide,downpour,0.0,0.0,32.2934,77.1803,India,IN,Himachal Pradesh
+-1,2015-04-22 16:00:00,16:00,under the third and fourth Padil-Bajal under-bridge railway tracks,under the third and fourth Padil-Bajal under-bridge railway tracks,mudslide,downpour,0.0,0.0,12.8659,74.8852,India,IN,Karnataka
+-1,2015-11-14 00:00:00,,Padmavathy Nagar in West Velachery,Padmavathy Nagar in West Velachery,landslide,rain,0.0,0.0,12.9746,80.2119,India,IN,Tamil Nadu
+-1,2015-08-01 00:00:00,,Ukhrul NH 201-Jessami road,Ukhrul NH 201-Jessami road,landslide,continuous_rain,0.0,0.0,25.1941,94.4481,India,IN,Manipur
+-1,2015-09-06 07:10:00,07:00,"Ooty, India","Ooty, India",rock_fall,unknown,0.0,0.0,11.404,76.6952,India,IN,Tamil Nadu
+-1,2015-07-26 00:00:00,,Chamba,Chamba,landslide,continuous_rain,0.0,0.0,32.5606,76.12059999999998,India,IN,Himachal Pradesh
+-1,2015-02-05 00:00:00,,Kalsan village near Bagial Dhara,Kalsan village near Bagial Dhara,landslide,unknown,0.0,0.0,33.7453,74.1794,India,IN,Jammu and Kashmir
+-1,2015-07-07 00:00:00,,"NH-10, Sepi Jhora, Kalimpong","NH-10, Sepi Jhora, Kalimpong",landslide,continuous_rain,0.0,0.0,27.0816,88.4397,India,IN,West Bengal
+-1,2015-07-27 09:30:00,09:00,"near a hill at Puthuvacherry, in Peralassery in Kannur","near a hill at Puthuvacherry, in Peralassery in Kannur",mudslide,mining,2.0,0.0,11.8348,75.4856,India,IN,Kerala
+-1,2015-06-17 00:00:00,,"National Highway 31A, Darjeeling Hills","National Highway 31A, Darjeeling Hills",landslide,downpour,0.0,0.0,27.0257,88.43009999999998,India,IN,West Bengal
+-1,2015-03-02 00:00:00,,Magarkote,Magarkote,landslide,continuous_rain,0.0,0.0,33.3296,75.203,India,IN,Jammu and Kashmir
+-1,2015-08-01 00:00:00,,Gangotri highway,Gangotri highway,rock_fall,continuous_rain,0.0,1.0,31.0358,78.85779999999998,India,IN,Uttaranchal
+-1,2015-08-19 15:00:00,15:00,Phesama,Phesama,landslide,continuous_rain,0.0,0.0,25.6278,94.1051,India,IN,Nagaland
+-1,2015-02-26 00:00:00,,Ramsu,Ramsu,landslide,unknown,2.0,2.0,33.3376,75.1922,India,IN,Jammu and Kashmir
+-1,2015-07-12 00:00:00,,Seri in Ramban along Jammu-Srinagar National Highway,Seri in Ramban along Jammu-Srinagar National Highway,landslide,continuous_rain,1.0,0.0,33.2504,75.2102,India,IN,Jammu and Kashmir
+-1,2015-08-01 00:00:00,,between Chalong and Paraolon,between Chalong and Paraolon,landslide,continuous_rain,0.0,0.0,24.1988,94.1016,India,IN,Manipur
+-1,2015-08-11 00:00:00,,Tousem,Tousem,landslide,continuous_rain,0.0,0.0,25.1019,93.3729,India,IN,Manipur
+-1,2015-03-28 18:00:00,18:00,Chontinar village of central Kashmir Budgam district,Chontinar village of central Kashmir Budgam district,landslide,downpour,0.0,0.0,33.9548314,74.79428355999998,India,IN,Jammu and Kashmir
+-1,2015-08-22 04:30:00,04:00,Shimla-Kalka National Highway near Shoghi,Shimla-Kalka National Highway near Shoghi,landslide,downpour,0.0,0.0,31.0365,77.1213,India,IN,Himachal Pradesh
+-1,2015-07-19 15:00:00,15:00,Sandrathi village of Munsiyari block of Pithoragarh district,Sandrathi village of Munsiyari block of Pithoragarh district,rock_fall,monsoon,1.0,0.0,30.0705,80.2364,India,IN,Uttaranchal
+-1,2015-08-26 00:00:00,,Sailam village,Sailam village,landslide,continuous_rain,1.0,0.0,23.3572,92.7878,India,IN,Mizoram
+-1,2015-07-08 00:00:00,00:00,"Yedakumeri, Bengaluru-Mangaluru train","Yedakumeri, Bengaluru-Mangaluru train",landslide,rain,0.0,0.0,12.9455,75.7797,India,IN,Karnataka
+-1,2015-07-26 00:00:00,,Mandi,Mandi,landslide,continuous_rain,0.0,0.0,31.7085,76.92969999999998,India,IN,Himachal Pradesh
+-1,2015-08-11 00:00:00,,Khoupum,Khoupum,landslide,continuous_rain,0.0,0.0,24.7016,93.5291,India,IN,Manipur
+-1,2015-07-31 18:00:00,18:00,Chohla village of Kajlot panchayat,Chohla village of Kajlot panchayat,debris_flow,continuous_rain,0.0,0.0,32.2241,76.3374,India,IN,Himachal Pradesh
+-1,2015-12-24 10:00:00,10:00,New Friends Colony,New Friends Colony,landslide,construction,1.0,5.0,28.5746,77.2791,India,IN,Delhi
+-1,2015-08-05 12:10:00,12:00,"Shantinagar, Ponda","Shantinagar, Ponda",landslide,mining,0.0,0.0,15.3956,74.0113,India,IN,Goa
+-1,2015-07-11 00:00:00,,Badrinath Highway near Mulygoan in Tihri,Badrinath Highway near Mulygoan in Tihri,landslide,continuous_rain,0.0,0.0,30.3799,78.48619999999998,India,IN,Uttaranchal
+-1,2015-09-15 18:00:00,18:00,railway tracks between Dumriput and Damanjodi,railway tracks between Dumriput and Damanjodi,rock_fall,downpour,0.0,0.0,18.7734,82.8555,India,IN,Orissa
+-1,2015-08-01 00:00:00,,between Bongyang and Lokchao along the Imphal-Moreh highway,between Bongyang and Lokchao along the Imphal-Moreh highway,landslide,continuous_rain,0.0,0.0,24.4072,94.0644,India,IN,Manipur
+-1,2015-07-11 00:00:00,,Sirobagad area of Rudraprayag,Sirobagad area of Rudraprayag,landslide,continuous_rain,0.0,0.0,30.241,78.9,India,IN,Uttaranchal
+-1,2015-07-25 09:00:00,09:00,"Dispur : According to report, a huge hillock slipped into the house after heavy rain where Dinesh Bodo along with his wife and daughter lived in. Thi*",,landslide,continuous_rain,2.0,0.0,26.1062,91.8717,India,IN,Assam
+-1,2015-07-01 00:00:00,,8 mile in Kalimpong,8 mile in Kalimpong,landslide,downpour,0.0,0.0,27.0678,88.456,India,IN,West Bengal
+-1,2015-07-01 00:00:00,,Kurseong,Kurseong,landslide,downpour,0.0,0.0,26.8811,88.2779,India,IN,West Bengal
+-1,2015-07-27 00:00:00,,"Batote-Kishtwar highway, Kishtwar stretch","Batote-Kishtwar highway, Kishtwar stretch",landslide,downpour,0.0,0.0,33.2706,75.7702,India,IN,Jammu and Kashmir
+-1,2015-03-15 00:00:00,,Hajibal,Hajibal,landslide,continuous_rain,0.0,0.0,34.0968,74.41169999999998,India,IN,Jammu and Kashmir
+-1,2015-07-06 00:00:00,,"Mall Rd, Nainital","Mall Rd, Nainital",landslide,downpour,0.0,0.0,29.393,79.4525,India,IN,Uttaranchal
+-1,2015-06-21 00:00:00,,Satpuli-Kanskhet Road in Pauri Garhwal district,Satpuli-Kanskhet Road in Pauri Garhwal district,landslide,rain,0.0,0.0,30.0261,78.62779999999998,India,IN,Uttaranchal
+-1,2015-07-24 00:00:00,,Tamenglong Ward No-IV,Tamenglong Ward No-IV,mudslide,monsoon,0.0,0.0,24.9818,93.5142,India,IN,Manipur
+-1,2015-08-01 00:00:00,,"Holenjang, Chandel district","Holenjang, Chandel district",landslide,continuous_rain,0.0,0.0,24.004,93.9815,India,IN,Manipur
+-1,2015-07-13 00:00:00,,"Phase-III, Sector 5, New Shimla","Phase-III, Sector 5, New Shimla",mudslide,continuous_rain,0.0,0.0,31.0851,77.1665,India,IN,Himachal Pradesh
+-1,2015-03-15 18:00:00,18:00,House collapses in landslide,"Sonrigund Malangpora, Pulwama",landslide,continuous_rain,1.0,1.0,33.8911,74.9781,India,IN,Jammu and Kashmir
+-1,2015-08-12 09:00:00,09:00,Dharamsala-Kangra state highway,Dharamsala-Kangra state highway,landslide,monsoon,0.0,0.0,32.1764,76.3075,India,IN,Himachal Pradesh
+-1,2015-10-31 00:00:00,,Arthanareeswarar Temple,Arthanareeswarar Temple,landslide,downpour,0.0,0.0,11.374,77.8987,India,IN,Tamil Nadu
+-1,2015-06-30 23:00:00,23:00,"Limbu Dhura, Tingling","Limbu Dhura, Tingling",landslide,downpour,19.0,0.0,26.8843,88.18349999999998,India,IN,West Bengal
+-1,2015-09-21 00:00:00,,Jivdani Temple,Jivdani Temple,landslide,downpour,1.0,0.0,19.4662,72.8276,India,IN,Maharashtra
+-1,2015-06-16 06:15:00,06:00,"Nakham Bazaar, Tura, Meghalaya","Nakham Bazaar, Tura, Meghalaya",landslide,downpour,4.0,0.0,25.5114,90.215,India,IN,Meghalaya
+-1,2015-08-06 00:00:00,,the cave shrine located in Trikuta Hills of Reasi district,the cave shrine located in Trikuta Hills of Reasi district,landslide,unknown,0.0,4.0,33.1078,74.77559999999998,India,IN,Jammu and Kashmir
+-1,2015-08-20 23:00:00,23:00,Morha Kalana of panchyat Dhannuparole in Tehsil Ramkot,Morha Kalana of panchyat Dhannuparole in Tehsil Ramkot,landslide,unknown,0.0,0.0,32.6173,75.26399999999998,India,IN,Jammu and Kashmir
+-1,2015-03-15 23:00:00,23:00,Kheri,Kheri,landslide,snowfall_snowmelt,0.0,0.0,33.0809,75.2966,India,IN,Jammu and Kashmir
+-1,2015-08-18 09:00:00,09:00,Tura Civil Hospital,Tura Civil Hospital,landslide,continuous_rain,0.0,0.0,25.5145,90.2023,India,IN,Meghalaya
+-1,2015-05-30 00:00:00,,Zojila Pass,Zojila Pass,landslide,rain,0.0,0.0,34.2607,75.44459999999998,India,IN,Jammu and Kashmir
+-1,2015-02-19 23:00:00,23:00,"Hailākāndi : Two labourers died while another was injured in a landslide in Assam's Hailakandi district, the police said today.",,landslide,mining,2.0,1.0,24.6108,92.562,India,IN,Assam
+-1,2015-04-03 00:00:00,,Diwalkund in Dessa belt of Doda district,Diwalkund in Dessa belt of Doda district,landslide,continuous_rain,4.0,0.0,33.1445,75.54689999999998,India,IN,Jammu and Kashmir
+-1,2015-08-01 00:00:00,,between Tengnoupal-Sita junction and Tengnoupal Power Sub-Station,between Tengnoupal-Sita junction and Tengnoupal Power Sub-Station,landslide,continuous_rain,0.0,0.0,24.4265,94.1913,India,IN,Manipur
+-1,2015-04-03 15:00:00,15:00,Nambilnar,Nambilnar,landslide,continuous_rain,0.0,0.0,34.0978,74.4016,India,IN,Jammu and Kashmir
+-1,2015-08-15 00:00:00,,Yamnotri highway,Yamnotri highway,landslide,continuous_rain,0.0,0.0,30.9085,78.32989999999998,India,IN,Uttaranchal
+-1,2015-06-12 11:15:00,11:00,"Gilbert Hill, Andheri West, Mumbai","Gilbert Hill, Andheri West, Mumbai",landslide,downpour,0.0,2.0,19.1209,72.84059999999998,India,IN,Maharashtra
+-1,2015-03-05 00:00:00,,Srinagar-Muzaffarabad road near Dankhan area in Baramulla,Srinagar-Muzaffarabad road near Dankhan area in Baramulla,landslide,continuous_rain,0.0,0.0,34.2092,74.321,India,IN,Jammu and Kashmir
+-1,2015-06-22 06:15:00,06:00,Village Mohechiwadi under Karjat taluka of Raigad district,Village Mohechiwadi under Karjat taluka of Raigad district,landslide,continuous_rain,5.0,0.0,19.029,73.311,India,IN,Maharashtra
+-1,2015-06-25 00:00:00,,5 km from Kedarnath Temple,5 km from Kedarnath Temple,landslide,downpour,0.0,0.0,30.6838,79.0479,India,IN,Uttaranchal
+-1,2015-06-22 03:30:00,03:00,Dabhol village of Maharashtra's Ratnagiri district,Dabhol village of Maharashtra's Ratnagiri district,landslide,downpour,12.0,0.0,17.586100000000002,73.1742,India,IN,Maharashtra
+-1,2015-03-05 00:00:00,,Sanasar area of district Ramban,Sanasar area of district Ramban,landslide,unknown,0.0,0.0,33.1213,75.2449,India,IN,Jammu and Kashmir
+-1,2015-08-01 00:00:00,,Imphal-Ukhrul road,Imphal-Ukhrul road,landslide,continuous_rain,0.0,0.0,24.954,94.2156,India,IN,Manipur
+-1,2015-12-07 00:00:00,,Hanogi,Hanogi,rock_fall,unknown,0.0,0.0,31.6817,77.1209,India,IN,Himachal Pradesh
+-1,2015-10-31 00:00:00,,Arthanareeswarar Temple,Arthanareeswarar Temple,landslide,downpour,0.0,0.0,11.3742,77.899,India,IN,Tamil Nadu
+-1,2015-08-09 00:00:00,,NH 88,NH 88,rock_fall,rain,0.0,0.0,31.6916,76.5102,India,IN,Himachal Pradesh
+-1,2015-08-12 00:00:00,,Phesama village,Phesama village,mudslide,continuous_rain,0.0,0.0,25.6237,94.1136,India,IN,Nagaland
+-1,2015-08-07 03:30:00,03:00,Adoshi tunnel,Adoshi tunnel,rock_fall,continuous_rain,0.0,0.0,18.7631,73.34699999999998,India,IN,Maharashtra
+-1,2015-08-22 09:00:00,09:00,Natonal Highway in Jorabat area,Natonal Highway in Jorabat area,landslide,continuous_rain,0.0,0.0,26.1028,91.8806,India,IN,Assam
+-1,2015-10-02 00:00:00,,"Simhagiri Colony, Azeemabad, Pedagantyada, Visakhapatnam, Andhra Pradesh, India","Simhagiri Colony, Azeemabad, Pedagantyada, Visakhapatnam, Andhra Pradesh, India",landslide,downpour,2.0,0.0,17.6874,83.19929999999998,India,IN,Andhra Pradesh
+-1,2015-04-03 00:00:00,,"Reshi Mohalla, Tangmarg","Reshi Mohalla, Tangmarg",landslide,continuous_rain,0.0,0.0,34.0604,74.42029999999998,India,IN,Jammu and Kashmir
+-1,2015-06-25 00:00:00,,Srinigar-Ladakh highway,Srinigar-Ladakh highway,landslide,downpour,0.0,0.0,34.6056,76.0539,India,IN,Jammu and Kashmir
+-1,2015-06-24 00:00:00,,"New Land (""""New Colony"""")","New Land (""""New Colony"""")",landslide,continuous_rain,0.0,0.0,26.0319,94.5466,India,IN,Nagaland
+-1,2015-08-11 00:00:00,,Nungba,Nungba,landslide,continuous_rain,0.0,0.0,24.7459,93.4251,India,IN,Manipur
+-1,2015-07-25 00:00:00,,Vasco,Vasco,landslide,downpour,0.0,0.0,15.3904,73.8182,India,IN,Goa
+-1,2015-04-03 00:00:00,,"landslide, falling tree crushed 4","Upper Uri town, Baramulla district",landslide,continuous_rain,2.0,2.0,34.08230448,74.03099027999998,India,IN,Jammu and Kashmir
+-1,2015-07-13 23:00:00,23:00,"Spiti Valley, Himachal Pradesh","Spiti Valley, Himachal Pradesh",landslide,continuous_rain,1.0,0.0,32.2473,78.037,India,IN,Himachal Pradesh
+-1,2015-03-31 00:00:00,,Joshimath-Mallari road,Joshimath-Mallari road,landslide,construction,4.0,0.0,30.6145,79.81019999999998,India,IN,Uttaranchal
+-1,2015-07-24 00:00:00,,Kempty Road near Kempty Falls,Kempty Road near Kempty Falls,landslide,continuous_rain,0.0,0.0,30.4528,78.1045,India,IN,Uttaranchal
+-1,2015-08-15 00:00:00,,Malla,Malla,landslide,continuous_rain,0.0,0.0,30.7864,78.616,India,IN,Uttaranchal
+-1,2015-02-14 00:00:00,,Kailashpur hill,Kailashpur hill,landslide,mining,1.0,2.0,26.1468,91.6469,India,IN,Assam
+-1,2015-08-19 09:00:00,09:00,NH-62 at Sibbari,NH-62 at Sibbari,landslide,continuous_rain,0.0,0.0,25.2193,90.5549,India,IN,Meghalaya
+-1,2015-04-08 00:00:00,,Keran,Keran,landslide,continuous_rain,0.0,3.0,34.6609,73.9593,India,IN,Jammu and Kashmir
+-1,2015-12-07 00:00:00,,Upper Kodaikanal Road,Upper Kodaikanal Road,landslide,rain,0.0,0.0,10.2288,77.47669999999998,India,IN,Tamil Nadu
+-1,2015-08-19 00:00:00,,National Highway 44,National Highway 44,landslide,rain,0.0,0.0,25.2568,92.3825,India,IN,Meghalaya
+-1,2015-07-10 00:00:00,,Pahalgam,Pahalgam,landslide,continuous_rain,2.0,0.0,34.0404,75.3156,India,IN,Jammu and Kashmir
+-1,2015-08-19 00:00:00,,Zunheboto district,Zunheboto district,landslide,continuous_rain,0.0,0.0,26.0214,94.5224,India,IN,Nagaland
+-1,2015-04-02 00:00:00,,Frasthar,Frasthar,landslide,continuous_rain,0.0,0.0,34.1587,74.47249999999998,India,IN,Jammu and Kashmir
+-1,2015-07-19 00:00:00,,Talakebail in Vajralli gram panchayat in Yellapur,Talakebail in Vajralli gram panchayat in Yellapur,landslide,continuous_rain,0.0,0.0,14.8937,74.5828,India,IN,Karnataka
+-1,2015-03-15 00:00:00,,Shirpora,Shirpora,landslide,continuous_rain,0.0,0.0,34.1327,74.55939999999998,India,IN,Jammu and Kashmir
+-1,2015-06-19 00:00:00,,"Muanna locality, Mizoram","Muanna locality, Mizoram",landslide,rain,0.0,0.0,23.7131,92.7362,India,IN,Mizoram

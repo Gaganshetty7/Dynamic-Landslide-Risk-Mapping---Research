@@ -1,0 +1,81 @@
+OID,event_date,event_time,event_title,location_description,landslide_category,landslide_trigger,fatality_count,injury_count,latitude,longitude,country_name,country_code,admin_division_name
+-1,2012-08-17 00:00:00,,"Idukki-Kattappana Rd, kerala (Mid-point of rd)","Idukki-Kattappana Rd, kerala (Mid-point of rd)",landslide,downpour,,,9.8232,77.1498,India,IN,Kerala
+-1,2012-06-13 00:00:00,,"NH44, Malidhor area,  Baleswar","NH44, Malidhor area,  Baleswar",landslide,downpour,,,25.0951,92.3567,India,IN,Meghalaya
+-1,2012-08-17 00:00:00,,"Pullupara, Perunanthanam, kerala","Pullupara, Perunanthanam, kerala",landslide,downpour,,,9.5527,76.9299,India,IN,Kerala
+-1,2012-09-04 09:00:00,09:00," Varai, Maharashtra"," Varai, Maharashtra",landslide,downpour,,,19.6241,72.9084,India,IN,Maharashtra
+-1,2012-12-11 00:00:00,,"Kashimir Valley, Jammu and kashmir","Kashimir Valley, Jammu and kashmir",mudslide,rain,,,32.9522,75.1533,India,IN,Jammu and Kashmir
+-1,2012-07-05 00:00:00,,"Dhalli, Himachal Pradesh","Dhalli, Himachal Pradesh",landslide,downpour,,,31.1066,77.209,India,IN,Himachal Pradesh
+-1,2012-06-06 00:00:00,,"Dibang, Arunachal Pradesh","Dibang, Arunachal Pradesh",landslide,downpour,,,29.2409,95.9761,India,IN,Arunachal Pradesh
+-1,2012-08-17 00:00:00,,"Chonamala, Periyamata, Vellampatta","Chonamala, Periyamata, Vellampatta",landslide,downpour,,,9.7285,76.80299999999998,India,IN,Kerala
+-1,2012-09-16 00:00:00,,"Namchi to Phongla, Namchi to Melli ,Namchi to Sumbuk","Namchi to Phongla, Namchi to Melli ,Namchi to Sumbuk",landslide,downpour,,,27.1675,88.3651,India,IN,Sikkim
+-1,2012-07-19 00:00:00,,Tindharia railway maintenance shed,Tindharia railway maintenance shed,landslide,monsoon,0.0,0.0,26.8546,88.3373,India,IN,West Bengal
+-1,2012-06-25 00:00:00,,"Tirap , Arunachal Pradesh","Tirap , Arunachal Pradesh",landslide,downpour,,,27.174,95.8011,India,IN,Arunachal Pradesh
+-1,2012-08-20 00:00:00,,"Reasi, kashmir","Reasi, kashmir",landslide,downpour,1.0,,33.0829,74.83329999999998,India,IN,Jammu and Kashmir
+-1,2012-02-19 07:00:00,07:00,"Khooni Nullah on the Srinagar-Jammu Highway, Ramban District","Khooni Nullah on the Srinagar-Jammu Highway, Ramban District",complex,unknown,6.0,,33.2361,75.2441,India,IN,Jammu and Kashmir
+-1,2012-08-21 00:00:00,,"Barnoi, Bandipora, Kashmir","Barnoi, Bandipora, Kashmir",landslide,downpour,,,34.6113,74.9499,India,IN,Jammu and Kashmir
+-1,2012-08-18 00:00:00,,Kullu-Manali-Rohtang,Kullu-Manali-Rohtang,landslide,downpour,,,32.1797,77.19469999999998,India,IN,Himachal Pradesh
+-1,2012-03-04 00:00:00,,Tamei constituency in Tamenlong district,Tamei constituency in Tamenlong district,landslide,unknown,0.0,,25.1604,93.6795,India,IN,Manipur
+-1,2012-09-15 00:00:00,,"Dhar-Udhampur rd, Moda Dadda, Udhampur","Dhar-Udhampur rd, Moda Dadda, Udhampur",landslide,downpour,,,32.9295,75.14319999999998,India,IN,Jammu and Kashmir
+-1,2012-06-07 00:00:00,,"Nathang Maong, Sikkim","Nathang Maong, Sikkim",landslide,downpour,7.0,,27.7565,88.632,India,IN,Sikkim
+-1,2012-04-08 00:00:00,,"Endulin Nallah, Mayodia, 17-camp, 83-camp","Endulin Nallah, Mayodia, 17-camp, 83-camp",landslide,downpour,0.0,,28.4659,95.86000000000001,India,IN,Arunachal Pradesh
+-1,2012-06-03 00:00:00,,"between Haflong and  Bagetar, Assam","between Haflong and  Bagetar, Assam",landslide,downpour,,,25.1775,93.0123,India,IN,Assam
+-1,2012-09-01 04:30:00,04:00,"Toyota Showroom, Goa, India","Toyota Showroom, Goa, India",landslide,downpour,,,15.3826,73.9239,India,IN,Goa
+-1,2012-11-11 00:00:00,,"Dapchhuah, Mamit, Mizoram","Dapchhuah, Mamit, Mizoram",landslide,downpour,4.0,,23.7705,92.5217,India,IN,Mizoram
+-1,2012-09-17 00:00:00,,"Srinagar-Jammu Hwy, between Sheeri and Banihal,  Jammu and Kashmir(midpoint)","Srinagar-Jammu Hwy, between Sheeri and Banihal,  Jammu and Kashmir(midpoint)",landslide,downpour,,,33.9639,74.9597,India,IN,Jammu and Kashmir
+-1,2012-06-03 00:00:00,,"between Maibang and Daotohaja, Assam","between Maibang and Daotohaja, Assam",landslide,downpour,,,25.3056,93.1265,India,IN,Assam
+-1,2012-04-16 00:00:00,,"Gandoh, Doda district, Jammu ","Gandoh, Doda district, Jammu ",landslide,unknown,1.0,,33.1467,75.5488,India,IN,Jammu and Kashmir
+-1,2012-09-19 00:00:00,, Arunachal Pradesh , Arunachal Pradesh ,landslide,downpour,,,27.8458,95.2253,India,IN,Arunachal Pradesh
+-1,2012-07-05 00:00:00,,"Tuting, Upper Siang , Arunachal Pradesh","Tuting, Upper Siang , Arunachal Pradesh",landslide,downpour,,,28.9986,94.8885,India,IN,Arunachal Pradesh
+-1,2012-08-22 00:00:00,,"Jammu-Sringar Hwy, between Sri and Ramban, kerala","Jammu-Sringar Hwy, between Sri and Ramban, kerala",landslide,downpour,,,33.2412,75.2382,India,IN,Jammu and Kashmir
+-1,2012-09-19 00:00:00,,"North Skkimm Hwy between, Chungthang and Mangan, North Skimm (9 landslides)","North Skkimm Hwy between, Chungthang and Mangan, North Skimm (9 landslides)",landslide,downpour,20.0,,27.8385,88.55599999999998,India,IN,Sikkim
+-1,2012-06-25 18:00:00,18:00,"Sonaighuli area near Kahilipara, Guwahati City, Assam","Sonaighuli area near Kahilipara, Guwahati City, Assam",landslide,downpour,1.0,,26.1049,91.7369,India,IN,Assam
+-1,2012-06-10 00:00:00,,"Imphal-Jiribam section of NH-37 , Manipur","Imphal-Jiribam section of NH-37 , Manipur",landslide,downpour,,,24.8142,93.5444,India,IN,Manipur
+-1,2012-08-24 00:00:00,,"Solan, Himachal Pradesh,","Solan, Himachal Pradesh,",landslide,downpour,,,30.9044,77.0969,India,IN,Himachal Pradesh
+-1,2012-03-04 08:00:00,08:00,"Pithoragarh district, Uttarakhand","Pithoragarh district, Uttarakhand",landslide,unknown,2.0,,29.5798,80.2123,India,IN,Uttaranchal
+-1,2012-10-22 09:00:00,09:00,"(between Burliar and Kallar) Nilgiris, Tamil Nadu,","(between Burliar and Kallar) Nilgiris, Tamil Nadu,",landslide,rain,,,10.077,76.322,India,IN,Kerala
+-1,2012-08-05 23:30:00,23:00,Kempty falls,Kempty falls,rock_fall,unknown,0.0,0.0,30.4876,78.0366,India,IN,Uttaranchal
+-1,2012-08-29 00:00:00,,"Poonch, Kashmir","Poonch, Kashmir",landslide,downpour,,,33.775,74.0934,India,IN,Jammu and Kashmir
+-1,2012-06-13 00:00:00,,"NH44, Kuliang","NH44, Kuliang",landslide,downpour,,,25.5498,92.0757,India,IN,Meghalaya
+-1,2012-04-24 00:00:00,,"Srinagar-Jammu Highway, Ramban, jammu","Srinagar-Jammu Highway, Ramban, jammu",landslide,downpour,,,33.2413,75.2381,India,IN,Jammu and Kashmir
+-1,2012-06-07 04:30:00,04:00,"Rolep, South Sikkim( Mapping to Rhenock 12 miles from Rolep)","Rolep, South Sikkim( Mapping to Rhenock 12 miles from Rolep)",landslide,rain,7.0,,27.1748,88.64579999999998,India,IN,Sikkim
+-1,2012-08-24 00:00:00,,"Sirmaur, Himachal Pradesh,","Sirmaur, Himachal Pradesh,",landslide,downpour,,,30.7395,77.2847,India,IN,Himachal Pradesh
+-1,2012-06-03 00:00:00,,"lachen, Sikkim","lachen, Sikkim",landslide,downpour,,,27.7167,88.55769999999998,India,IN,Sikkim
+-1,2012-02-22 00:00:00,,"Ramban district, Srinagar-Jammu Highway (Khooni Nallah, Higni and Panthal)","Ramban district, Srinagar-Jammu Highway (Khooni Nallah, Higni and Panthal)",landslide,downpour,0.0,,33.241,75.23399999999998,India,IN,Jammu and Kashmir
+-1,2012-09-16 00:00:00,,"Manali-Leh hwy, Kullu","Manali-Leh hwy, Kullu",landslide,downpour,,,33.303,77.8876,India,IN,Jammu and Kashmir
+-1,2012-08-17 15:30:00,15:00,"Ernakulam, Kerala (Monsoon)","Ernakulam, Kerala (Monsoon)",landslide,downpour,4.0,,10.0604,76.635,India,IN,Kerala
+-1,2012-09-03 00:00:00,,"Chembur, Mumbai, Maharashtra","Chembur, Mumbai, Maharashtra",landslide,downpour,,,19.0397,72.90699999999998,India,IN,Maharashtra
+-1,2012-01-12 22:00:00,22:00,"Shatani Nallah, Ramban District","Shatani Nallah, Ramban District",landslide,downpour,0.0,,33.2407,75.2373,India,IN,Jammu and Kashmir
+-1,2012-06-14 04:00:00,04:00,"Tathangchen, Gangtok, Sikkim ","Tathangchen, Gangtok, Sikkim ",landslide,downpour,,,27.339,88.60649999999998,India,IN,Sikkim
+-1,2012-07-05 00:00:00,,"Badrinath Rd,  Rishikesh, Uttarakhand","Badrinath Rd,  Rishikesh, Uttarakhand",landslide,downpour,1.0,,30.1281,78.3221,India,IN,Uttaranchal
+-1,2012-09-14 00:00:00,,"Bageshwar, Uttarakhand","Bageshwar, Uttarakhand",landslide,downpour,9.0,,29.841,79.7758,India,IN,Uttaranchal
+-1,2012-05-30 00:00:00,,Jawaharlal Nehru Marg,Jawaharlal Nehru Marg,landslide,downpour,,,26.876,75.8101,India,IN,Rajasthan
+-1,2012-08-24 00:00:00,,"Kangra,  Himachal Pradesh","Kangra,  Himachal Pradesh",landslide,downpour,,,32.1002,76.2699,India,IN,Himachal Pradesh
+-1,2012-08-24 00:00:00,,"Mandi, Himachal Pradesh,","Mandi, Himachal Pradesh,",landslide,downpour,,,31.709,76.9312,India,IN,Himachal Pradesh
+-1,2012-06-02 00:00:00,,"Guwahati, Assam","Guwahati, Assam",landslide,downpour,,,26.1475,91.7356,India,IN,Assam
+-1,2012-06-25 00:00:00,,"Khonsa, Arunachal Pradesh","Khonsa, Arunachal Pradesh",landslide,downpour,,,26.9986,95.4993,India,IN,Arunachal Pradesh
+-1,2012-08-17 00:00:00,,"Palomala, Thaland","Palomala, Thaland",landslide,downpour,,,9.7268,76.80809999999998,India,IN,Kerala
+-1,2012-09-19 00:00:00,," Chungthang and Pegong. Houses, between Rangma and Chungthang "," Chungthang and Pegong. Houses, between Rangma and Chungthang ",landslide,downpour,,,27.6558,88.605,India,IN,Sikkim
+-1,2012-08-14 00:00:00,,"Uttarkashi, Uttarakhand,","Uttarkashi, Uttarakhand,",landslide,downpour,,,30.7362,78.44,India,IN,Uttaranchal
+-1,2012-08-17 00:00:00,,"Kadavoor, Erakulam, Kerala","Kadavoor, Erakulam, Kerala",landslide,downpour,6.0,,10.0011,76.7416,India,IN,Kerala
+-1,2012-08-17 00:00:00,,"(Thalanadu - Teekoy hwy), Erattupetta, Kottayam (Thalanadu - Teekoy hwy)","(Thalanadu - Teekoy hwy), Erattupetta, Kottayam (Thalanadu - Teekoy hwy)",landslide,downpour,,,9.6991,76.8168,India,IN,Kerala
+-1,2012-06-02 00:00:00,,"Arunachal Pradesh, Dibang,","Arunachal Pradesh, Dibang,",landslide,downpour,,,28.8254,96.1517,India,IN,Arunachal Pradesh
+-1,2012-02-15 00:00:00,,Surjan village in Bani mountainous belt in Kathua district (,Surjan village in Bani mountainous belt in Kathua district (,landslide,downpour,0.0,,32.3682,75.5227,India,IN,Jammu and Kashmir
+-1,2012-08-17 00:00:00,,"Gangotri-Rishikesh hwy, Uttarakhand (mid-point of road -exact location unknown)","Gangotri-Rishikesh hwy, Uttarakhand (mid-point of road -exact location unknown)",landslide,downpour,,,30.6179,78.3233,India,IN,Uttaranchal
+-1,2012-07-07 00:00:00,,"Ladakh, Leh","Ladakh, Leh",landslide,downpour,,,34.0123,77.9988,India,IN,Jammu and Kashmir
+-1,2012-08-18 00:00:00,,"Kaza, Himachal Pradesh","Kaza, Himachal Pradesh",landslide,downpour,,,32.2278,78.071,India,IN,Himachal Pradesh
+-1,2012-01-13 08:00:00,08:00,"Banihal, Srinagar-Jammu highway","Banihal, Srinagar-Jammu highway",landslide,downpour,0.0,,33.4209,75.20449999999998,India,IN,Jammu and Kashmir
+-1,2012-07-22 00:00:00,,"Pulloorampara, Kerala","Pulloorampara, Kerala",landslide,downpour,,,11.405,76.0376,India,IN,Kerala
+-1,2012-08-17 00:00:00,,"Chamoli, Uttarakhand","Chamoli, Uttarakhand",landslide,downpour,4.0,,30.6594,79.5605,India,IN,Uttaranchal
+-1,2012-09-14 08:00:00,08:00,"Rudraprayag, Uttarakhand","Rudraprayag, Uttarakhand",landslide,downpour,19.0,,30.2853,78.9829,India,IN,Uttaranchal
+-1,2012-02-16 00:00:00,,"Tawari bridge, Chamba district of Himachal Pradesh","Tawari bridge, Chamba district of Himachal Pradesh",landslide,downpour,2.0,,32.5655,76.12009999999998,India,IN,Himachal Pradesh
+-1,2012-09-18 00:00:00,,"Jatog and Kaithlighat railway stations, Kaithleeghat, Himachal Pradesh","Jatog and Kaithlighat railway stations, Kaithleeghat, Himachal Pradesh",landslide,downpour,,,31.0226,77.1029,India,IN,Himachal Pradesh
+-1,2012-02-04 00:00:00,,"Jawahar Tunnel-Patnitop stretch in Ramban district, Jammu-Srinagar highway","Jawahar Tunnel-Patnitop stretch in Ramban district, Jammu-Srinagar highway",landslide,downpour,0.0,,33.2424,75.2381,India,IN,Jammu and Kashmir
+-1,2012-06-03 00:00:00,," between Harangajao and Mailongdisa, Assa,"," between Harangajao and Mailongdisa, Assa,",landslide,downpour,,,25.1175,92.8573,India,IN,Assam
+-1,2012-08-17 16:00:00,16:00,"Paingottoor, kerala, ","Paingottoor, kerala, ",landslide,downpour,2.0,,10.007,76.71049999999998,India,IN,Kerala
+-1,2012-06-20 00:00:00,,"Lalunggaon, Guwahati,  Assam","Lalunggaon, Guwahati,  Assam",landslide,downpour,,,26.149,91.7351,India,IN,Assam
+-1,2012-06-20 17:45:00,18:00,"Hwy 123, Badnera, Maharashtra,","Hwy 123, Badnera, Maharashtra,",landslide,downpour,3.0,,20.855,77.7274,India,IN,Maharashtra
+-1,2012-06-22 00:00:00,,Lalunggaon near Gorchuk area,Lalunggaon near Gorchuk area,landslide,downpour,3.0,,26.1226,91.7162,India,IN,Assam
+-1,2012-10-21 09:00:00,09:00,(Rail track between Kallar and Burliar)Tamil Nadu,(Rail track between Kallar and Burliar)Tamil Nadu,landslide,rain,,,11.338,76.8806,India,IN,Tamil Nadu
+-1,2012-03-19 23:00:00,23:00,"Gurez, Kashmir","Gurez, Kashmir",rock_fall,rain,1.0,,34.6507,74.73619999999998,India,IN,Jammu and Kashmir
+-1,2012-06-08 00:00:00,,450 civilians stranded,"Khardung la Pass, Leh district",landslide,downpour,,,34.27950832,77.59998914,India,IN,Jammu and Kashmir
+-1,2012-09-14 00:00:00,,"Takdah, West Bengal","Takdah, West Bengal",landslide,downpour,,,27.0377,88.36029999999998,India,IN,West Bengal

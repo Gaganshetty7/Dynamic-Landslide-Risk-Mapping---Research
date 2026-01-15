@@ -1,0 +1,76 @@
+###############################################################################
+# LARGE DATASETS & DERIVED GEOSPATIAL OUTPUTS (NOT FOR GIT)
+###############################################################################
+# Raw and processed geospatial rasters (GeoTIFF), NetCDF rainfall data,
+# and large intermediate grids generated during experiments.
+data/Rainfall_Data _dailyhourly_from_IMD_0.25_grid/
+data/ILSM (GeoTIFF) data files/
+all_outputs/
+outputs/
+
+# Explicitly ignore common large geospatial formats anywhere
+*.tif
+*.tiff
+*.nc
+*.hdf
+*.h5
+*.grd
+*.asc
+
+###############################################################################
+# MODEL / ANALYSIS OUTPUT ARTIFACTS
+###############################################################################
+# Validation outputs, plots, CSV summaries, and reports that can be regenerated
+performance_analysis/
+static_comparison/
+QGIS Output/
+
+###############################################################################
+# NOTEBOOK & INTERACTIVE ENVIRONMENT ARTIFACTS
+###############################################################################
+# Jupyter auto-generated checkpoint files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+###############################################################################
+# PYTHON CACHE & BYTECODE
+###############################################################################
+__pycache__/
+*.pyc
+*.pyo
+
+###############################################################################
+# LOGS, TEMPORARY FILES, AND RUNTIME ARTIFACTS
+###############################################################################
+*.log
+*.tmp
+*.temp
+*.swp
+
+###############################################################################
+# OS / IDE / EDITOR FILES
+###############################################################################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+###############################################################################
+# WHAT IS INTENTIONALLY TRACKED
+###############################################################################
+# - Python scripts (*.py)
+# - Jupyter notebooks (*.ipynb)
+# - Configuration and style files (*.yml, *.yaml, *.qml)
+# - Documentation (*.md, *.txt)
+# - Small CSV metadata tables (e.g., landslide catalogs, event lists)
+###############################################################################
+
+###############################################################################
+# PYTHON / CONDA VIRTUAL ENVIRONMENTS (LOCAL ONLY)
+###############################################################################
+# Local Conda or virtual environments must never be committed
+env/
+venv/
+.venv/
+conda-env/
+.env/

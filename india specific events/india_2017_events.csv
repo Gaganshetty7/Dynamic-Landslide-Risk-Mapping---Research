@@ -1,0 +1,225 @@
+OID,event_date,event_time,event_title,location_description,landslide_category,landslide_trigger,fatality_count,injury_count,latitude,longitude,country_name,country_code,admin_division_name
+-1,2017-06-17 00:00:00,,Fatal landslide in Umiam,"Umiam, Ribhoi, Meghalaya",landslide,continuous_rain,3.0,0.0,25.67836832,91.9234343,India,IN,Meghalaya
+-1,2017-04-06 00:00:00,,Landslide on NH-34 at Dharashu,"Dharashu, Uttarkashi, Uttarakhand, India",landslide,downpour,0.0,0.0,30.61461423,78.3157525,India,IN,Uttaranchal
+-1,2017-06-21 00:00:00,,Work site landslide in Odisha,Jharbeda village in Karanjia block,riverbank_collapse,construction,2.0,2.0,21.556137,85.70071224999998,India,IN,Orissa
+-1,2017-03-22 10:00:00,10:00,JCB Helper Dies in Sainj Landslide,"Sainj, Kullu, Himachal Pradesh",landslide,construction,1.0,,31.77315744,77.30471356999999,India,IN,Himachal Pradesh
+-1,2017-07-09 00:00:00,,Landslide on NH-2 between Sinam and Laijang,"Jakhama, Kohima, Nagaland",landslide,continuous_rain,0.0,0.0,25.632035700000003,94.10065403,India,IN,Nagaland
+-1,2017-01-26 00:00:00,unknown,"Nachlana, Jammu Srinagar Highway Cut Off by Landslides","NH-1A, Nachlana, Banihal, Ramban, Jammu & Kashmir, 182145",landslide,rain,0.0,0.0,33.36011691,75.17291043999998,India,IN,Jammu and Kashmir
+-1,2017-02-03 19:00:00,19:00,Digdol Landslide Blocks NH-44,"NH-1A, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,unknown,0.0,0.0,33.30044087,75.18163117,India,IN,Jammu and Kashmir
+-1,2017-04-16 00:00:00,,Multiple rockfalls along Batote-Doda Road,"Batote-Doda Road, Doda, Jammu & Kashmir, India",rock_fall,rain,0.0,0.0,33.1292173,75.44618905999998,India,IN,Jammu and Kashmir
+-1,2017-09-30 00:00:00,,"Landslide Damages House in P.R. Hill, Kohima","P.R. Hill, Kohima, Nagaland 797005, India.",landslide,downpour,0.0,,25.658708,94.098536,India,IN,Nagaland
+-1,2017-06-02 00:00:00,,Landslide in Kohima,"The road that connects civil secretariat and medical college site towards BSF camp at Nhachüko, Kohima",landslide,continuous_rain,0.0,0.0,25.67061161,94.11844319,India,IN,Nagaland
+-1,2017-06-01 00:00:00,,"Landslide in Mizoram, off of Aizawl","Hunthar Area, NH 54, off of Aizawl",landslide,tropical_cyclone,0.0,0.0,23.73941422,92.71505961,India,IN,Mizoram
+-1,2017-01-26 00:00:00,unknown,Chandigarh-Shimla Highway Landslide Crushes Car near Jabli,"NH-22, Kasauli Sub-District, Solan, Himachal Pradesh, 173209",rock_fall,downpour,0.0,3.0,30.8754355,77.00009328999998,India,IN,Himachal Pradesh
+-1,2017-07-10 00:00:00,,"Cars crushed by deadly landslide on Chongey road, Sikkim",East Sikkim,rock_fall,unknown,0.0,0.0,27.360364,88.65191399999999,India,IN,Sikkim
+-1,2017-10-13 15:00:00,15:00,Kakkayam Landslide,"Kakkayam Rd, Kakkayam, Kerala 673615, India.",landslide,unknown,0.0,0.0,11.547393,75.891248,India,IN,Kerala
+-1,2017-06-05 20:00:00,20:00,Landslide near Zojila,"Zojila area, between Sonarmarg and Meenmarg",landslide,rain,0.0,0.0,34.27703802,75.46743477999999,India,IN,Jammu and Kashmir
+-1,2017-02-02 09:00:00,09:00,NH-44 Landslide at Mehad,"NH-1A, Mehad, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,unknown,0.0,0.0,33.2216593,75.26926793,India,IN,Jammu and Kashmir
+-1,2017-07-11 00:00:00,,Fatal landslide in Bangpani,"Bangpani (??), Pithoragarh, Uttarakhand",landslide,continuous_rain,1.0,0.0,29.83416882,80.26894533,India,IN,Uttaranchal
+-1,2017-10-03 00:00:00,,"Landslide at Plot no. 9 of Singadikunta, Road No. 10 in Banjara Hill","Road Number 10, Singada Kunta, Banjara Hills, Hyderabad, Telangana 500034, India",landslide,rain,2.0,,17.414895,78.43375799999998,India,IN,Telangana
+-1,2017-02-27 00:00:00,unknown,Landslides Along 300-km Jammu-Srinagar Highway,"NH-1A, Banihal, Ramban, Jammu & Kashmir, 182145",landslide,snowfall_snowmelt,0.0,0.0,33.371973139999994,75.19440188999998,India,IN,Jammu and Kashmir
+-1,2017-07-06 20:00:00,08:00,"Landslide obstructs road, breaks water pipe","Alubari, Darjeeling, West Bengal, India",landslide,continuous_rain,0.0,0.0,27.02149311,88.25902123,India,IN,West Bengal
+-1,2017-07-12 00:00:00,,Landslide in Doda,"Doda, Jammu and Kashmir, India",landslide,unknown,1.0,0.0,33.144018,75.54563999999998,India,IN,Jammu and Kashmir
+-1,2017-06-11 00:00:00,,"Landslide in Kumta, India, kills three",On a road in the town of Kumta,landslide,rain,3.0,7.0,14.42827957,74.41606625,India,IN,Karnataka
+-1,2017-06-21 22:00:00,22:00,Landslides is Anantang district,,landslide,downpour,,,33.63251807,75.23162005999998,India,IN,Jammu and Kashmir
+-1,2017-04-07 00:00:00,,Landslide in Rajwar,"Rajwar, Handwara, Kupwara, Jammu & Kashmir, India",landslide,rain,0.0,0.0,34.40393623,74.26149296,India,IN,Jammu and Kashmir
+-1,2017-07-09 00:00:00,,Mudslides in Borum and Nyorch,"Naharlagun Sub-District, Papum Pare, Arunachal Pradesh",mudslide,continuous_rain,0.0,0.0,27.14163897,93.66495709,India,IN,Arunachal Pradesh
+-1,2017-01-26 00:00:00,unknown,"Seri, Multiple Landslides Block Jammu Srinagar Highway","NH-1A, Seri, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,rain,,,33.24788762,75.21401709,India,IN,Jammu and Kashmir
+-1,2017-07-02 00:00:00,,Landslide temporarily strands travelers near Langza,"Langza, Lahaul and Spiti, Himachal Pradesh, India",landslide,rain,0.0,0.0,32.26186432,78.0685005,India,IN,Himachal Pradesh
+-1,2017-04-15 15:00:00,15:00,Landslide blocks road at Drabshalla,"Drabshalla, Lass, Jammu & Kashmir, India",landslide,rain,0.0,0.0,33.17598419,75.81088889,India,IN,Jammu and Kashmir
+-1,2017-04-07 02:00:00,02:00,Landslide in Gagribal,"Gagribal, Srinagar, Jammu & Kashmir",landslide,continuous_rain,0.0,1.0,34.08325186,74.84254061,India,IN,Jammu and Kashmir
+-1,2017-07-10 00:00:00,,Fatal landslide in Narayanpur,"Narayanpur, Lakhimpur, Assam, 784164",landslide,continuous_rain,2.0,0.0,26.95147008,93.86686394,India,IN,Assam
+-1,2017-04-12 06:00:00,06:00,Fatal rockfal at Samroli,"Samroli, Udhampur Sub-District, Udhampur, Jammu & Kashmir, India",rock_fall,rain,1.0,0.0,32.99132221,75.19427899,India,IN,Jammu and Kashmir
+-1,2017-04-17 00:00:00,unknown,Landslide at Ramsu on NH-44,"NH-44, Ramsu (Ramsoo), Ramban District, Jammu & Kashmir, India",landslide,rain,0.0,0.0,33.3191592,75.19329838,India,IN,Jammu and Kashmir
+-1,2017-06-26 00:00:00,,Landslide blocks NH-2 between Pherzawl and Bukpi,"NH-2, Pherzawl District, Manipur State, India",landslide,downpour,0.0,0.0,24.21988831,93.20266204,India,IN,Manipur
+-1,2017-04-25 00:00:00,,Significant landslide blocks road near Drabshalla,"Drabshalla, Kishtwar, Jammu & Kashmir",landslide,rain,0.0,0.0,33.17191499,75.81074366,India,IN,Jammu and Kashmir
+-1,2017-02-26 00:00:00,unknown,Doda-Kishtwar Highway Cuts Kishtwar off from Drabshala Belt,"NH-1B, Kishtwar, Jammu & Kashmir, 182204",landslide,snowfall_snowmelt,0.0,0.0,33.25646771,75.77361313,India,IN,Jammu and Kashmir
+-1,2017-05-26 17:00:00,17:00,Retaining wall collapse in Nongpoh,"St Paul's Secondary School, Nongpoh",landslide,rain,0.0,3.0,25.907233,91.881892,India,IN,Meghalaya
+-1,2017-03-25 00:00:00,unknown,Barnari Sigdi Landslide,"Barnari Sigdi area, Tehsil Mughalmaidan, Kishtwar, Jammu & Kashmir",landslide,other,2.0,0.0,33.40307977,75.68061125,India,IN,Jammu and Kashmir
+-1,2017-01-06 00:00:00,unknown,Kashapat Road Landslide in Ranpur,"Rampur, Shimla, Himachal Pradesh, India",rock_fall,construction,4.0,0.0,31.0563269,77.13685017999998,India,IN,Himachal Pradesh
+-1,2017-06-12 09:00:00,09:00,Landslide on Southern Railway,"Along track betweek Jokatte and Padil stations, near Mangaluru",landslide,rain,0.0,0.0,13.90074546,74.66018578,India,IN,Karnataka
+-1,2017-04-06 00:00:00,,Landslide blocks NH-34 at Bharoghati,"Bharoghati, Uttarkashi, Uttarakhand, India",landslide,downpour,0.0,0.0,31.01260519,78.88449525,India,IN,Uttaranchal
+-1,2017-03-30 00:00:00,unknown,NH-37 Landslide in the Tamenglong District,"NH-37, between T. Laijang and K. Sinam villages, Tamenglong district, Manipur, 795008",landslide,downpour,0.0,0.0,24.79591421,93.72386429,India,IN,Manipur
+-1,2017-02-25 05:00:00,05:00,"Batote-Doda-Kishtwar Highway Closed Due to Landslides, Shooting Stones","NH-1B, Kishtwar, Jammu & Kashmir, 182204",rock_fall,rain,0.0,0.0,33.17580726,75.81055668,India,IN,Jammu and Kashmir
+-1,2017-08-22 00:00:00,,Chandigarh-Shimla National Highway Landslide,"Dhalli Tunnel, Dhalli Shimla, Himachal Pradesh 171006 India",landslide,unknown,0.0,3.0,31.102451,77.20458599999998,India,IN,Himachal Pradesh
+-1,2017-07-01 22:00:00,22:00,Landslide along Wokha-Merapani road,"Wokha Sadar Sub-District, Wokha, Nagaland",landslide,downpour,0.0,0.0,26.1445447,94.24416766,India,IN,Nagaland
+-1,2017-05-20 00:00:00,,Landslide in Chanoli district,"Rishikesh-Badrinath highway, near Vishnuprayag, between Joshimath and Badrinath",landslide,unknown,0.0,0.0,30.56504675,79.56163207999998,India,IN,Uttaranchal
+-1,2017-02-03 18:00:00,18:00,Salem-Yercaud Ghat Road Landslide on Hairpin Bend,"SH-188, Yercaud, Salem, Tamil Nadu, 636601",landslide,construction,1.0,0.0,11.78127207,78.19387994999998,India,IN,Tamil Nadu
+-1,2017-06-12 09:00:00,09:00,Landslide on tracks near Mangaluru,"Near Mangaluru, on Southern Railway between Padil and Jokatte Stations",landslide,rain,,,12.89674168,74.85970453,India,IN,Karnataka
+-1,2017-09-19 00:00:00,11:00,Highway Collapse into Kallarkutty dam reservoir,"NH185 Kallarkutty, Kerala 685562 India.",riverbank_collapse,downpour,0.0,0.0,9.980976,77.000961,India,IN,Kerala
+-1,2017-06-03 20:00:00,20:00,Landslide in Tripura,Vidyamohan Chowdhury Para (???) of remote Dhalai district,landslide,continuous_rain,3.0,1.0,23.86469956,91.8949662,India,IN,Tripura
+-1,2017-07-09 00:00:00,,"Landslide near Civil Secretariat, Itanagar","Civil Secretariat, Itanagar, Arunachal Pradesh, India",landslide,continuous_rain,0.0,0.0,27.092916,93.61882043,India,IN,Arunachal Pradesh
+-1,2017-04-05 00:00:00,,Fatal landslide in Bonda,"Bonda, Guwahati, Assam, India",landslide,continuous_rain,2.0,0.0,26.16066111,91.85294885,India,IN,Assam
+-1,2017-07-01 00:00:00,,Landslide blocks road,"Bhalukpong, West Kameng, Arunachal Pradesh",landslide,continuous_rain,0.0,0.0,27.01145644,92.64204045,India,IN,Arunachal Pradesh
+-1,2017-06-17 00:00:00,,Fatal landslide in Mawjrong,"Khatarshnong Laitkroh, East Khasi Hills, Meghalaya",landslide,continuous_rain,1.0,2.0,25.43807422,91.79904872,India,IN,Meghalaya
+-1,2017-07-08 00:00:00,,Landslides along Lamlang River,"Ukhrul Central, Ukhrul, Manipur",landslide,continuous_rain,0.0,0.0,25.06466676,94.27420555,India,IN,Manipur
+-1,2017-04-17 23:00:00,23:00,Landslide in Sainj valley,"Sainj, Kullu, Himachal Pradesh, India",landslide,construction,0.0,0.0,31.76419233,77.29184098,India,IN,Himachal Pradesh
+-1,2017-04-30 00:00:00,,Landslides along Gramphu-Kaza road,"Lahul, Lahul & Spiti, Himachal Pradesh, India",landslide,snowfall_snowmelt,0.0,0.0,32.3071683,77.60234008,India,IN,Himachal Pradesh
+-1,2017-10-22 00:00:00,,Khuzama Mudslide,"about 1 km from the AH2 national highway which runs through the center of Khuzama, Mewoboke Colony, Khuzama, Nagaland 797005, India",mudslide,continuous_rain,,,25.533595,94.133345,India,IN,Manipur
+-1,2017-06-27 00:00:00,,Landslide cuts off NH 2,"NH 2, Manipur State, India",landslide,downpour,0.0,0.0,24.30415689,93.18182448,India,IN,Manipur
+-1,2017-06-19 04:00:00,04:00,Landslide in Chimpu,,landslide,unknown,1.0,,27.06992579,93.6146564,India,IN,Arunachal Pradesh
+-1,2017-07-03 00:00:00,,Fatal landslide in Chandrapur,"Chandrapur, Kamrup Metropolitan, Assam",landslide,continuous_rain,1.0,0.0,26.22247247,91.92053028,India,IN,Assam
+-1,2017-04-06 00:00:00,,Landslide in Sirakhong,"Sirakhong, Ukhrul Central, Ukhrul, Manipur State, India",landslide,unknown,0.0,0.0,25.08303063,94.23757741,India,IN,Manipur
+-1,2017-06-30 12:00:00,12:00,Landslide hits path to Vaishno Devi shrine,"Himtoki Route, Jammu and Kashmir",landslide,rain,1.0,8.0,33.013463689999995,74.93530188999999,India,IN,Jammu and Kashmir
+-1,2017-06-05 00:00:00,,"Kalikhola, Kankpokpi Mudslide","SL Veng Road, Kangpokpi, Sadar Hills West, Senapati, Manipur, 795129",mudslide,flooding,0.0,0.0,25.14429782,93.97198129,India,IN,Manipur
+-1,2017-03-13 09:00:00,09:00,Kondapur Commercial Complex Construction Mudslide,"Hyderabad, Rangareddy, Telangana",mudslide,construction,2.0,0.0,17.46562972,78.35650523999999,India,IN,Telangana
+-1,2017-06-05 15:00:00,15:00,Landslide in Construction site in Pangappara,"Pangappara, near Thiruvananthapuram",landslide,construction,4.0,1.0,8.55866825,76.89785918,India,IN,Kerala
+-1,2017-05-15 00:00:00,,Landslide in Gadag,"Gadag, Karnataka",landslide,rain,,,15.41602484,75.61670443,India,IN,Karnataka
+-1,2017-06-21 00:00:00,,Landslides in Jammu and Kashmir - Panthiyal,Panthiyal village area,landslide,rain,0.0,0.0,32.62803,75.37122999999998,India,IN,Jammu and Kashmir
+-1,2017-06-17 00:00:00,,Landslide damages Aizawl-Champhai Road,"Aizawl-Champhai road, Champhai, Mizoram State, India",landslide,continuous_rain,0.0,0.0,23.65637182,93.02746602,India,IN,Mizoram
+-1,2017-07-09 00:00:00,,Landslide blocks road near Thanlon,"Thanlon, Churachandpur, Manipur",landslide,continuous_rain,0.0,0.0,24.27173018,93.28039349,India,IN,Manipur
+-1,2017-09-21 00:00:00,,Landslide near Khongjaron on Tamenglong-Khongsang Road,"near the Khongjaron Khunthak village, Tamei Road, Manipur, India",landslide,continuous_rain,,,24.938948,93.49683700000001,India,IN,Manipur
+-1,2017-02-19 00:00:00,unknown,"Srinagar-Jammu National Highway Landslides at Digdol, Penthal, Batery Cheshna, and Ramsu","NH-1A, Banihal, Ramban, Jammu & Kashmir, 182145",landslide,rain,0.0,0.0,33.336892,75.19165534999999,India,IN,Jammu and Kashmir
+-1,2017-09-03 00:00:00,,Gangotri Highway Landslide near Matli,"NH34 Matli, Uttarakhand 249193 India",landslide,unknown,,,30.739231,78.373963,India,IN,Uttaranchal
+-1,2017-03-24 02:00:00,02:00,Coonoor-Mettupalayam Road Landslip Caused by Broken Pipeline,"Coonoor-Mettupalayam Road, near Kurumbapadi, 10-12 km from Coonoor, Tamil Nadu, India",landslide,leaking_pipe,0.0,0.0,11.339753,76.869056,India,IN,Tamil Nadu
+-1,2017-04-08 00:00:00,,Landslide blocks NH-44 at Panthiyal,"Jammu Udhampur Road, Udhampur Sub-District, Udhampur, Jammu & Kashmir, 182121",landslide,continuous_rain,0.0,0.0,32.95544044,74.96483289999999,India,IN,Jammu and Kashmir
+-1,2017-06-04 00:00:00,,"Flood, Landslide in Assam",Dima Hasao district,landslide,continuous_rain,,,25.15246863,92.94670614,India,IN,Assam
+-1,2017-12-24 19:08:08,,"Kondbal, Ganderbal Landslide","Kondbal area, Manasbal, Ganderbal District, Kashmir",landslide,unknown,0.0,0.0,34.248971,74.68430699999999,India,IN,Jammu and Kashmir
+-1,2017-06-21 00:00:00,,Landslides in Jammu and Kashmir - Bali Nallah,"Bali Nallah area, near Udhampur",rock_fall,rain,0.0,0.0,32.94818322,75.12206351,India,IN,Jammu and Kashmir
+-1,2017-05-05 11:00:00,11:00,Landslide on Jammu-Srinagar Highway,"Banihal, Ramban, Jammu & Kashmir",landslide,rain,0.0,0.0,33.32217847,75.19281971000001,India,IN,Jammu and Kashmir
+-1,2017-09-02 14:00:00,14:00,Shimla's Dhalli Landslide,"Malyana-Dhalli Road, NH-22, Chamyana, Shimla, Himachal Pradesh, 171006",landslide,rain,0.0,0.0,31.10312666,77.20355516,India,IN,Himachal Pradesh
+-1,2017-07-09 05:00:00,05:00,Landslide on NH-6,"Pahamrynnai, Ribhoi, Meghalaya",landslide,continuous_rain,0.0,0.0,25.82601444,91.87113067000001,India,IN,Meghalaya
+-1,2017-03-27 00:00:00,unknown,MCL Jagannath Area Landslide,"Mahanadi Coalfields Limited (MCL) Jagannath OCP, Between 20°56'00.0""N 85°08'39.0""E and 20°57'31.0""N 85°10'43.0""E, Coordinates for specific point are Y:20.944738 X:85.156627",landslide,mining,0.0,0.0,20.944738,85.156627,India,IN,Orissa
+-1,2017-06-20 09:00:00,09:00,Fatal landslide in Gussar circle,"Gussar, Upper Subansiri, Arunachal Pradesh",landslide,rain,1.0,0.0,28.10756941,94.18315697000001,India,IN,Arunachal Pradesh
+-1,2017-07-09 00:00:00,,Landslides on Itanagar-Naharlagun road,"NH-52A, Naharlagun Sub-District, Papum Pare, Arunachal Pradesh, 791111",landslide,continuous_rain,0.0,0.0,27.1071241,93.65156438,India,IN,Arunachal Pradesh
+-1,2017-04-04 00:00:00,,Landslides along National Highway 54,,landslide,rain,0.0,0.0,25.481623,93.141692,India,IN,Assam
+-1,2017-02-04 00:00:00,unknown,Jammu-Srinagar Highway Landslides between Ramban and Ramsu,"NH-1A, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,snowfall_snowmelt,0.0,0.0,33.27070612,75.17529326999998,India,IN,Jammu and Kashmir
+-1,2017-06-12 00:00:00,,Damaging landslide in Serchhip District,"Serchhip District, Mizoram, 796230",landslide,rain,1.0,0.0,23.33501164,92.85410625,India,IN,Mizoram
+-1,2017-07-06 04:00:00,04:00,Landslide blocks Mumbra Bypass Road,"AH47, Dighe, Thane, Maharashtra, 400708",landslide,rain,0.0,0.0,19.17041801,73.02151508,India,IN,Maharashtra
+-1,2017-04-22 00:00:00,00:00,Fatal landslide near Palin,"Palin, Kurung Kumey, Arunachal Pradesh",landslide,continuous_rain,3.0,0.0,27.6802471,93.62592773,India,IN,Arunachal Pradesh
+-1,2017-07-12 06:00:00,06:00,"Landslide destroys houses in Kohiama, near High School area","Kohima, Nagaland, India",landslide,rain,0.0,0.0,25.69111465,94.09483333,India,IN,Nagaland
+-1,2017-07-06 00:00:00,,Landslide crushes house,"Beltola, Assam State-Meghalaya State border, India",landslide,continuous_rain,0.0,0.0,26.10973183,91.80317334,India,IN,Assam
+-1,2017-07-10 08:00:00,08:00,Landslide near Molnom blocks road,"NH-150, Churachandpur, Manipur, 795133",landslide,rain,0.0,0.0,24.37169581,93.70684171,India,IN,Manipur
+-1,2017-06-30 00:00:00,,Multiple landslides along highway,"NH-1A, Patnitop, Chenani, Udhampur, Jammu & Kashmir, 182142",landslide,downpour,0.0,0.0,33.08146902,75.29750088,India,IN,Jammu and Kashmir
+-1,2017-07-09 00:00:00,,Landslide on Itanagar- Jote-Tapiasso road,"Itanagar- Jote-Tapiasso road, Papum Pare, Arunachal Pradesh",landslide,continuous_rain,0.0,0.0,27.05957271,93.50102778,India,IN,Arunachal Pradesh
+-1,2017-04-16 00:00:00,,Multiple rockfalls along Batote-Doda Road,"Batote-Doda Road, Doda, Jammu & Kashmir, India",rock_fall,rain,0.0,0.0,33.1292173,75.44618905999998,India,IN,Jammu and Kashmir
+-1,2017-06-27 00:00:00,,Landslide in Khaliyar area on Mandi-Pathnakot Highway,"NH-20, Khaliar Area, Mandi, Himachal Pradesh, 175001",landslide,downpour,0.0,0.0,31.72415448,76.93732120999998,India,IN,Himachal Pradesh
+-1,2017-04-05 22:00:00,22:00,Landslide blocks NH-34,"Bhatwari, Uttarkashi, Uttarakhand, India",landslide,downpour,0.0,0.0,30.81350174,78.6179215,India,IN,Uttaranchal
+-1,2017-07-01 05:00:00,05:00,Landslide near Dree Festival Ground,"Dree Festival Ground, NH-415, Arunachal Pradesh, India",landslide,downpour,0.0,0.0,27.10647226,93.65975252,India,IN,Arunachal Pradesh
+-1,2017-01-30 00:00:00,unknown,Monkey Hill Tunnel Rock Fall near Khandala Station,"Monkey Hill Tunnel, Khalapur, Raigarh, Maharashtra, 410216",rock_fall,construction,1.0,3.0,18.769972,73.36312926,India,IN,Maharashtra
+-1,2017-07-09 00:00:00,,Landslide on road near Durga Mandir,"Naharlagun Sub-District, Papum Pare, Arunachal Pradesh",landslide,continuous_rain,0.0,0.0,27.11610665,93.79559574,India,IN,Arunachal Pradesh
+-1,2017-06-29 00:00:00,,Landslide blocks highway,"NH-1B, Drabshalla, Jammu and Kashmir",landslide,rain,0.0,0.0,33.18477201,75.80813836,India,IN,Jammu and Kashmir
+-1,2017-06-21 22:00:00,22:00,Landslide in Trikuta Hills,"Bhairon Ghati track to Shri Mata Vaishno Devi, Katra, Reasi district, Trikuta Hills",landslide,rain,0.0,0.0,33.01739981,74.93828040999999,India,IN,Jammu and Kashmir
+-1,2017-12-14 00:00:00,,Pancheshwar Dam Landslide,"Pancheshwar, Baitadi, Nepal.",landslide,mining,,,29.420147,80.244129,India,IN,Uttaranchal
+-1,2017-07-04 22:00:00,22:00,Landslide along Daporijo-Dumporijo road,"Daporijo-Dumporijo road, Arunachal Pradesh, India",landslide,rain,0.0,0.0,27.97875751,94.26296826,India,IN,Arunachal Pradesh
+-1,2017-01-06 00:00:00,unknown,Ramban Landslides and Shooting Stones along Srinagar-Jammu National Highway,"NH-1A, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,rain,0.0,0.0,33.24199059,75.22770891,India,IN,Jammu and Kashmir
+-1,2017-04-13 00:00:00,,Fatal landslide in Chembakasserikonam,"Nedumangad, Thiruvananthapuram, Kerala State, India",landslide,downpour,3.0,1.0,8.5845033,76.97925203000001,India,IN,Kerala
+-1,2017-02-23 00:00:00,unknown,"Kungwari Landslide, Peripheral Roads in Kashmir Closed","Kungwari, Palmar, Chhatroo, Kishtwar, Jammu & Kashmir",landslide,continuous_rain,0.0,0.0,33.38247258,75.72287680000002,India,IN,Jammu and Kashmir
+-1,2017-07-01 07:00:00,07:00,House in Itanagar washed away by landslide,"Sanglo Potum (??), Itanagar, Papum Pare, Arunachal Pradesh",landslide,continuous_rain,0.0,0.0,27.08168565,93.60815652,India,IN,Arunachal Pradesh
+-1,2017-07-10 00:00:00,,Landslide in Chandmari,"Chandmari, Guwahati, Kamrup Metropolitan, Assam, 781003",landslide,continuous_rain,0.0,0.0,26.19037705,91.77306002,India,IN,Assam
+-1,2017-06-30 00:00:00,,NH-2 blocked by landslide along Imphal-Dimapur section,Torrential downpour causes road-blocking lansdlide along NH-2 near Bimparao village,landslide,downpour,0.0,0.0,25.06657276,93.9310888,India,IN,Manipur
+-1,2017-04-23 00:00:00,,Landslide near Rani Nullah,"Manali Sarchu Road, Manali Sub-District, Kullu, Himachal Pradesh, 175103",landslide,snowfall_snowmelt,0.0,0.0,32.361492500000004,77.23398736,India,IN,Himachal Pradesh
+-1,2017-04-06 00:00:00,,Rockfall on NH-7 in Gulabkoti,"Gulabkoti, Chamoli, Uttarakhand, India",rock_fall,continuous_rain,0.0,0.0,30.50415824,79.48751263999998,India,IN,Uttaranchal
+-1,2017-08-28 00:00:00,,Ahthibung-Khelma Landslide,"Athibung, Peren, Nagaland",landslide,rain,,,25.55544,93.63981,India,IN,Nagaland
+-1,2017-02-15 00:00:00,unknown,Stone Quarry Landslide in Lamlyer,"Mawryngkneng, East Khasi Hills, Meghalaya",landslide,mining,2.0,0.0,25.51826286,91.9630294,India,IN,Meghalaya
+-1,2017-05-05 00:00:00,,Landslide on Manali-Keylong Highway,"Manali Sub-District, Kullu, Himachal Pradesh",landslide,snowfall_snowmelt,0.0,0.0,32.34193603,77.22157675000001,India,IN,Himachal Pradesh
+-1,2017-07-11 00:00:00,,Landslide in Tawang,"Tawang, Arunchal Pradesh",landslide,rain,19.0,0.0,27.583849,91.876945,India,IN,Arunachal Pradesh
+-1,2017-09-30 10:30:00,10:00,Dirang-Bomdila Rockslide,"5 mile area, between Bomdila and Dirang road, Chariduar - Tawang Road, India.",rock_fall,unknown,,,27.303999,92.407813,India,IN,Arunachal Pradesh
+-1,2017-07-03 00:00:00,,Landslide blocks Gramphuk-Kaza road,"Dorni Mod( ??), Lahul & Spiti, Himachal Pradesh",landslide,unknown,0.0,0.0,32.30628994,77.52161234,India,IN,Himachal Pradesh
+-1,2017-06-24 00:00:00,,Landslide on road isolates villages,"Alongkima, Mokokchung, Nagaland",landslide,rain,0.0,0.0,26.66354481,94.62220277,India,IN,Nagaland
+-1,2017-07-03 00:00:00,,Landslide hits Jorabat,"Jorabat, Assam State, India",landslide,downpour,0.0,0.0,26.1061808,91.85158907,India,IN,Assam
+-1,2017-07-10 00:00:00,,Landslide damages house,"Dispur, Kamrup Metropolitan, Assam",landslide,continuous_rain,0.0,0.0,26.14547804,91.79364785000001,India,IN,Assam
+-1,2017-04-19 09:00:00,21:00,Mudslide in Margao,"VV Road (??), Margao, South Goa, Goa, India",mudslide,rain,0.0,2.0,15.2875681,73.97726045,India,IN,Goa
+-1,2017-07-10 00:00:00,,Landslide in Tuensang Village,"Tuensang, Nagaland",landslide,unknown,0.0,0.0,26.2632687,94.81481951,India,IN,Nagaland
+-1,2017-04-08 05:00:00,05:00,Landslide on Batote-Doda-Kishtwar National Highway,"near Assar, Doda, Jammu & Kashmir",landslide,unknown,0.0,0.0,33.12172879,75.40856188,India,IN,Jammu and Kashmir
+-1,2017-06-12 22:00:00,22:00,Mudslide in Eastern Manipur,"Khaivarentang village (??) in Ukhrul, Manipur",mudslide,continuous_rain,0.0,0.0,25.11956675,94.36416626,India,IN,Manipur
+-1,2017-04-06 00:00:00,,Landslide on Shimla-Kalka National Highway in Shimla,"ISBT, Shimla, India",landslide,continuous_rain,0.0,0.0,31.09793945,77.15163968,India,IN,Himachal Pradesh
+-1,2017-04-22 00:00:00,,"Large rock fall damages car, kills and injures occupants","Kuligadh (??), Drabshalla, Kishtwar, Jammu & Kashmir, 182204",rock_fall,rain,2.0,2.0,33.18368391,75.80816901,India,IN,Jammu and Kashmir
+-1,2017-01-06 00:00:00,unknown,Ramsu Landslides and Shooting Stones along Srinagar-Jammu National Highway,"NH-1A, Ramsoo, Jammu & Kashmir, 182145",landslide,rain,0.0,0.0,33.33819588,75.19229171,India,IN,Jammu and Kashmir
+-1,2017-06-25 00:00:00,,"Landslide on road near Ghokuto village, Nagaland","Ghokuto, Nagaland",mudslide,continuous_rain,0.0,0.0,25.83762589,93.94633448,India,IN,Nagaland
+-1,2017-06-10 16:00:00,16:00,"Landslide in Aizawl, kills 2",,landslide,rain,2.0,,23.73354779,92.74744512,India,IN,Mizoram
+-1,2017-07-05 00:00:00,,Landslide blocks NH-55,"Kurseong, Darjeeling, West Bengal, India",landslide,continuous_rain,0.0,0.0,26.90298048,88.29518925,India,IN,West Bengal
+-1,2017-07-01 22:00:00,22:00,Landslide blocks roads,"Chuchuyimpang, Mokokchung, Nagaland",landslide,downpour,0.0,0.0,26.3312531,94.55427723,India,IN,Nagaland
+-1,2017-06-12 00:00:00,,Landslide blocks NH66 in Uttar Kannada,"Ottinene, on NH66 in Udupi District/Uttar Kannada",landslide,rain,0.0,0.0,13.87803507,74.6246332,India,IN,Karnataka
+-1,2017-06-01 10:00:00,10:00,Landslide near Coonooer,Coonoor-Mettupalyam road near Kallar,landslide,rain,0.0,0.0,11.34165808,76.86942779999998,India,IN,Tamil Nadu
+-1,2017-07-11 16:00:00,16:00,Large landslide at Laptap village,"Laptap, Papum Pare, Arunachal Pradesh, India",landslide,continuous_rain,14.0,0.0,27.20938411,93.61539279,India,IN,Arunachal Pradesh
+-1,2017-07-11 00:00:00,,Fatal landslide on Mussoorie-Dehradun road,"Mussoorie Road, Dehradun Sub-District, Dehradun, Uttarakhand, 248009",landslide,continuous_rain,3.0,1.0,30.41288197,78.08379452999998,India,IN,Uttaranchal
+-1,2017-04-18 00:00:00,,Landslide injures five in Macchil,"Macchil (??), Kupwara, Jammu & Kashmir, India",landslide,rain,0.0,5.0,34.58916028,74.24641226,India,IN,Jammu and Kashmir
+-1,2017-08-26 00:00:00,,Aizwal Landslides Destroy Buildings in Lengpui Village,"Lengpui Village, Aizawl, Mizoram, India",landslide,downpour,,,23.83291945,92.63125938,India,IN,Mizoram
+-1,2017-07-09 02:00:00,02:00,Significant landslide blocks NH-29 near Peducha,"Peducha, Kohima, Nagaland State, India",landslide,continuous_rain,0.0,0.0,25.73111942,93.98827528,India,IN,Nagaland
+-1,2017-07-02 00:00:00,,Landslide blocks road 3km from near Langza,"Spiti, Lahul & Spiti, Himachal Pradesh",landslide,rain,0.0,0.0,32.24637329,78.06616409,India,IN,Himachal Pradesh
+-1,2017-04-04 00:00:00,,Landslide in Mahur,"Mahur, Assam, India",landslide,rain,0.0,0.0,25.181453,93.118105,India,IN,Assam
+-1,2017-02-28 00:00:00,unknown,Mehar Area Landslide in Ramban District Along Highway,"Mehar, Ramban district, Jammu and Kashmir, India",landslide,snowfall_snowmelt,0.0,0.0,33.288297,75.178026,India,IN,Jammu and Kashmir
+-1,2017-08-26 00:00:00,,Senapati District Mudslide,"Senapati, Mao-Maram, Senapati, Manipur",mudslide,flooding,,,25.26049558,94.01914123,India,IN,Manipur
+-1,2017-05-20 00:00:00,,Badrinath highway landslide,"Highway to Badrinath, Uttarakhand",landslide,rain,13.0,,30.73315585,79.49231616999998,India,IN,Uttaranchal
+-1,2017-04-26 00:00:00,,Landslide on Senki View road,"Senki View, Itanagar, Papum Pare, Arunachal Pradesh, India",landslide,continuous_rain,0.0,0.0,27.104022,93.61156568,India,IN,Arunachal Pradesh
+-1,2017-06-09 00:00:00,,Landslides throuhgout Lunglei District,"Tlabung, Lungsen, Lunglei, Mizoram",landslide,rain,10.0,,22.90813548,92.47207294,India,IN,Mizoram
+-1,2017-06-29 00:00:00,00:00,Landslide on Manali-Leh highway,"Patseu, Lahul & Spiti, Himachal Pradesh",landslide,rain,0.0,0.0,32.76390852,77.28272548000001,India,IN,Himachal Pradesh
+-1,2017-08-29 00:00:00,,Rockfall at Tunnel 46 near Siribagilu Station,"Karnataka 574230, India. The landslide is located at Tunnel 46 near the Siribagilu Railway Station.",rock_fall,unknown,0.0,0.0,12.804209,75.58365899999998,India,IN,Karnataka
+-1,2017-06-21 07:00:00,07:00,Landslide in Itanagar,"Poma, 6km away from Itanagar",landslide,rain,0.0,0.0,27.058803840000003,93.54136779,India,IN,Arunachal Pradesh
+-1,2017-06-15 19:51:40,unknown,Leh landslide June 15 2017,"Leh, Jammu and Kashmir",landslide,unknown,,,34.16747729,77.58032466,India,IN,Jammu and Kashmir
+-1,2017-01-25 00:00:00,unknown,"Uri Sector Avalanche in Baramulla District, 60-year-old man dies","Uri, Baramula, Jammu & Kashmir",snow_avalanche,snowfall_snowmelt,1.0,0.0,34.08452617,74.03027722,India,IN,Jammu and Kashmir
+-1,2017-02-18 00:00:00,unknown,Srinagar-Jammu National Highway Landslides by Jawahar Tunnel,"NH-1A, Banihal, Ramban, Jammu & Kashmir, 182146",landslide,rain,0.0,0.0,33.49573061,75.18134474,India,IN,Jammu and Kashmir
+-1,2017-02-05 00:00:00,unknown,Seri area Landslide on Srinagar-Jammu Highway,"NH-1A, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,rain,0.0,0.0,33.24823884,75.21350070999999,India,IN,Jammu and Kashmir
+-1,2017-06-27 00:00:00,,Landslide on National Highway 75,"Addahole, Karnataka State, India",landslide,rain,0.0,0.0,12.82402778,75.21163889,India,IN,Karnataka
+-1,2017-08-22 00:00:00,,NH154 Highway Landslide at Chamukha Village,"NH154 Chamukha, Himachal Pradesh 175018 India",landslide,unknown,0.0,0.0,31.497908,76.874543,India,IN,Himachal Pradesh
+-1,2017-04-04 00:00:00,,Landslide in N. Leikul,"N. Leikul, Assam, India",landslide,rain,0.0,0.0,25.132228,93.04681,India,IN,Assam
+-1,2017-06-08 05:00:00,05:00,Landslide in Jammu and Kashmir,"Dungi area, Jammu and Kashmir",landslide,unknown,1.0,2.0,33.35149269,74.23352995,India,IN,Jammu and Kashmir
+-1,2017-07-03 00:00:00,,Landslide blocks NH-66,"Bargi, Kumta, Uttara Kannada, Karnataka",landslide,rain,0.0,0.0,14.52203442,74.41035052000002,India,IN,Karnataka
+-1,2017-06-29 00:00:00,,Landslides after incessant rain on NH 22,"NH-22, Kasauli Sub-District, Solan, Himachal Pradesh, 173220",landslide,monsoon,0.0,0.0,30.86642127,76.99790294999998,India,IN,Himachal Pradesh
+-1,2017-04-07 00:00:00,,Landslide blocks NH-29 between Pherima and Phiphema,"Medziphema, Dimapur, Nagaland",landslide,rain,0.0,0.0,25.77171292,93.93507183,India,IN,Nagaland
+-1,2017-05-24 14:00:00,14:00,Mudslide in on Sarli-Damin road,"Sarli-Damin road in Kurung Kumey district, near Lee village",mudslide,rain,1.0,0.0,27.769793,93.50995626,India,IN,Arunachal Pradesh
+-1,2017-07-09 09:00:00,09:00,Landslide on NH-37,"NH-37, Manipur State, India",landslide,continuous_rain,0.0,0.0,24.82767572,93.51825,India,IN,Manipur
+-1,2017-06-30 11:00:00,23:00,Landslide threatens orphanage with collapse,"Jollang, Itanagar Sub-District, Papum Pare, Arunachal Pradesh, 791123",landslide,downpour,0.0,0.0,27.04768643,93.61899644,India,IN,Arunachal Pradesh
+-1,2017-03-19 00:00:00,unknown,Batote-Kishtwar NH closed for 3rd day near Drabshalla,"Batote-Doda-Kishtwar NH1B, Kuligarh, near Drabshalla, Kishtwar District, India",landslide,snowfall_snowmelt,0.0,0.0,33.220138000000006,75.79644800000001,India,IN,Jammu and Kashmir
+-1,2017-08-29 08:00:00,08:00,Train derailed by landslide,"Shahapur, Thane, Maharashtra",landslide,rain,0.0,0.0,19.41286968,73.28423263,India,IN,Maharashtra
+-1,2017-04-08 05:00:00,05:00,Landslide on Batote-Doda-Kishtwar National Highway,"near Assar, Doda, Jammu & Kashmir",landslide,unknown,0.0,0.0,33.12172879,75.40856188,India,IN,Jammu and Kashmir
+-1,2017-03-30 07:00:00,07:00,National Highway 1B Fresh Landslides in Kulgardi area,Al Faridia Travels,landslide,unknown,0.0,0.0,33.18025403,75.80786093,India,IN,Jammu and Kashmir
+-1,2017-07-04 00:00:00,,Landslide blocks road,"AH1, Mao-Maram, Senapati, Manipur, 795150",landslide,continuous_rain,0.0,0.0,25.4976444,94.12901274,India,IN,Manipur
+-1,2017-07-06 19:00:00,19:00,Landslide on NH-6,"Umsning, Ribhoi, Meghalaya State, India",landslide,downpour,0.0,0.0,25.82860033,91.87671700000001,India,IN,Meghalaya
+-1,2017-07-05 00:00:00,,Fatal landslide crushes car,"Ghatghola (??), Uttarakhand State, India",landslide,rain,5.0,,29.88884727,80.56522226,India,IN,Uttaranchal
+-1,2017-07-01 22:00:00,22:00,Landslides blocks Wokha-Merapani Road,"Wokha Sadar Sub-District, Wokha, Nagaland",landslide,continuous_rain,0.0,0.0,26.11613908,94.24222574,India,IN,Nagaland
+-1,2017-07-03 00:00:00,,Landslide hits Jorabat,"Sonapur, Kamrup Metropolitan, Assam",landslide,downpour,0.0,0.0,26.10430759,91.86227824,India,IN,Assam
+-1,2017-07-04 22:00:00,22:00,Landslide in Daporijo,"Abotani Colony, Daporijo Township, Arunachal Pradesh, India",landslide,rain,0.0,0.0,27.98531715,94.21263589,India,IN,Arunachal Pradesh
+-1,2017-07-09 00:00:00,,Landslide blocks NH-37,"Burapahar, Nagaon, Assam",landslide,continuous_rain,0.0,0.0,26.56636244,93.13195098000001,India,IN,Assam
+-1,2017-05-07 09:00:00,09:00,Landslides along Nilgiris Mountain Railway,"Coonoor, The Nilgiris, Tamil Nadu, India",landslide,continuous_rain,0.0,0.0,11.34942664,76.84947966,India,IN,Tamil Nadu
+-1,2017-06-29 00:00:00,,Landslide obstructs road,"Maan, Khanapur, Karnataka State, India",landslide,continuous_rain,0.0,0.0,15.68638494,74.16234113999998,India,IN,Karnataka
+-1,2017-07-09 09:00:00,09:00,Landslide in Langol Laimanai,"Langol Laimanai, Imphal West, Manipur",landslide,continuous_rain,0.0,0.0,24.83507319,93.89896294,India,IN,Manipur
+-1,2017-06-12 09:00:00,09:00,Landslide on Southern Railway,"Along track betweek Jokatte and Padil stations, near Mangaluru",landslide,rain,0.0,0.0,13.90074546,74.66018578,India,IN,Karnataka
+-1,2017-01-30 00:00:00,unknown,Adderly Railway Station Minor Landslip in Coonoor,"Adderly Railway Station, Coonoor, The Nilgiris, Tamil Nadu, 643101",rock_fall,unknown,0.0,0.0,11.34376314,76.79310973,India,IN,Tamil Nadu
+-1,2017-04-29 19:00:00,19:00,Fatal landslide in Makhim village,"Makhim (??), West Karbi Anglong, Assam",landslide,continuous_rain,3.0,0.0,25.61919207,92.7094701,India,IN,Assam
+-1,2017-05-12 00:00:00,,Fatal mudslide in Kodanthur,"Kodanthur, Karur, Tamil Nadu, India",mudslide,construction,2.0,0.0,10.92631521,77.79584597,India,IN,Tamil Nadu
+-1,2017-03-10 00:00:00,unknown,Jammu-Srinagar Multiple Landslides between Ramban and Banihal,"Jammu-Srinagar National Highway, between Ramban and Banihal",landslide,rain,0.0,0.0,33.370552,75.193916,India,IN,Jammu and Kashmir
+-1,2017-06-03 22:00:00,22:00,Landslide in Kamalpur,Kamalpur,landslide,rain,3.0,1.0,24.19467451,91.82931979,India,IN,Tripura
+-1,2017-07-01 00:00:00,unknown,Landslide causes Ukhrul-Imphal road to sink,"NH-150, Ukhrul Central, Ukhrul, Manipur, 795142",landslide,rain,0.0,0.0,24.95178179,94.20340026,India,IN,Manipur
+-1,2017-02-21 00:00:00,unknown,Shialkhar Village Rock Fall Hits Car in Kinnaur District,"SH-30, Hangrang, Kinnaur, Himachal Pradesh, 172111",rock_fall,rain,0.0,0.0,32.006534390000006,78.56989163,India,IN,Himachal Pradesh
+-1,2017-06-04 00:00:00,,Landslide near Itangar,"Poma River, west of Itangar",landslide,unknown,0.0,0.0,27.05909317,93.54235868,India,IN,Arunachal Pradesh
+-1,2017-07-03 00:00:00,,Landslide opposite Jorabat Police Outpost,"G S Road, Sonapur, Kamrup Metropolitan, Assam, 781141",landslide,downpour,0.0,0.0,26.10035658,91.87351723,India,IN,Assam
+-1,2017-05-16 02:00:00,02:00,Landslide on NH-29 between Dimapur and Kohima,"NH-29, Sechu (Zubza), Kohima, Nagaland, 797002",landslide,continuous_rain,0.0,0.0,25.73318099,93.99655231,India,IN,Nagaland
+-1,2017-09-29 14:00:00,14:00,Imphal-Saikul Road Landslide,"6-7 km away from Saikul, near Champhai, Imphal-Saikul Rd, Manipur, India",landslide,downpour,,,24.981195000000003,94.018619,India,IN,Manipur
+-1,2017-02-23 00:00:00,unknown,"Badran landslide, Landslides close peripheral roads in Kishtwar","Badran, Kishtwar, Pattan, Baramula, Jammu & Kashmir",landslide,continuous_rain,0.0,0.0,34.07756418,74.58081937,India,IN,Jammu and Kashmir
+-1,2017-04-25 00:00:00,,Landslide blocks NH-54,"NH-54, North Thingdawl, Kolasib, Mizoram, 796075",landslide,continuous_rain,0.0,0.0,24.0135808,92.67420963,India,IN,Mizoram
+-1,2017-04-02 00:00:00,,Landslide on Doda-Kishtwar Highway,,landslide,unknown,3.0,7.0,33.153219,75.678275,India,IN,Jammu and Kashmir
+-1,2017-06-06 00:00:00,,Landslide near Nandprayag,Muniyali village (?) near Nadprayag,landslide,rain,1.0,1.0,30.33597362,79.31958144,India,IN,Uttaranchal
+-1,2017-04-04 00:00:00,,Landslide in Phaiding,"Phaiding, Assam, India",landslide,rain,0.0,0.0,25.195355,93.172758,India,IN,Assam
+-1,2017-08-13 22:27:33,unknown,Kotropi Landslide,"Kotropi, Mandi District, Himachal Pradesh, IND",debris_flow,downpour,,,31.91422878,76.8929866,India,IN,Himachal Pradesh
+-1,2017-04-04 00:00:00,,Landslide in Harangajao,"Harangajao, Assam, India",landslide,rain,0.0,0.0,25.118398000000003,92.853913,India,IN,Assam
+-1,2017-07-09 09:00:00,09:00,Landslide at Niti Vihar,"Niti Vihar, Itanagar, Arunachal Pradesh, India",landslide,continuous_rain,0.0,0.0,27.0844941,93.60505989,India,IN,Arunachal Pradesh
+-1,2017-06-26 00:00:00,00:00,Landslide destroys section of National Highway 2,"NH 2, Manipur State, India",landslide,downpour,0.0,0.0,24.32420539,93.15020652,India,IN,Manipur
+-1,2017-07-13 00:00:00,,Landslide blocks Delhi-Dehradun Highway,"NH-72A, Behat, Saharanpur, Uttar Pradesh, 247129",landslide,continuous_rain,0.0,0.0,30.23936058,77.9558167,India,IN,Uttaranchal
+-1,2017-03-06 00:00:00,unknown,Srinagar-Jammu Highway Landslide Near Ramsoo,"NH-1A, Ramsoo, Banihal, Ramban, Jammu & Kashmir, 182145",landslide,unknown,0.0,0.0,33.3373721,75.19213091,India,IN,Jammu and Kashmir
+-1,2017-05-27 00:00:00,,Rockfall in quarry in Phirangipuram,Quarry at Phirangipuram village in Guntur,landslide,rain,6.0,1.0,16.28332586,80.26097734000001,India,IN,Andhra Pradesh
+-1,2017-07-11 00:00:00,,Landslide in Nehru Nagar,Y:19.292213 X:73.064979,landslide,construction,0.0,0.0,19.292213,73.06497899999998,India,IN,Maharashtra
+-1,2017-06-26 00:00:00,,Landslide at Mumbra bypass,"AH47, Dighe, Thane, Maharashtra, 400708",landslide,rain,0.0,0.0,19.17066427,73.02142666999998,India,IN,Maharashtra
+-1,2017-06-18 20:00:00,20:00,Landslide traps commuters,"Bhalukpong, Assam",landslide,monsoon,0.0,0.0,26.96437841,92.78260587,India,IN,Assam
+-1,2017-07-08 00:00:00,,Landslides at Kiruphema village,"Kiruphema village, Kohima, Nagaland",landslide,continuous_rain,0.0,0.0,25.72019272,94.03225673,India,IN,Nagaland
+-1,2017-10-16 00:00:00,unknown,Landslide isolates Kalimpong villages,"Kalimpong-I Sub-District, Darjiling, West Bengal",landslide,rain,0.0,0.0,26.969040550000003,88.57106645999998,India,IN,West Bengal
+-1,2017-04-22 23:00:00,23:00,Landslide at IMC Ward Number 18,"IMC ward #18 (??), Lower Subansiri, Arunachal Pradesh",landslide,monsoon,0.0,0.0,27.61790706,93.84196894,India,IN,Arunachal Pradesh
+-1,2017-10-13 00:00:00,,Tirumala Road Landslide,"Tirumala Up Rd, Tirupati, Andhra Pradesh, India.",rock_fall,rain,0.0,0.0,13.664854,79.35744199999998,India,IN,Andhra Pradesh
+-1,2017-05-03 00:00:00,,Fatal landslide in Yangte,"Yangte, Kra Daadi District, Arunachal Pradesh, India",landslide,rain,1.0,0.0,27.82743132,93.62407259,India,IN,Arunachal Pradesh
+-1,2017-07-02 00:00:00,,Landslide blocks road to Manali,"Spiti, Lahul & Spiti, Himachal Pradesh",landslide,rain,0.0,0.0,32.23843313,78.06239076,India,IN,Himachal Pradesh
+-1,2017-12-10 00:00:00,,Rampur-Nirmand Road Landslide,"Rampur-Nirmand Road, Himachal Pradesh, India.",landslide,unknown,6.0,,31.410667,77.602553,India,IN,Himachal Pradesh
+-1,2017-06-27 00:00:00,,Landslide blocks road on Wayanad pass,"Highway 766, Wayanad District, Kerala State, India",landslide,continuous_rain,0.0,0.0,11.51185539,76.01854791000001,India,IN,Kerala
+-1,2017-03-31 00:00:00,,Landslide in Hugulahandi,"Hugulahandi under Umerkote block of Nabarangpur district, Odisha, India",landslide,unknown,1.0,0.0,19.663933,82.210221,India,IN,Orissa
+-1,2017-06-07 01:00:00,01:00,Factory Wall collapse landslide in Baddi,,landslide,rain,8.0,9.0,30.94222039,76.80054201999998,India,IN,Himachal Pradesh
+-1,2017-06-28 00:00:00,unknown,Landslide damages road,"Aizawl, Mizoram State, India",landslide,other,0.0,0.0,23.69461107,92.87641207,India,IN,Mizoram
+-1,2017-04-08 00:00:00,unknown,Landslide on NH-44 at Hingi,"Hingi (??), Ramban, Jammu & Kashmir",landslide,continuous_rain,0.0,0.0,33.40832011,75.20596208,India,IN,Jammu and Kashmir
+-1,2017-06-27 00:00:00,,Landslide near Kattappana,"Kattappana, Idukki District, Kerala State, India",landslide,continuous_rain,0.0,0.0,9.75118564,77.08971657999999,India,IN,Kerala
+-1,2017-07-13 00:00:00,,Landslide in Chairhara village,"Chairhara, Pattan, Baramula, Jammu & Kashmir, India",landslide,rain,0.0,0.0,34.06830898,74.63364102,India,IN,Jammu and Kashmir
+-1,2017-05-26 00:00:00,,Rockslide in North Sikkim,"Toong-Sankalang road between Saffo and Ship-Gyer, North Sikkim",landslide,rain,0.0,0.0,27.54295099,88.59676956,India,IN,Sikkim
+-1,2017-01-06 00:00:00,unknown,Great Nicobar Landslides across the Island,"Great Nicobar, Andaman & Nicobar Islands",landslide,continuous_rain,0.0,0.0,7.044361139999999,93.79758632,India,IN,Andaman and Nicobar Islands
+-1,2017-06-05 20:00:00,20:00,"Landslide in Darjeeling area, Sonada","Daragoan (?) in Sonada area, Darjeeling",landslide,rain,1.0,2.0,26.9653186,88.2667225,India,IN,West Bengal
+-1,2017-01-25 00:00:00,unknown,Two Gurez Sector Avalanches Trap Soldiers Under Debris,"Gurez, Bandipore, Jammu & Kashmir",snow_avalanche,snowfall_snowmelt,10.0,7.0,34.63639,74.77415081000001,India,IN,Jammu and Kashmir
+-1,2017-07-07 00:00:00,,Landslide hits car near Sirobagad,"Srinagar Sub-District, Uttarakhand State, India",landslide,rain,0.0,0.0,30.24147729,78.89773782,India,IN,Uttaranchal
+-1,2017-07-03 07:00:00,07:00,Landslide in Panikhaiti kills girl,"Panikhaiti, Kamrup Metropolitan, Assam State, India",landslide,continuous_rain,1.0,0.0,26.20450454,91.87202793,India,IN,Assam
+-1,2017-07-09 00:00:00,,Landslides in Aalo,"Aalo, Itanagar, Papum Pare, Arunachal Pradesh",landslide,continuous_rain,0.0,0.0,27.07671517,93.59755441,India,IN,Arunachal Pradesh

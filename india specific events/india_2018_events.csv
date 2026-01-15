@@ -1,0 +1,192 @@
+OID,event_date,event_time,event_title,location_description,landslide_category,landslide_trigger,fatality_count,injury_count,latitude,longitude,country_name,country_code,admin_division_name
+-1,2018-11-03 13:33:58,09:00,"Landslides kills nine-year-old girl in Jammu and Kashmir, India","Jammu-Srinagar highway, Ramban, Jammu & Kashmir, 182148",landslide,continuous_rain,1.0,3.0,33.25426998,75.20536698999999,India,IN,Jammu and Kashmir
+-1,2018-08-08 23:00:00,,Kuthiran Tunnel Landslide,"Kuthiran Tunnel, Thrissur, Kerala, 680652",landslide,downpour,,,10.57211238,76.38600783999999,India,IN,Kerala
+-1,2018-09-25 19:23:59,07:00,"Sep 25, 2018 Batote-Kishtwar Landslide",Junglewad area of Doda,landslide,unknown,,,33.13498724,75.54505215999998,India,IN,Jammu and Kashmir
+-1,2018-10-03 00:33:56,19:00,Chalakkudy - Karukutty Railway Landslip,"Chalakkudy- Karukutty, Kerala, IND",landslide,rain,,,10.26805833,76.34859138,India,IN,Kerala
+-1,2018-04-28 11:00:00,11:00,Malidor Landslide Obstructs Road,"Road, Malidor, East Jaintia Hills, Meghalaya, India",landslide,rain,0.0,0.0,25.03190213,92.42257695,India,IN,Meghalaya
+-1,2018-05-18 00:00:00,,Kambhukcherra and Belfungpara village landslides,"Kambhukcherra and Belfunpara villages, West Tripura, Tripura",landslide,continuous_rain,4.0,0.0,24.02515388,91.49747518,India,IN,Tripura
+-1,2018-08-17 17:30:04,20:00,Jodupala Landslide,"NH-275, Madikeri Sub-District, Kodagu, Karnataka, 571201",mudslide,rain,5.0,,12.41394132,75.71901706,India,IN,Karnataka
+-1,2018-08-17 01:09:58,08:00,Oorkadavu Landslide,"Oorkadavu, Kozhikode, Kerala, IND",mudslide,continuous_rain,2.0,,11.249634339999998,75.92024529999999,India,IN,Kerala
+-1,2018-08-13 20:06:27,unknown,Morni Landslides,"Morni, Haryana, IND",landslide,monsoon,0.0,,30.7384152,76.98640068999998,India,IN,Haryana
+-1,2018-08-16 17:46:20,unknown,Vettikuzhi Landslide,"Vettikuzhy, Athirappilly, Thrissur, IND",landslide,rain,1.0,,10.32303994,76.46715889,India,IN,Kerala
+-1,2018-09-20 01:26:39,unknown,Tunnel 48 Landslide,"Tunnel No. 48, Siribagilu Station, Karnataka, IND",landslide,continuous_rain,,,12.79630729,75.59507472,India,IN,Karnataka
+-1,2018-09-15 02:32:09,unknown,Mantam Lake Landslide,"Mantam Lake, Dzongu, North District",landslide,continuous_rain,,,27.54043014,88.49888235999998,India,IN,Sikkim
+-1,2018-09-02 16:46:23,unknown,Landslip on Theog-Hatkoti-Rohru Highway,"Theog-Hatkoti-Rohru highway, Shimla, Himachal Pradesh, 171205",landslide,rain,,,31.11294766,77.61442829,India,IN,Himachal Pradesh
+-1,2018-05-03 00:00:00,,Building Construction Site Landslide in Chinthavalappu,"Chinthavalappu, Kozhikode, Kerala, India",mudslide,construction,1.0,8.0,11.2529052,75.78662828,India,IN,Kerala
+-1,2018-08-15 13:05:20,unknown,Nagercoil-Thiruvanananthapuram Landslides,Between Kuzhithurai and Eraniel stations,landslide,flooding,0.0,0.0,8.25053724,77.26519094000001,India,IN,Tamil Nadu
+-1,2018-09-27 00:17:22,unknown,Ramban Landslide," Jammu -Srinagar National Highway, between Ramban and Baniha ",landslide,unknown,,,33.38281992,75.20064617,India,IN,Jammu and Kashmir
+-1,2018-07-31 04:00:00,,Widespread landslide damage in Nagaland,the retaining wall near wall near Soul Harvest Church,mudslide,continuous_rain,,,25.67295037,94.10513916999999,India,IN,Nagaland
+-1,2018-09-27 20:47:50,unknown,Maroog Landslide,"NH-44, Maroog, Banihal, Ramban, Jammu & Kashmir",landslide,unknown,,,33.264400460000005,75.18641667,India,IN,Jammu and Kashmir
+-1,2018-08-09 23:01:38,07:00,Plum Judy Resort Landslide,ear Plum Judy Resort at Pallivasal,landslide,rain,0.0,,10.05487169,77.03736623999998,India,IN,Kerala
+-1,2018-08-18 15:34:52,unknown,Vellayamkudy Landslide,KSRTC bus depot,landslide,rain,,,9.76821399,77.10872714999998,India,IN,Kerala
+-1,2018-10-14 06:36:22,unknown,Konni Quarry Landslide,"near a granite quarrying in the environmentally fragile Thudiyurulippara, near Pramadom, Konni ",landslide,rain,,,9.22979437,76.85092557999998,India,IN,Kerala
+-1,2018-08-16 00:00:00,,"Landslide in Kottiyoor, Kerala Floods","Ambayathode, Kottiyoor, Kerala, India",mudslide,continuous_rain,,,11.86932069,75.90546189,India,IN,Kerala
+-1,2018-08-15 13:05:20,01:00,Peringavu Landslides,"SH-22, Chembukkav, Thrissur, Kerala, 680008",mudslide,continuous_rain,7.0,,10.53762479,76.21576213,India,IN,Kerala
+-1,2018-09-22 20:36:19,unknown,Jodupala-Madikeri Landslips,between Jodupala and Madikeri town on the Mangaluru-Madikeri-Mysuru National Highway,landslide,unknown,,,12.41958869,75.70384332,India,IN,Karnataka
+-1,2018-08-16 03:28:33,unknown,Kulamavu - Painavu Landslide Month,"Idukki Road, Thodupuzha, Idukki, Kerala, 685602",landslide,monsoon,,,9.82689429,76.92110479,India,IN,Kerala
+-1,2018-09-27 00:17:22,unknown,"Spe 26, 2018 Rohru-Theog Landslide","Rohru-Theog Highway, Shimla, Himachal Pradesh, IND",landslide,continuous_rain,0.0,,31.11743075,77.5745521,India,IN,Himachal Pradesh
+-1,2018-05-31 00:00:00,,Bariput Irrigation Project Rock Fall Accident,"Telnigiri irrigation project area, Bariput, Bisingpur, Koraput district",rock_fall,mining,,2.0,18.83564731,83.23165344999998,India,IN,Orissa
+-1,2018-08-09 21:19:10,,Kurangatty Landslides,Kurangatty near Adimaly,landslide,rain,2.0,,10.02195311,76.94077696,India,IN,Kerala
+-1,2018-04-27 00:00:00,,Naitala and Maneri Regions Landslides Strand Pilgrims,"NH-34, Bhatwari, Uttarkashi, Uttarakhand, 249194",landslide,unknown,0.0,0.0,30.74148939,78.52656313999998,India,IN,Uttaranchal
+-1,2018-09-29 00:17:22,08:00,Kallar-Hillgrove Landslides,"Kaller-Hillgrove, Heritage Nilgiris Mountain Rail, IND",landslide,unknown,,,11.34392645,76.85792558,India,IN,Tamil Nadu
+-1,2018-07-31 22:31:28,06:00,Reasi Landslide,Lar village of Gool Gulab Garh in the Reasi District.,landslide,unknown,2.0,,33.25400876,75.01405986999998,India,IN,Jammu and Kashmir
+-1,2018-09-18 02:45:59,unknown,Anokhi Falls Landslide,"NH-44, Banihal, Ramban, Jammu & Kashmir, 182148",landslide,unknown,,,33.25717564,75.19682010999999,India,IN,Jammu and Kashmir
+-1,2018-09-24 20:36:13,unknown,Gandoh Landslide,"Gandoh area of Doda District, Kashmir",landslide,rain,5.0,,33.03222222,75.90944444,India,IN,Jammu and Kashmir
+-1,2018-08-18 00:00:00,unknown,Yedekumeri Railway Station,"Yedekumeri Railway Station, Shiradi Ghat, India",landslide,rain,,,12.82259873,75.62136484,India,IN,Karnataka
+-1,2018-08-15 15:45:25,unknown,Kodagu Landslides,"Kodagu District, Karnataka, IND",landslide,monsoon,,,12.4869813,75.74569635999998,India,IN,Karnataka
+-1,2018-08-16 05:00:00,05:00,Pollachi Valparai Road landslides,"Pollachi Valparai Road, Valparai, Coimbatore, Tamil Nadu, 642127",landslide,rain,0.0,,10.39189518,77.00003782,India,IN,Tamil Nadu
+-1,2018-06-01 00:00:00,,Uttarkashi-Lambgaun-Kedarnath Route Landslide near Kuteti Devi,"SH-15, Bhatwari, Uttarkashi, Uttarakhand, 249193",landslide,downpour,0.0,0.0,30.72203108,78.44517324999998,India,IN,Uttaranchal
+-1,2018-05-27 00:00:00,,Kariaperumal Karadu Minor Landslide to Houses,"Kariyaperumal Karadu, Nethimedu, Salem, Tamil Nadu",rock_fall,downpour,0.0,0.0,11.64235289,78.13176899,India,IN,Tamil Nadu
+-1,2018-09-03 15:34:52,unknown,Trikkalangode Landslip,"Trikkalangode, Malappuram, Kerala, IND",landslide,rain,,,11.16100669,76.12754726999998,India,IN,Kerala
+-1,2018-10-24 07:04:51,unknown,Construction Landslide in Jakkur,Navya Nagar in Jakkur,mudslide,construction,1.0,4.0,13.07696939,77.60271045,India,IN,Karnataka
+-1,2018-05-12 07:00:00,07:00,Mizoram Landslide near Zemabawk,"near Zemabawk, Aizawl, Mizoram, 796017",landslide,continuous_rain,4.0,0.0,23.73672831,92.7516868,India,IN,Mizoram
+-1,2018-10-13 20:19:42,16:00,Sanwara Landslide,National Highway 5 near Sonwara,landslide,construction,,,30.89560904,77.00451278999998,India,IN,Himachal Pradesh
+-1,2018-05-13 08:00:00,08:00,Minor Landslide on Mughal Road,"Mughal Road, Surankote, Punch, Jammu & Kashmir, 185121",landslide,unknown,0.0,0.0,33.635888490000006,74.51370901,India,IN,Jammu and Kashmir
+-1,2018-09-13 00:06:41,unknown,Landslip at Anpathi Monnam Mile Forest,"Anpathi moonnam mile forest, Begur Range, Wayanad, IND",landslide,monsoon,,,11.84413018,76.08364903,India,IN,Kerala
+-1,2018-08-18 00:44:05,unknown,Lower Mall Road Landslip,Lower Mall Road in Nainital,landslide,unknown,,,29.3841749,79.46310565999998,India,IN,Uttaranchal
+-1,2018-08-10 21:25:30,unknown,Bilaspur Landslides,"Bilaspur, Himachal Pradesh, IND",landslide,rain,0.0,0.0,31.34335179,76.76200670999998,India,IN,Himachal Pradesh
+-1,2018-08-01 04:00:00,,Landslides and slips occur after monsoon impacts India,Aralam forest in Kannur district,landslide,monsoon,,,11.96697752,75.80869049999998,India,IN,Kerala
+-1,2018-09-13 21:51:43,unknown,McLeod Ganj Landslide,near Kala Pul on the Dharamsala-McLeod Ganj road,other,rain,,,32.22681803,76.32377459,India,IN,Himachal Pradesh
+-1,2018-09-14 00:00:00,unknown,Lachen Lanslide September 2018,"Lachen, North District, Sikkim",landslide,continuous_rain,,,27.71646253,88.55668312999998,India,IN,Sikkim
+-1,2018-12-21 17:15:57,12:00,"Landslide near construction site of the Char Dham National Highway, Ukhimath","SH-36, Ukhimath, Rudraprayag, Uttarakhand, 246469",translational_slide,construction,8.0,4.0,30.51701952,79.09243030999998,India,IN,Uttaranchal
+-1,2018-09-19 00:44:05,unknown,Banasura Sugar Dam Landslides,"Banasura Sugar Dam, Kerala, India",landslide,monsoon,,,11.67186116,75.96235435,India,IN,Kerala
+-1,2018-12-18 16:10:33,12:00,Rock fall on Railroad tracks between Phiding and Mahur Stations,Railway between Phiding and Mahur station in Badarpur.,rock_fall,rain,0.0,0.0,25.19640994,93.13430585,India,IN,Assam
+-1,2018-08-16 15:34:52,unknown,Cherumkad Landslip,"Cherumkad, Athavand, Kerala, IND",landslide,rain,10.0,,10.86885351,76.03846722999998,India,IN,Kerala
+-1,2018-05-26 00:00:00,,Pakyong Subdivision Landslides cause 45 Road Blockages,"Road from Pakyong to Dikling and Rorathang, Pakyong, Sikkim, India",mudslide,downpour,0.0,0.0,27.232798090000003,88.59292517,India,IN,Sikkim
+-1,2018-08-21 05:00:12,unknown,Kuligad Landslide,"Kuligad, Thathri, Doda, Jammu & Kashmir, IND",landslide,rain,7.0,,33.1454521,75.78025690999998,India,IN,Jammu and Kashmir
+-1,2018-09-14 15:45:25,unknown,Itanagar - Naharlaugn Landslides,"Itanagar-Naharlaugn, Arunachal Pradesh, 791111",landslide,continuous_rain,5.0,,27.10350855,93.64513257,India,IN,Arunachal Pradesh
+-1,2018-09-28 21:31:34,07:00,Nilgiris Mountain Railway Landslips,"Kallar, Nilgiris District, Tamil Nadu, IND",landslide,unknown,,,11.3378713,76.88295958,India,IN,Tamil Nadu
+-1,2018-06-03 01:00:00,01:00,Namlalong Tamenglong Ward No.2 Landslide Destroys House,"Namlalong Ward No. 2, Tamenglong, Manipur",landslide,rain,0.0,2.0,24.98793655,93.49870413,India,IN,Manipur
+-1,2018-08-08 22:47:23,15:00,Belthangady Landslide,"Belthangady, Karnataka, IND",landslide,rain,0.0,0.0,12.98670911,75.27809658000001,India,IN,Karnataka
+-1,2018-08-19 17:30:04,unknown,Nelliampathy Landslide,"Nelliyampathy, Kerala, India",landslide,flooding,,,10.52955815,76.69262671,India,IN,Kerala
+-1,2018-09-24 19:23:59,04:00,Vidyagiri Residency Landslide,"Vidyagiri Residency, Outer Ring Road, Nagarabhavi, Bengaluru, Karnataka, 560072",mudslide,rain,,,12.95406833,77.52013277,India,IN,Karnataka
+-1,2018-05-29 00:00:00,,Sonamarg-Drass Stretch Landslide,"Shaitan Nallah, Sonamarg-Drass Stretch, NH-1, Kargil, Jammu & Kashmir, 194102",landslide,snowfall_snowmelt,0.0,0.0,34.31775167,75.54649874,India,IN,Jammu and Kashmir
+-1,2018-09-07 21:31:34,unknown,Plappally-Pampa Landslips,"Plappally-Pampa, Kerala, IND",landslide,rain,,,9.40363243,77.05364274,India,IN,Kerala
+-1,2018-09-25 01:26:51,unknown,Bhotli Landslide,"Bhotli, Gandoh area of Doda District, Kashmir, IND",landslide,rain,5.0,,33.049870899999995,75.94928866,India,IN,Jammu and Kashmir
+-1,2018-12-17 16:10:33,unknown,Cyclone Phethai Landslide in Vijayawada city,"Vijayawada city, India",landslide,tropical_cyclone,1.0,0.0,16.52140962,80.60751229,India,IN,Andhra Pradesh
+-1,2018-10-12 21:29:50,unknown,Salepur Block,"Salepur Block, Cuttack, Odisha, IND",landslide,rain,1.0,,20.47818279,86.106255,India,IN,Orissa
+-1,2018-08-17 00:00:00,,Munnar Hill Station Landslide,"Hill station, Idukki district, Kerala, India",rotational_slide,continuous_rain,0.0,0.0,10.1160933,77.14963250000001,India,IN,Kerala
+-1,2018-09-02 22:27:33,unknown,Parakkamala Landslip,"Parakkamala, Kannur, Kerala, IND",landslide,unknown,,,12.02218293,75.775,India,IN,Kerala
+-1,2018-08-13 16:49:50,03:00,Chakla Landslide,"Chakla, Himachal Pradesh, IND",mudslide,rain,4.0,,32.02547867,76.16692598999998,India,IN,Himachal Pradesh
+-1,2018-09-02 22:27:33,unknown,Sundrasi Landslide,"Sundrasi, Bharmour, Chamba, Himachal Pradesh",landslide,downpour,1.0,,32.44155342,76.53467166,India,IN,Himachal Pradesh
+-1,2018-08-18 01:09:58,10:00,Kullu-Manali Highway Landslide,Along the Kullu-Manali Highway near Raison,landslide,construction,0.0,0.0,32.060732509999994,77.13301332999998,India,IN,Himachal Pradesh
+-1,2018-08-13 20:06:27,unknown,Kandaghat Landslide,"Chakla Village, Kandaghat, Shimla, Himachal Pradesh, IND",landslide,rain,1.0,4.0,31.05513474,77.02399952,India,IN,Himachal Pradesh
+-1,2018-11-21 14:21:41,unknown,"Double Flow-Typle Landslide in Kerala, India","Kerala, India",landslide,unknown,,,9.99492836,76.5044632,India,IN,Kerala
+-1,2018-11-16 22:26:38,12:00,"Landslide at Chinnapallam, Kodaikanal, India","Kodaikanal, Dindigul, Tamil Nadu",debris_flow,tropical_cyclone,4.0,0.0,10.25289358,77.48190280999998,India,IN,Tamil Nadu
+-1,2018-08-08 22:25:03,12:00,Dharali Landslide,"Dharali, Uttarakhand, IND",landslide,rain,0.0,,30.821298950000003,78.23265711,India,IN,Uttaranchal
+-1,2018-08-08 22:25:11,18:00,Keezhanganam hill landslide," Keezhanganam, Kerala",landslide,rain,2.0,,9.74109526,76.71354671,India,IN,Kerala
+-1,2018-10-06 21:07:19,unknown,Mattikkunnu Hill Landslide,"Mattikkunnu Hill, Kannappankundu Village, Puthuppadi, Kozhikode, IND",landslide,downpour,,,11.50032205,75.9902751,India,IN,Kerala
+-1,2018-05-12 00:00:00,unknown,Chessore Area Landslide,"Chessore, Tuensang, Nagaland",landslide,continuous_rain,,,26.07821691,94.72071068,India,IN,Nagaland
+-1,2018-08-17 02:47:34,05:00,Pollachi-Valparai Road landslides,"""Hairpin Bend 3"", SH-78, Valparai, Coimbatore, Tamil Nadu, 642105",landslide,rain,0.0,,10.45147354,76.98339138999998,India,IN,Tamil Nadu
+-1,2018-08-12 22:10:04,16:00,Sangla Valley Landslide,Karcham-Sangla road,landslide,rain,0.0,0.0,31.42500223,78.26035018999998,India,IN,Himachal Pradesh
+-1,2018-05-10 11:00:00,11:00,Noney landslide along Imphal-Jiribam National Highway-37,"NH-37, Tamenglong, Manipur, 795147",translational_slide,continuous_rain,0.0,0.0,24.86388954,93.62191829,India,IN,Manipur
+-1,2018-08-30 04:00:00,,Farkhet Village Landslide,within the Farkhet village north of Ghat,landslide,unknown,2.0,1.0,30.27158781,79.44950952,India,IN,Uttaranchal
+-1,2018-08-13 14:16:30,14:00,Adyanpara Landslide,"Nilambur-Adyanpara Rd near Chaliyar Panchaya, Kerala, IND",landslide,rain,0.0,,11.30665848,76.20771335,India,IN,Kerala
+-1,2018-09-26 03:46:14,unknown,Bharmour Landslide,"Bharmour, Chamba, Himachal Pradesh, 176318",landslide,unknown,,,32.34525044,76.52057023,India,IN,Himachal Pradesh
+-1,2018-08-08 20:14:35,18:00,Karikkottakary Landslip,Ayyankunnu grama panchayat,mudslide,flooding,2.0,,12.04592412,75.73268747,India,IN,Kerala
+-1,2018-06-05 18:00:00,18:00,Lunglawn Semi-pucca Building Mudslide,"Lunglawn, Lunglei town, Mizoram, India",mudslide,continuous_rain,10.0,0.0,22.87370331,92.7581259,India,IN,Mizoram
+-1,2018-08-09 22:27:33,unknown,Thacharakolly Landslip,"Thacharakolly, Thirunelli, Wayand, Kerala, IND",landslide,monsoon,,,11.90505908,76.00043563,India,IN,Kerala
+-1,2018-06-01 00:00:00,,Uri Landslide Kills Jawan and Injures Army Officer,"Uri Sector, Jammu and Kashmir",landslide,unknown,1.0,1.0,34.08327655,74.03228332,India,IN,Jammu and Kashmir
+-1,2018-08-09 21:25:30,unknown,Madikeri-Mangaluru route landslide,Outside of Madikeri along the Madikeri-Mangaluru highway. Close enough to the city to allow for an alternative route to reach Madikeri.,landslide,unknown,,,12.41220889,75.73422934,India,IN,Karnataka
+-1,2018-08-08 23:01:38,10:00,Yeshwantpur–Karwar Express Landslip,Between Sirivagilu and Yedakumari stations in the western ghats,landslide,rain,0.0,0.0,12.80189359,75.59095835,India,IN,Karnataka
+-1,2018-09-02 22:27:33,unknown,Nihari Landslide,"Nihari, Himachal Pradesh",landslide,rain,,,31.107564080000003,77.21537741999998,India,IN,Himachal Pradesh
+-1,2018-05-15 00:00:00,,Kargil-Leh Landslide Kills Havildar,"NH-1, Khalsi, Leh (Ladakh), Jammu & Kashmir, 194106",landslide,unknown,2.0,1.0,34.30436709,76.93328667999998,India,IN,Jammu and Kashmir
+-1,2018-08-20 14:41:36,06:00,Kangra-Chandigarh National Highway Landslide,"Kangra-Chandigarh National Highway, Himachal Pradesh, IND",landslide,rain,0.0,0.0,31.49579417,76.23393204,India,IN,Himachal Pradesh
+-1,2018-05-20 00:00:00,,Champabari Landslide Collapses House,"Champabari, Jirania, Tripura, India",landslide,downpour,1.0,1.0,23.79260297,91.53090192,India,IN,Tripura
+-1,2018-08-09 22:27:33,unknown,Vythiri Landslide,"Vythiri, Wayanad, Kerala, 673576",landslide,monsoon,,,11.54868241,76.03927145999998,India,IN,Kerala
+-1,2018-08-08 20:14:35,unknown,Chamba Landslide,"Chamba Bypass, Surada, Chamba, Himachal Pradesh, 176310",landslide,rain,1.0,,32.55696156,76.12910569999998,India,IN,Himachal Pradesh
+-1,2018-08-18 04:00:00,04:00,landslide,670622,landslide,downpour,,,11.91014201,75.45875638999999,India,IN,Kerala
+-1,2018-09-11 21:45:19,unknown,Kakka City Landslide,"Kakka City, Konnathady Panchayat, Idukki District, Kerala",landslide,continuous_rain,,,9.94953321,77.04450095999998,India,IN,Kerala
+-1,2018-10-31 17:03:41,23:00,Massive landslide cuts Kohima-Dimapur road,"1 km away from Chumukedima police check gate on Kohima-Dimapur road, Dimapur, Nagaland, 797113",landslide,unknown,0.0,0.0,25.80836408,93.79016194,India,IN,Nagaland
+-1,2018-09-10 21:45:19,unknown,Shimla-Kalla Heritage Railway landslide.,"Shimla-Kalka Road, Chaura Maidan, Shimla, Himachal Pradesh, 171004",landslide,unknown,,,31.1026923,77.15932841,India,IN,Himachal Pradesh
+-1,2018-09-16 02:43:14,unknown,Thariyode Landslide,"Theriyode, Kerala, IND",landslide,unknown,,,11.65193314,76.00514552,India,IN,Kerala
+-1,2018-08-09 22:25:03,unknown,Leh Mudslide,"Leh, Himachal Pradesh, IND",mudslide,rain,0.0,0.0,34.16098224,77.55448943,India,IN,Jammu and Kashmir
+-1,2018-08-25 00:44:05,unknown,Naini Lake Landslip,"Naini Lake, India",landslide,unknown,,,29.38720379,79.46145342,India,IN,Uttaranchal
+-1,2018-09-14 00:00:00,unknown,Mangan Landslide,"Mangan, North District, Sikkim, IND",landslide,continuous_rain,,,27.49532869,88.5364844,India,IN,Sikkim
+-1,2018-09-03 16:46:23,unknown,Landslip along Pothundi-Nelliampathy,"Pothundi-Nelliampathy, Palakkad, Kerala, IND",landslide,unknown,,,10.52205416,76.64815403,India,IN,Kerala
+-1,2018-09-22 04:00:00,,Landslides in construction zones,"Dharamshala, Kangra, Himachal Pradesh",unknown,rain,,,32.22035575,76.31070832,India,IN,Himachal Pradesh
+-1,2018-08-08 22:25:03,20:00,Kand Village Landslide,"Kand village, about 20 km from Dharamsala",landslide,rain,0.0,0.0,32.17102661,76.41866145999998,India,IN,Himachal Pradesh
+-1,2018-08-08 23:01:38,unknown,Valook landslide,"Valook, Thinoor, Kerala, IND",landslide,rain,0.0,0.0,11.74045825,75.79592486,India,IN,Kerala
+-1,2018-08-09 21:26:51,04:00,Makkimala Landslide,"Makkimala, Tavinhal, Wayanad, Kerala, IND",landslide,monsoon,2.0,,11.86842559,75.95230556,India,IN,Kerala
+-1,2018-09-12 21:51:43,unknown,Driver dies in Mori area Landslide,"Mori, Uttarkashi, Uttarakhand, 249128",rock_fall,rain,1.0,,31.01884813,78.04493479,India,IN,Uttaranchal
+-1,2018-08-18 01:09:58,unknown,Kuranchery Landslide,"Kuranchery, Minalur, Kerala, IND",landslide,rain,12.0,,10.64244216,76.22495035,India,IN,Kerala
+-1,2018-09-01 03:28:33,unknown,Chamba - Tissa Landslide,"Chamba - Tissa, Himachal Pradesh, 176319",landslide,unknown,,,32.71989308,76.09863374000001,India,IN,Himachal Pradesh
+-1,2018-09-26 02:59:09,07:00,"Sep 25, 2018 Batote-Kishtwar Landslide","NH-244, Jangalwar, Doda, Jammu & Kashmir, IND",landslide,unknown,,,33.14419929,75.76778247,India,IN,Jammu and Kashmir
+-1,2018-08-20 14:41:36,unknown,Puttila in Bilinele village of Puttur taluk Landslide,"Puttila in Bilinele village of Puttur taluk, Karnataka, IND",landslide,rain,0.0,,12.71770821,75.56314853,India,IN,Karnataka
+-1,2018-09-03 15:34:52,unknown,River Bhagirathi Landslide,"Bhagirathi River, Rishikesh-Gangotri Highway, Uttarkashi, Uttarakhand, IND",landslide,unknown,14.0,1.0,30.29068049,78.48725976999998,India,IN,Uttaranchal
+-1,2018-08-17 01:09:58,unknown,Erumapetty Landslip,"Erumapetty, Kerala, IND",landslide,rain,3.0,,10.67604803,76.16521,India,IN,Kerala
+-1,2018-09-25 20:36:13,06:00,Circular Road Landslide,"Circular Road, Panjtirthi - Gujjar Nagar, Jammu City",landslide,downpour,,,32.74103796,74.87509308999998,India,IN,Jammu and Kashmir
+-1,2018-08-15 22:00:00,22:00,Wagamon Road Landslide in Teekkoy,"Wagamon Road, Vellikkulam, Teekoy, Erattupetta, Meenachil, Kottayam, Kerala",landslide,monsoon,4.0,3.0,9.700195890000002,76.87130509,India,IN,Kerala
+-1,2018-10-19 18:11:39,08:00,Acha-Mod Landslide,"Acha-Mod, Road that connects Kashighar tehsil with Doda District, 20 km from Doda Headquarters, India",landslide,construction,0.0,,33.212653270000004,75.36251229999998,India,IN,Jammu and Kashmir
+-1,2018-10-30 17:03:41,unknown,"Landslide closes highway, 1 dead",Jammu-Srinagar highway in Digol area,landslide,continuous_rain,1.0,,33.30077774,75.18148185999999,India,IN,Jammu and Kashmir
+-1,2018-05-20 00:00:00,,Dhanlekha Kaipengpara Landslide Collapses House,"Dhanlekha Kaipeng, Gomati district, Tripura, India",landslide,downpour,1.0,2.0,23.71701896,91.61577214,India,IN,Tripura
+-1,2018-10-10 01:26:39,unknown,Shongtong Landslide, Near the site of a new hydroelectric facility at Shongtong Karcham in Kinnaur,landslide,construction,,,31.51688414,78.2689368,India,IN,Himachal Pradesh
+-1,2018-09-26 00:17:22,unknown,Una Landslide,"Una, Himachal Pradesh, IND",landslide,downpour,,,31.46719805,76.2629766,India,IN,Himachal Pradesh
+-1,2018-08-20 14:41:36,unknown,Kishtwar Landslide,"Kishtwar, Jammu & Kashmir",rock_fall,unknown,4.0,9.0,33.315809650000006,75.76341339000001,India,IN,Jammu and Kashmir
+-1,2018-11-21 14:21:41,unknown,Landslide on Chandigargh-Manali HWY near Banala,"NH-3, Aut, Mandi, Himachal Pradesh, 175121",landslide,mining,0.0,0.0,31.70825083,77.18596778,India,IN,Himachal Pradesh
+-1,2018-08-28 04:00:00,,mangaluru-hassan SWR section landslides,Railway section between Bangaluru and Mangaluru,landslide,unknown,,,12.82257645,75.62131525000001,India,IN,Karnataka
+-1,2018-10-13 20:40:23,unknown,Rayagada Block Landslide,Rayagada block of Gajapati district,landslide,tropical_cyclone,16.0,,18.97213889,84.15813889,India,IN,Orissa
+-1,2018-08-08 21:25:30,unknown,Kuttampuzha - Pooyamkutty Road Landslides,"Kuttampuzha - Pooyamkutty Road, Kuttampuzha, Kerala, IND",landslide,rain,0.0,0.0,10.16699483,76.75872389,India,IN,Kerala
+-1,2018-10-12 17:20:34,unknown,Mundia Hill Landslide,Bishnupur village under Tigiria block near Cuttack ,landslide,tropical_cyclone,0.0,3.0,20.43251283,85.51345613000002,India,IN,Orissa
+-1,2018-09-28 02:58:43,unknown,Patti Dhank Landslide,"Patti Dhank, Shimla-Hatkoti Road, Himachal Pradesh, IND",landslide,monsoon,,,31.11122752,77.60624692,India,IN,Himachal Pradesh
+-1,2018-05-30 00:00:00,,Rockslide on Sonamarg-Drass stretch Buries Truck,"NH-1, Kargil, Jammu & Kashmir, 194102",rock_fall,rain,0.0,0.0,34.309258789999994,75.53528588,India,IN,Jammu and Kashmir
+-1,2018-08-29 05:00:12,unknown,Kheri Landslide,"Kheri, Jammu, Jammu & Kashmir, IND",landslide,rain,,,32.79349919,74.82127414,India,IN,Jammu and Kashmir
+-1,2018-09-17 04:22:14,unknown,North Sikkim Landslides,National Highway between Mangan and Chungthang.,landslide,rain,,,27.54255403,88.62957833999998,India,IN,Sikkim
+-1,2018-10-29 13:33:58,unknown,Landslide in Nagaland cuts off Impl-Dmpur road,"Imphal-Dimapur road near Kukidolong village, Nagaland",landslide,mining,0.0,0.0,25.7685,93.82005556,India,IN,Nagaland
+-1,2018-05-29 00:00:00,,Kargu-Srinagar road Landslide in Drass,"NH-1, Kargil, Jammu & Kashmir, 194102",landslide,rain,0.0,0.0,34.43134194,75.74123394,India,IN,Jammu and Kashmir
+-1,2018-12-18 16:10:33,unknown,Landslide on Jammu-Srinagar National Highway in Ramban,Jammu-Srinagar National Highway in Ramban District,rock_fall,snowfall_snowmelt,,,33.24019317,75.23888988999998,India,IN,Jammu and Kashmir
+-1,2018-08-16 05:00:00,05:00,Nenmara Landslide Kills 7 during Kerala Floods,"Cherumkattu, Nenmara, Palakkad, Kerala, 678508",landslide,monsoon,8.0,,10.6012346,76.61007121,India,IN,Kerala
+-1,2018-08-01 04:00:00,,Landslides and slips occur after monsoon impacts India,Aralam forest in Kannur district,landslide,monsoon,,,11.96697752,75.80869049999998,India,IN,Kerala
+-1,2018-11-05 19:11:56,unknown,Landslide hit the Jammu-Srinagar highway,"Jammu-Srinagar highway in Battery Chashma area, Ramban, Jammu & Kashmir, 182144",landslide,continuous_rain,3.0,,33.23064797,75.25138307,India,IN,Jammu and Kashmir
+-1,2018-08-15 00:00:00,unknown,"Multiple landslides in Kerala, India",Across Kerala,unknown,downpour,,,9.89957093,76.98511193,India,IN,Kerala
+-1,2018-09-14 00:00:00,unknown,Mangshilla Landslide,"Mangshilla, North District, Sikkim, IND",landslide,continuous_rain,,,27.45377772,88.52426486,India,IN,Sikkim
+-1,2018-11-22 14:21:41,unknown,Landslide on Kullu Manali Road,"Manali, Kullu, Himachal Pradesh",landslide,unknown,0.0,0.0,32.23427242,77.18888332,India,IN,Himachal Pradesh
+-1,2018-12-15 16:10:33,11:00,Landslide near Ramsu,Occured at Gangroo near Ramsu,landslide,snowfall_snowmelt,0.0,0.0,33.33197566,75.20070998999998,India,IN,Jammu and Kashmir
+-1,2018-08-09 22:25:11,unknown,Pithoragarh Landslide,"Pithoragarh, Uttarakhand, IND",landslide,rain,1.0,,30.04014521,80.31354955,India,IN,Uttaranchal
+-1,2018-05-14 03:00:00,03:00,Construction Site Landslide,Ganga Maya Park,landslide,construction,1.0,1.0,27.03596051,88.26257359,India,IN,West Bengal
+-1,2018-08-25 21:51:49,unknown,Munnar Road Landslip,"Munnar, Devikulam, Idukki, Kerala",landslide,monsoon,,,10.08673984,77.06304482999998,India,IN,Kerala
+-1,2018-08-17 17:30:04,10:00,Hilltop Landslide in Upputhode,"Upputhode, Idukki, Kerala, India",landslide,flooding,4.0,,9.88032214,77.00665997,India,IN,Kerala
+-1,2018-08-19 14:41:36,unknown,Kumily Panchayat Waste Management Plant Landslide,"Kumily, Peerumade, Idukki, Kerala",landslide,rain,,,9.61891211,77.14082618,India,IN,Kerala
+-1,2018-09-24 20:36:19,16:00,Bhakra Dam Landslide,"Bhakra Dam, Bilaspur, IND",landslide,unknown,,,31.40953517,76.43305805000001,India,IN,Himachal Pradesh
+-1,2018-09-25 19:11:04,unknown,Mandi Town Landslide,"NH3, Mandi Town, Kullu, Himachal Pradesh, IND",landslide,continuous_rain,0.0,,31.70552778,76.93438888999998,India,IN,Himachal Pradesh
+-1,2018-05-09 00:00:00,,Rajouri landslide buries girl,"Rajouri district, Jammu and Kashmir, India",landslide,rain,1.0,0.0,33.370670000000004,74.31965599999998,India,IN,Jammu and Kashmir
+-1,2018-09-23 03:46:14,unknown,"Sep 23, 2018 Kheeri Landslide",Road near Jammu-Srinagar highway blocked due to landslide in Kherri following continuous rainfall.,landslide,continuous_rain,,,32.794494590000006,74.82074177,India,IN,Jammu and Kashmir
+-1,2018-08-09 22:27:33,10:00,Kurichiyarmala Debris Flow,"Kurichiyarmala (Kurichiar Mala), Wayanad, Kerala, IND",debris_flow,monsoon,,,11.58288514,75.96672472,India,IN,Kerala
+-1,2018-08-10 21:25:30,02:00,Neriamangalam Landslides,"Neriamangalam, Kerala, IND",landslide,flooding,0.0,0.0,10.05680488,76.76673339,India,IN,Kerala
+-1,2018-08-10 00:00:00,unknown,Wayanad District Landslides in Kerala,"Wayanad district, Kerala",landslide,continuous_rain,1.0,,11.62513002,76.12122789,India,IN,Kerala
+-1,2018-08-05 21:51:49,19:00,Keezhanganam Landslide,"Keezhanganam, Kannur, Kerala, IND",landslide,rain,2.0,,12.00218517,75.77401073,India,IN,Kerala
+-1,2018-08-29 00:00:00,,Kot Village Landslide in Tehri District,"SH-8, Tehri Sub-District, Tehri Garhwal, Uttarakhand, 249145",debris_flow,downpour,7.0,1.0,30.35948514,78.37742808999998,India,IN,Uttaranchal
+-1,2018-08-18 00:00:00,unknown,Yedekumeri Railway Station,"Yedekumeri Railway Station, Shiradi Ghat, India",landslide,rain,,,12.82302425,75.62223576000001,India,IN,Karnataka
+-1,2018-10-29 20:57:33,19:00,Digdool Ramban Landslide,"Jammu-Srinagar National Highway, Digdool, Ramban",landslide,unknown,1.0,,33.3059579,75.17356727,India,IN,Jammu and Kashmir
+-1,2018-08-15 00:00:00,,Mutton Village Landslide,"Mutton, Idukki District, India",landslide,downpour,1.0,4.0,9.84283264,76.73793469999998,India,IN,Kerala
+-1,2018-08-16 00:00:00,15:00,Coimbatore landslide,Occurred on a private road near Sholayar Dam Power House II.,landslide,rain,1.0,,10.3031161,76.87197005,India,IN,Tamil Nadu
+-1,2018-05-08 00:00:00,,Lambagad Rubble Disrupts Pilgrimage,"Lambagad (लम्बगद), Uttarakhand, 246443 India",rock_fall,rain,0.0,0.0,30.65160517,79.52008975999999,India,IN,Uttaranchal
+-1,2018-06-14 03:00:00,03:00,Kattipara Landslide,"Kattippara, Kozhikode Sub-District, Kozhikode, Kerala",landslide,continuous_rain,14.0,,11.46851,75.94339999999998,India,IN,Kerala
+-1,2018-05-29 00:00:00,,Udaynagar Retaining Wall Landslide,"Udaynagar near KPT, Mangalore City, Karnataka, India",landslide,downpour,1.0,0.0,12.89375619,74.85580684,India,IN,Karnataka
+-1,2018-08-08 21:25:30,23:00,5 Deaths Caused by Nilambur Landslide,"Near Adyanpara waterfalls, Malappuram, Kerala, IND",landslide,rain,6.0,,11.36670899,76.22109652999998,India,IN,Kerala
+-1,2018-09-27 04:00:00,unknown,Landslide closes national highway,"Banihal, Ramban, Jammu &amp; Kashmir",unknown,unknown,,,33.44264758,75.1915163,India,IN,Jammu and Kashmir
+-1,2018-10-10 01:26:39,05:00,Oct 9 Digdol Landslide,"NH 44, Digdole, Ramban, IND",landslide,rain,,,33.29950376,75.18115668,India,IN,Jammu and Kashmir
+-1,2018-08-09 22:27:33,unknown,Boys Town Land Subsidence,"Priyadarshini, Boys Town, Wayanad, Kerala, IND",other,monsoon,,,11.83926355,75.91755805000001,India,IN,Kerala
+-1,2018-10-15 06:36:21,unknown,Lateral Spread in Thrissur,Across the highlands of Kerala,creep,continuous_rain,,,10.52371038,76.2145574,India,IN,Kerala
+-1,2018-08-15 13:05:20,unknown,Gunadala Hill Landslip,Gunadala hill slope,landslide,unknown,0.0,0.0,16.515960959999997,80.65421245,India,IN,Andhra Pradesh
+-1,2018-08-15 00:00:00,00:00,Malappuram Landslides in Peringavu,"Peringave, Vazhayur, Ernad, Malappuram, Kerala",mudslide,continuous_rain,12.0,2.0,11.19838929,75.89666866,India,IN,Kerala
+-1,2018-09-23 17:04:34,unknown,"Sep 23, 2018 Chamba Landslide","Chamba District, Himachal Pradesh, India",landslide,monsoon,,,32.55707007,76.12318338999998,India,IN,Himachal Pradesh
+-1,2018-09-24 20:36:13,23:00,Doda-Thathri Road Landslide,"Puldoda Bhadarwah Road, Doda, Jammu & Kashmir, 182201",landslide,rain,,,33.07376025,75.60805647,India,IN,Jammu and Kashmir
+-1,2018-08-09 21:19:10,08:00,Adimali Landslides,"Adimali, Devikulam, Idukki, Kerala",landslide,rain,5.0,2.0,10.01471,76.94682999999998,India,IN,Kerala
+-1,2018-09-23 03:46:14,unknown,"Sep 23, 2018 Samroli Landslide","NH-44, Samroli, Udhampur, Jammu & Kashmir, 182141",landslide,continuous_rain,,,32.99132714,75.19803944,India,IN,Jammu and Kashmir
+-1,2018-09-01 22:27:33,unknown,Landslip Sakleshpur - Somwarpet,"Sakleshpur - Somwarpet, Karnataka, IND",landslide,monsoon,,,12.62707413,75.93057114999998,India,IN,Karnataka
+-1,2018-10-09 01:26:39,unknown,Bali Chowki Landslide,"NH-305 between Rampur and Aut, at Bali Chowki",landslide,rain,,,31.6891217,77.27867698999998,India,IN,Himachal Pradesh
+-1,2018-08-18 08:00:00,08:00,Landslides in Coorg Karnataka,571218,landslide,downpour,10.0,25.0,12.21522844,75.84626677999998,India,IN,Karnataka
+-1,2018-09-16 02:43:14,unknown,Sevok Landslide,"NH-10, Sevok, West Bengal, 734320",landslide,unknown,,,26.91576299,88.46218716000001,India,IN,West Bengal
+-1,2018-09-13 21:51:43,unknown,Rambhi - Teesta Bazar Landslide,"NH-10, , West Rambhi - Teesta Bazar, Rengal, 734226",landslide,downpour,,,27.01454392,88.43616783999998,India,IN,West Bengal
+-1,2018-09-23 03:46:14,unknown,"Sep 23, 2018 Ramsoo Landslide","NH-44, Ramsoo, Ramban, Jammu & Kashmir, 182145",landslide,continuous_rain,,,33.33480589,75.19625509,India,IN,Jammu and Kashmir
+-1,2018-11-23 14:21:41,unknown,"Mudslide in Talamudipi Village, India","Talamudipi, Galiveedu, India",mudslide,other,4.0,0.0,15.67935597,78.3501421,India,IN,Andhra Pradesh
+-1,2018-08-10 21:25:30,12:00,Uttarakashi-Gangotri Hwy Landslide,"Surakki Village, Uttarakhand, IND",landslide,rain,0.0,0.0,30.917143990000003,78.68361831,India,IN,Uttaranchal
+-1,2018-07-30 04:00:00,unknown,Tuensang District Landslides,"Sotokur, Tuensang, Nagaland",landslide,continuous_rain,,,26.13179516,94.78584429,India,IN,Nagaland
+-1,2018-08-16 00:00:00,,Madikeri Landslide Causes Building to Fall Down a Hill,"near Muthappa Temple, Madikeri, Kodagu, Karnataka",mudslide,continuous_rain,4.0,0.0,12.43205911,75.73750346999998,India,IN,Karnataka
+-1,2018-08-02 20:50:01,unknown,Kurseong Landslide,"Kurseong, 32 kilometres (20 miles) away from the popular hill station of Darjeeling.",landslide,rain,0.0,0.0,26.87653701,88.27487677,India,IN,West Bengal
+-1,2018-09-15 02:32:09,unknown,Gangtok Landslide September 2018,"Gangtok, East District, Sikkim, 737101",landslide,continuous_rain,,,27.3313961,88.6138098,India,IN,Sikkim
+-1,2018-08-14 14:16:30,16:00,Shiradi Ghat Landslides,Shiradi Ghat near Gundya,landslide,monsoon,0.0,0.0,12.83154628,75.58689194999998,India,IN,Karnataka
+-1,2018-08-06 20:31:20,unknown,Theog-Hatkoti road Blocked by Landslide,Along the Theog-Hatkoti Hwy near Nihari ,landslide,rain,0.0,0.0,31.12029184,77.35887837,India,IN,Himachal Pradesh
+-1,2018-11-09 20:08:11,unknown,Laborer from Jharkhand dies in landslip,"Construction site at Yedappalli near Conoor, Nilgiris, Tamil Nadu, India",mudslide,construction,1.0,3.0,11.37397222,76.82925,India,IN,Tamil Nadu
+-1,2018-05-14 00:00:00,,Landslide in Tung Damages Houses,"Gairigaon, Kurseong, Darjiling, West Bengal, 734224",landslide,rain,0.0,0.0,26.9310409,88.29964796999998,India,IN,West Bengal

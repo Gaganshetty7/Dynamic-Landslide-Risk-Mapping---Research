@@ -1,0 +1,136 @@
+OID,event_date,event_time,event_title,location_description,landslide_category,landslide_trigger,fatality_count,injury_count,latitude,longitude,country_name,country_code,admin_division_name
+-1,2016-08-02 22:30:00,22:00,"Malshej ghat, Maharashtra, India","Malshej ghat, Maharashtra, India",rock_fall,monsoon,0.0,0.0,19.3421,73.7735,India,IN,Maharashtra
+-1,2016-07-11 23:00:00,23:00,"North Point Colony, Akuluto, Nagaland, India","North Point Colony, Akuluto, Nagaland, India",landslide,unknown,0.0,0.0,26.1699,94.4922,India,IN,Nagaland
+-1,2016-07-12 00:00:00,,"Gaunsawaddo, Mapusa, Goa, India","Gaunsawaddo, Mapusa, Goa, India",landslide,monsoon,0.0,0.0,15.6019,73.80929999999998,India,IN,Goa
+-1,2016-12-16 00:00:00,,Landslide on Railway,Railway between Kallar and Hillgrove,landslide,tropical_cyclone,0.0,0.0,11.328578,76.903045,India,IN,Tamil Nadu
+-1,2016-06-23 09:00:00,09:00,"Vollant, Vasco, behind the KTC bus stand, Goa, India","Vollant, Vasco, behind the KTC bus stand, Goa, India",rock_fall,downpour,0.0,0.0,15.3739,73.89109999999998,India,IN,Goa
+-1,2016-08-05 00:00:00,,Babrang village under Jang circle in Tawang district,Babrang village under Jang circle in Tawang district,landslide,downpour,0.0,3.0,27.5754,91.9754,India,IN,Arunachal Pradesh
+-1,2016-10-12 00:00:00,,Mirik,Mirik,landslide,downpour,0.0,0.0,26.8861,88.1704,India,IN,West Bengal
+-1,2016-08-29 08:00:00,08:00,Landslide on Gangotri Highway,"Gangotri Highway, Uttarakhand, India",landslide,rain,0.0,1.0,30.995694,78.93631399999998,India,IN,Uttaranchal
+-1,2016-08-10 20:00:00,20:00,Landslide in Munsyari,"Munsyari, Pithoragarh, Uttarakhand, India",landslide,continuous_rain,1.0,0.0,30.070512,80.237218,India,IN,Uttaranchal
+-1,2016-09-01 00:00:00,,Landslide in Silchar,"Silchar, Assam, India",landslide,flooding,4.0,0.0,24.768609,92.821182,India,IN,Assam
+-1,2016-11-16 00:00:00,,Landslide near Katteri Park,"Katteri Park, Tamil Nadu, India",landslide,rain,0.0,0.0,11.329547,76.801586,India,IN,Tamil Nadu
+-1,2016-07-20 00:00:00,,"Rimbik, Darjeeling, West Bengal state, India","Rimbik, Darjeeling, West Bengal state, India",landslide,downpour,3.0,0.0,27.1176,88.10689999999998,India,IN,West Bengal
+-1,2016-07-02 09:00:00,09:00,"Highway 22, near Borag Bypass, near Solan, Himachal Pradesh, India","Highway 22, near Borag Bypass, near Solan, Himachal Pradesh, India",rock_fall,downpour,1.0,4.0,30.89221723,77.09003076,India,IN,Himachal Pradesh
+-1,2016-07-07 00:00:00,,"Blue Metal Quarry, Kondayanpatti, Madurai District, India","Blue Metal Quarry, Kondayanpatti, Madurai District, India",rock_fall,mining,3.0,1.0,10.0545,78.02979999999998,India,IN,Tamil Nadu
+-1,2016-07-10 00:00:00,,"National Highway 2, near Kohima, Nagaland, India","National Highway 2, near Kohima, Nagaland, India",landslide,downpour,0.0,0.0,25.7902,94.1318,India,IN,Nagaland
+-1,2016-07-28 23:00:00,23:00,"Ngur, near Mizoram-Myanmar border, India","Ngur, near Mizoram-Myanmar border, India",landslide,continuous_rain,2.0,6.0,23.5397,93.3783,India,IN,Mizoram
+-1,2016-05-18 08:00:00,08:00,"Sonachirra, Karimganj district, Assam, India","Sonachirra, Karimganj district, Assam, India",landslide,continuous_rain,5.0,0.0,24.4638,92.4943,India,IN,Assam
+-1,2016-04-22 02:30:00,02:00,"Tawang, Arunachal Pradesh","Tawang, Arunachal Pradesh",landslide,continuous_rain,17.0,0.0,27.5799,91.8569,India,IN,Arunachal Pradesh
+-1,2016-05-18 08:00:00,08:00,"Ramchandi , Hailakandi District, Assam, India","Ramchandi , Hailakandi District, Assam, India",landslide,continuous_rain,1.0,0.0,24.5308,92.5121,India,IN,Assam
+-1,2016-10-12 00:00:00,,between Siliguri and Sevak,between Siliguri and Sevak,landslide,downpour,0.0,0.0,26.8692,88.46949999999998,India,IN,West Bengal
+-1,2016-10-15 00:00:00,,Zero near Kurseong,Zero near Kurseong,landslide,unknown,0.0,0.0,26.888,88.2796,India,IN,West Bengal
+-1,2016-07-10 08:30:00,08:00,"Ahmednagar-Thane Road , Malshej Ghat, Maharashtra, India","Ahmednagar-Thane Road , Malshej Ghat, Maharashtra, India",landslide,unknown,1.0,0.0,19.34,73.7746,India,IN,Maharashtra
+-1,2016-07-26 23:00:00,23:00,"Jwagdhar village, Sangrah, Sirmaur district, Himachal Pradesh, India","Jwagdhar village, Sangrah, Sirmaur district, Himachal Pradesh, India",rock_fall,downpour,2.0,2.0,30.6935,77.42659999999998,India,IN,Himachal Pradesh
+-1,2016-07-26 23:00:00,23:00,"Finchaytaar, Lodhoma, Darjeeling, India","Finchaytaar, Lodhoma, Darjeeling, India",landslide,downpour,0.0,0.0,27.1027,88.12179999999998,India,IN,West Bengal
+-1,2016-05-18 08:00:00,08:00,"Bilaipur, Hailakandi district, Assam, India","Bilaipur, Hailakandi district, Assam, India",landslide,continuous_rain,2.0,0.0,24.5202,92.7239,India,IN,Assam
+-1,2016-06-26 00:00:00,,"Goddess Nijabankeswari Temple, Digapahandi, Ganjam district, Odisha, India","Goddess Nijabankeswari Temple, Digapahandi, Ganjam district, Odisha, India",landslide,downpour,0.0,0.0,19.3805,84.5699,India,IN,Orissa
+-1,2016-11-16 00:00:00,,Landslide at Mettupalayam,"Mettupalayam, Tamil Nadu, India",landslide,rain,0.0,0.0,11.28965,76.94171,India,IN,Tamil Nadu
+-1,2016-10-12 00:00:00,,Legship,Legship,landslide,continuous_rain,0.0,0.0,27.2676,88.2891,India,IN,Sikkim
+-1,2016-03-07 00:00:00,,Chhindwara,Chhindwara,landslide,unknown,3.0,0.0,22.1337,78.8979,India,IN,Madhya Pradesh
+-1,2016-06-02 02:00:00,02:00,Gunadala hill of Vijayawada,Gunadala hill of Vijayawada,rock_fall,downpour,1.0,1.0,16.5145,80.6526,India,IN,Andhra Pradesh
+-1,2016-08-09 00:00:00,,Landslide in Manali,"Manali, Himachal Pradesh, India",landslide,downpour,0.0,1.0,31.70779,76.932771,India,IN,Himachal Pradesh
+-1,2016-06-26 00:00:00,,"Raigad Fort, Raigad Fort Natural Reserve, Maharashtra, India","Raigad Fort, Raigad Fort Natural Reserve, Maharashtra, India",rock_fall,rain,1.0,0.0,18.241,73.4469,India,IN,Maharashtra
+-1,2016-12-09 00:00:00,,Landslide in Siunaguda,Siunaguda village under Jharigaon block in Odisha’s Nabarangpur district,landslide,other,3.0,3.0,19.641991,82.354055,India,IN,Orissa
+-1,2016-04-04 00:00:00,,Hanjishat village in Handwara area of Kupwara district,Hanjishat village in Handwara area of Kupwara district,landslide,continuous_rain,0.0,0.0,34.4002,74.27979999999998,India,IN,Jammu and Kashmir
+-1,2016-08-07 00:00:00,,"Landslide at Satpura National Park, India","Jatashankar, Satpura National Park, India",landslide,unknown,2.0,7.0,22.479713,77.970495,India,IN,Madhya Pradesh
+-1,2016-07-03 22:00:00,22:00,"Malshej ghat, Maharashtra, India","Malshej ghat, Maharashtra, India",rock_fall,monsoon,0.0,0.0,19.336,73.7793,India,IN,Maharashtra
+-1,2016-08-16 00:00:00,,Landslide at Longding,"Longding, India",landslide,other,1.0,0.0,26.88161,95.399897,India,IN,Arunachal Pradesh
+-1,2016-06-17 00:00:00,,"Urni, Satluj river, Kinnaur district, Himachal Pradesh, India","Urni, Satluj river, Kinnaur district, Himachal Pradesh, India",rock_fall,monsoon,0.0,0.0,31.5124,78.1181,India,IN,Himachal Pradesh
+-1,2016-07-28 00:00:00,,"Dolma Lhakang complex, Lumla, Tawang,  Arunachal Pradesh, India","Dolma Lhakang complex, Lumla, Tawang,  Arunachal Pradesh, India",landslide,monsoon,0.0,0.0,27.5748,91.8644,India,IN,Arunachal Pradesh
+-1,2016-01-14 05:15:00,05:00,NH10 in Rangpo,NH10 in Rangpo,rock_fall,unknown,1.0,5.0,27.1758,88.52939999999998,India,IN,Sikkim
+-1,2016-07-31 00:00:00,,"Janki Chatti, Uttarakhand, India","Janki Chatti, Uttarakhand, India",landslide,continuous_rain,0.0,5.0,30.9753,78.4375,India,IN,Uttaranchal
+-1,2016-08-07 00:00:00,,"Parmandal, Jammu","Parmandal, Jammu",landslide,continuous_rain,1.0,0.0,32.6987,75.0582,India,IN,Jammu and Kashmir
+-1,2016-07-23 23:00:00,23:00,"road leading to Patala Ganga and the ropeway in Srisailam, Andhra Pradesh, India","road leading to Patala Ganga and the ropeway in Srisailam, Andhra Pradesh, India",rock_fall,downpour,0.0,0.0,16.0781,78.8743,India,IN,Andhra Pradesh
+-1,2016-07-19 00:00:00,,"Rongthragittim Songittal village, near Sibbari, South Garo Hills District, Meghalaya, India","Rongthragittim Songittal village, near Sibbari, South Garo Hills District, Meghalaya, India",translational_slide,continuous_rain,0.0,0.0,25.203,90.5573,India,IN,Meghalaya
+-1,2016-08-07 00:00:00,,Reasi,Reasi,landslide,continuous_rain,0.0,0.0,33.0716,74.839,India,IN,Jammu and Kashmir
+-1,2016-04-22 21:30:00,21:00,"Thongleng village, Lumla, Tawang, Arunachal Pradesh, India","Thongleng village, Lumla, Tawang, Arunachal Pradesh, India",landslide,continuous_rain,2.0,4.0,27.5523,91.752,India,IN,Arunachal Pradesh
+-1,2016-06-29 00:00:00,,"Nandprayag, Uttarakhand, India","Nandprayag, Uttarakhand, India",landslide,downpour,0.0,0.0,30.3299,79.3206,India,IN,Uttaranchal
+-1,2016-06-28 00:00:00,,"PHC Cansaulim, Goa, India","PHC Cansaulim, Goa, India",landslide,downpour,0.0,0.0,15.3455,73.89759999999998,India,IN,Goa
+-1,2016-07-17 00:00:00,,"Narendranagar bypass on the Rishikesh-Gangotri national highway,Tehri Garhwal district, Uttarakhand, India","Narendranagar bypass on the Rishikesh-Gangotri national highway,Tehri Garhwal district, Uttarakhand, India",landslide,downpour,4.0,0.0,30.1642,78.2936,India,IN,Uttaranchal
+-1,2016-08-03 09:00:00,09:00,"Lavasa near Ekaant Hotel Resort in Davse, Pune District, India","Lavasa near Ekaant Hotel Resort in Davse, Pune District, India",landslide,downpour,0.0,0.0,18.3978,73.5086,India,IN,Maharashtra
+-1,2016-07-31 23:00:00,23:00,"Hanogi on the Mandi-Kullu National Highway (NH-21), Himachal Pradesh, India","Hanogi on the Mandi-Kullu National Highway (NH-21), Himachal Pradesh, India",landslide,rain,0.0,2.0,31.6865,77.10429999999998,India,IN,Himachal Pradesh
+-1,2016-07-01 00:00:00,,"Old Inspection Bungalow, Bhalukpong town, West Kameng, Arunachal Pradesh, India","Old Inspection Bungalow, Bhalukpong town, West Kameng, Arunachal Pradesh, India",landslide,downpour,5.0,3.0,27.0136,92.6351,India,IN,Arunachal Pradesh
+-1,2016-08-07 03:00:00,03:00,Kheri near Udhampur,Kheri near Udhampur,landslide,continuous_rain,0.0,0.0,32.9041,75.09109999999998,India,IN,Jammu and Kashmir
+-1,2016-03-26 00:00:00,,Jammu-Srinagar national highway,Jammu-Srinagar national highway,landslide,continuous_rain,5.0,5.0,33.04965334,75.29048614,India,IN,Jammu and Kashmir
+-1,2016-07-16 15:00:00,15:00,"Kulashekara-Konguru Mutt Road (Kongoor Mutt Road) near Mangaluru Junction-Panambur Railway line, near Mangaluru, India","Kulashekara-Konguru Mutt Road (Kongoor Mutt Road) near Mangaluru Junction-Panambur Railway line, near Mangaluru, India",landslide,construction,0.0,0.0,12.8962,74.8859,India,IN,Karnataka
+-1,2016-06-21 00:00:00,,"Jammu-Srinagar national highway at Samroli, India","Jammu-Srinagar national highway at Samroli, India",landslide,downpour,0.0,0.0,32.99,75.1892,India,IN,Jammu and Kashmir
+-1,2016-12-23 00:00:00,,Mudslide at Hiranandani Estate,"Hiranandani Estate, Patlipada, Thane, Maharashtra, India",mudslide,construction,1.0,5.0,19.241559,72.97031199999998,India,IN,Maharashtra
+-1,2016-08-16 00:00:00,,Landslide in Dzongu,"Dzongu, Sikkim, India",landslide,rain,0.0,0.0,27.593,88.492,India,IN,Sikkim
+-1,2016-10-24 08:00:00,08:00,Landslide at Illegal Quarry,"illegal stone quarry in Anjira mouza adjoining Expressway-200, about 20 km from Chandikhole, India",landslide,mining,1.0,0.0,20.83341,86.03500799999999,India,IN,Orissa
+-1,2016-07-20 00:00:00,,"Noonmati, Guwahati, Assam, India","Noonmati, Guwahati, Assam, India",landslide,rain,0.0,0.0,26.1966,91.802,India,IN,Assam
+-1,2016-08-21 00:00:00,,Landslide in Kinner Kailash,"Kinner Kailash, Himachal Pradesh",landslide,rain,1.0,0.0,31.452060000000003,78.40130300000001,India,IN,Himachal Pradesh
+-1,2016-06-12 00:00:00,,"on road between Mon and Tobu near Telangsao Hydro project , Nagaland, India","on road between Mon and Tobu near Telangsao Hydro project , Nagaland, India",landslide,continuous_rain,0.0,0.0,26.1677,94.2442,India,IN,Nagaland
+-1,2016-07-25 12:30:00,12:00,"Imphal-Dimapur road  in Tadubi, Senapati district, Manipur, India","Imphal-Dimapur road  in Tadubi, Senapati district, Manipur, India",landslide,continuous_rain,0.0,1.0,25.48,94.1383,India,IN,Manipur
+-1,2016-07-02 08:00:00,08:00,"43 km-point on Mughal Road, Poonch district, Jammu and Kashmir, India","43 km-point on Mughal Road, Poonch district, Jammu and Kashmir, India",landslide,unknown,0.0,0.0,33.6296,74.52639999999998,India,IN,Jammu and Kashmir
+-1,2016-12-15 00:00:00,,Landslide at Noonmati Nijarapar,"Noonmati Nijarapar, Assam, India",landslide,unknown,1.0,0.0,26.191688000000003,91.810079,India,IN,Assam
+-1,2016-09-05 00:00:00,,Landslide in Wokha-Merapani Road,"Wokha, India",landslide,rain,0.0,0.0,26.092493,94.257523,India,IN,Nagaland
+-1,2016-07-09 23:00:00,23:00,"Koramangala, Bengaluru, Karnataka, India","Koramangala, Bengaluru, Karnataka, India",mudslide,construction,3.0,1.0,12.9368,77.6177,India,IN,Karnataka
+-1,2016-08-28 00:00:00,,Landslide at Gangnani,"Gangnani, Uttarakhand, India",landslide,rain,1.0,0.0,30.922325,78.68137899999998,India,IN,Uttaranchal
+-1,2016-07-28 23:00:00,23:00,"Government Middle School (GMS) Kiphire station “B”, Kiphire, Nagaland, India","Government Middle School (GMS) Kiphire station “B”, Kiphire, Nagaland, India",landslide,downpour,0.0,0.0,25.8702,94.7844,India,IN,Nagaland
+-1,2016-10-17 07:00:00,07:00,Ferozeguda,Ferozeguda,mudslide,construction,1.0,3.0,17.4655,78.4606,India,IN,Telangana
+-1,2016-12-22 00:00:00,,Landslide in Coonoor,"Coonoor, Tamil Nadu, India",landslide,construction,4.0,1.0,11.35008,76.791735,India,IN,Tamil Nadu
+-1,2016-08-07 00:00:00,,"Seri, Ramban","Seri, Ramban",landslide,downpour,0.0,0.0,33.2483,75.21309999999998,India,IN,Jammu and Kashmir
+-1,2016-05-18 08:00:00,08:00,"Bilaipur, Hailakandi district, Assam, India","Bilaipur, Hailakandi district, Assam, India",landslide,continuous_rain,2.0,0.0,24.5204,92.7264,India,IN,Assam
+-1,2016-09-11 00:00:00,,"Landslide kills Army colonel, wife on Badrinath highway","Badrinath Highway, between Pandukeshwar and Joshimath, Uttarakhand",unknown,unknown,2.0,2.0,30.59661,79.569767,India,IN,Uttaranchal
+-1,2016-07-13 23:00:00,23:00,"Chandanpur village, Maharajpur, Kanpur, India","Chandanpur village, Maharajpur, Kanpur, India",mudslide,monsoon,2.0,3.0,26.3221,80.47029999999998,India,IN,Uttar Pradesh
+-1,2016-07-07 00:00:00,,"Kamrup district, Assam, India","Kamrup district, Assam, India",landslide,continuous_rain,2.0,2.0,25.9611,91.3681,India,IN,Assam
+-1,2016-04-13 13:00:00,13:00,a construction site on Tiger Hill Road,a construction site on Tiger Hill Road,mudslide,construction,1.0,0.0,11.3464,76.80759999999998,India,IN,Tamil Nadu
+-1,2016-06-24 23:00:00,23:00,"Maya Bar, Thokkottu, India","Maya Bar, Thokkottu, India",landslide,downpour,0.0,0.0,12.8157,74.85859999999998,India,IN,Karnataka
+-1,2016-07-16 00:00:00,,"Mathyali village, Jakhnidhar, Uttarakhand, India","Mathyali village, Jakhnidhar, Uttarakhand, India",rock_fall,rain,0.0,0.0,30.3351,78.5113,India,IN,Uttaranchal
+-1,2016-03-17 00:00:00,,Khelani,Khelani,landslide,continuous_rain,,,33.13810294,75.51068483999998,India,IN,Jammu and Kashmir
+-1,2016-10-03 11:00:00,11:00,"Chakki-Ka-Mor, about 10 km from Parwanoo","Chakki-Ka-Mor, about 10 km from Parwanoo",landslide,construction,0.0,0.0,30.8974,77.0588,India,IN,Himachal Pradesh
+-1,2016-08-07 00:00:00,,"Sheroora-Subardhar village,15 Km from Bhadarwah town","Sheroora-Subardhar village,15 Km from Bhadarwah town",landslide,continuous_rain,2.0,3.0,32.9834,75.6953,India,IN,Jammu and Kashmir
+-1,2016-07-17 00:00:00,,"Karcham, Himachal Pradesh, India","Karcham, Himachal Pradesh, India",landslide,unknown,1.0,0.0,31.5007,78.17579999999998,India,IN,Himachal Pradesh
+-1,2016-06-18 00:00:00,,"main road between Gulem and Loliem and Cotigao, at Baddem, Goa, India","main road between Gulem and Loliem and Cotigao, at Baddem, Goa, India",mudslide,downpour,0.0,0.0,15.0275,74.1623,India,IN,Goa
+-1,2016-08-25 00:00:00,,Mudslide near Kohima,"Near Kohima, Nagaland, India",mudslide,rain,,,25.660517,94.104931,India,IN,Nagaland
+-1,2016-07-17 09:00:00,09:00,"Railway tunnel a few kilometres from the Haridwar railway station, between Haridwar and Dehradun, Uttarakhand, India","Railway tunnel a few kilometres from the Haridwar railway station, between Haridwar and Dehradun, Uttarakhand, India",mudslide,downpour,0.0,0.0,29.9551,78.16769999999998,India,IN,Uttaranchal
+-1,2016-08-29 23:00:00,23:00,NH-05 near Chaura village,NH-05 near Chaura village,rock_fall,continuous_rain,0.0,0.0,31.5728,77.8561,India,IN,Himachal Pradesh
+-1,2016-08-04 00:00:00,,Valley of Flowers near Badrinath,Valley of Flowers near Badrinath,debris_flow,continuous_rain,0.0,0.0,30.7386,79.4954,India,IN,Uttaranchal
+-1,2016-05-01 00:00:00,,"Hayuliang, Anjaw district,Arunachal Pradesh, India","Hayuliang, Anjaw district,Arunachal Pradesh, India",landslide,downpour,0.0,0.0,28.0822,96.5316,India,IN,Arunachal Pradesh
+-1,2016-06-14 08:00:00,08:00,"lower Majakong Ward, Mokokchung, Nagaland, India","lower Majakong Ward, Mokokchung, Nagaland, India",landslide,continuous_rain,0.0,0.0,26.3185,94.5247,India,IN,Nagaland
+-1,2016-12-26 07:00:00,07:00,Fatal landslide in Banihal,"Banihal, Ramban, Jammu & Kashmir, India",landslide,unknown,1.0,0.0,33.43537575,75.19067397,India,IN,Jammu and Kashmir
+-1,2016-10-15 00:00:00,,Kalijhora,Kalijhora,rock_fall,downpour,0.0,0.0,26.9343,88.4486,India,IN,West Bengal
+-1,2016-04-19 00:00:00,,"Techahan Ward, Mon, Nagaland, India","Techahan Ward, Mon, Nagaland, India",landslide,continuous_rain,0.0,0.0,26.7223,95.0243,India,IN,Nagaland
+-1,2016-06-21 09:00:00,09:00,"Parsik Tunnel between Thane and Kalyan railway stations, India","Parsik Tunnel between Thane and Kalyan railway stations, India",landslide,downpour,0.0,0.0,19.19,73.009,India,IN,Maharashtra
+-1,2016-05-23 01:00:00,01:00,"Chakrata, Uttarakhand, India","Chakrata, Uttarakhand, India",rock_fall,rain,10.0,5.0,30.7007,77.8644,India,IN,Uttaranchal
+-1,2016-06-22 12:00:00,12:00,"Piyali Phukan Nagar, Guwahati, India","Piyali Phukan Nagar, Guwahati, India",mudslide,downpour,1.0,0.0,26.1961,91.78250000000001,India,IN,Assam
+-1,2016-11-10 17:00:00,17:00,Landslide Kills Two at Road Construction Site in Sarthal Area,"Sarthwal, Kishtar",rock_fall,construction,2.0,0.0,32.831979999999994,75.73015899999999,India,IN,Jammu and Kashmir
+-1,2016-09-02 00:00:00,,Landslide in Kullu,"Manihar Village, Kullu, India",landslide,unknown,4.0,5.0,31.956546,77.109719,India,IN,Himachal Pradesh
+-1,2016-08-07 00:00:00,,Kathua,Kathua,landslide,continuous_rain,0.0,0.0,32.4298,75.58069999999998,India,IN,Jammu and Kashmir
+-1,2016-07-16 15:00:00,15:00,"Mussoorie-Tehri bypass, near Landour, Uttarakhand, India","Mussoorie-Tehri bypass, near Landour, Uttarakhand, India",debris_flow,downpour,0.0,0.0,30.4554,78.0973,India,IN,Uttaranchal
+-1,2016-07-19 00:00:00,,"5 km off Sangam point on Aalo- Pangin road, Arunachal Pradesh, India","5 km off Sangam point on Aalo- Pangin road, Arunachal Pradesh, India",landslide,downpour,0.0,0.0,28.235,94.9612,India,IN,Arunachal Pradesh
+-1,2016-07-04 08:00:00,08:00,"Kallarakodi, Ullal, India","Kallarakodi, Ullal, India",landslide,unknown,0.0,0.0,12.8041,74.8678,India,IN,Karnataka
+-1,2016-07-14 00:00:00,,"Pub Sarania hill, South Sarania, Guwahati, Assam, India","Pub Sarania hill, South Sarania, Guwahati, Assam, India",landslide,monsoon,1.0,0.0,26.1768,91.7702,India,IN,Assam
+-1,2016-06-12 23:00:00,23:00,"NH 13 10 kilometers from Old Ziro, Arunachal Pradesh, India","NH 13 10 kilometers from Old Ziro, Arunachal Pradesh, India",landslide,downpour,0.0,0.0,27.6438,93.871,India,IN,Arunachal Pradesh
+-1,2016-07-31 00:00:00,,"NH 5 near Rampur, Uttar Pradesh, India","NH 5 near Rampur, Uttar Pradesh, India",landslide,rain,0.0,0.0,25.4941,82.5725,India,IN,Uttar Pradesh
+-1,2016-07-21 09:00:00,09:00,"NH 10 between Coronation Bridge and Sevoke Kalibari, West Bengal, India","NH 10 between Coronation Bridge and Sevoke Kalibari, West Bengal, India",landslide,rain,0.0,0.0,26.9015,88.4719,India,IN,West Bengal
+-1,2016-07-07 00:00:00,,"Imphal-Ukhrul sector of National Highway 102, Manipur, India","Imphal-Ukhrul sector of National Highway 102, Manipur, India",landslide,monsoon,0.0,0.0,25.0118,94.3136,India,IN,Manipur
+-1,2016-07-18 00:00:00,,"Gangotri Highway near Helgugad, Uttarkashi, Uttarakhand, India","Gangotri Highway near Helgugad, Uttarkashi, Uttarakhand, India",rock_fall,rain,,,30.7313,78.4358,India,IN,Uttaranchal
+-1,2016-10-15 00:00:00,,Rangpo,Rangpo,landslide,downpour,0.0,0.0,27.172,88.5292,India,IN,West Bengal
+-1,2016-03-17 00:00:00,,Batote-Doda national highway,Batote-Doda national highway,landslide,continuous_rain,,,33.13296295,75.43929097,India,IN,Jammu and Kashmir
+-1,2016-08-05 00:00:00,00:00,"Banganga-Ardhkuwari road, enroute to he cave shrine of Mata Vaishnodevi in Jammu and Kashmir’s Reasi district","Banganga-Ardhkuwari road, enroute to he cave shrine of Mata Vaishnodevi in Jammu and Kashmir’s Reasi district",landslide,downpour,5.0,8.0,33.0068,74.94549999999998,India,IN,Jammu and Kashmir
+-1,2016-08-16 00:00:00,,Landslide on Highway 87,"Highway 87, near Doa Goan, Uttarakhand",landslide,rain,0.0,0.0,29.350849,79.45126399999998,India,IN,Uttaranchal
+-1,2016-12-15 00:00:00,,Landslide at Pub Sarania Hill,"Pub Sarania Hill, Guwahati, Assam, India",landslide,unknown,1.0,0.0,26.181606,91.77204200000001,India,IN,Assam
+-1,2016-09-05 00:00:00,,Landslide in Nagaland,"Mokochung, Nagaland, India",landslide,rain,0.0,0.0,26.324724,94.514651,India,IN,Nagaland
+-1,2016-10-11 03:30:00,03:00,NH 66 at Mudaga,NH 66 at Mudaga,landslide,downpour,0.0,0.0,14.8009,74.11799999999998,India,IN,Karnataka
+-1,2016-08-15 22:00:00,22:00,Landslide in Nyugalsari,Y:31.581485 X:78.412784,landslide,rain,0.0,0.0,31.581485,78.412784,India,IN,Himachal Pradesh
+-1,2016-09-17 01:00:00,01:00,Landslide in Mizoram,"Mizoram, India",landslide,unknown,5.0,0.0,23.725943,92.7178,India,IN,Mizoram
+-1,2016-12-14 09:00:00,09:00,Landslip near Barlair,"9th Hairpin Bend, Mettupalayam-Udhagamandalam Road, near Barliar, Tamil Nadu, India",landslide,rain,0.0,0.0,11.339839,76.84110599999998,India,IN,Tamil Nadu
+-1,2016-06-15 09:00:00,09:00,"Vazhavara, Idukki, Kerala, India","Vazhavara, Idukki, Kerala, India",rock_fall,downpour,2.0,1.0,9.7967,77.06109999999998,India,IN,Kerala
+-1,2016-08-05 23:00:00,23:00,Bangapani area of Pithoragarh,Bangapani area of Pithoragarh,rock_fall,downpour,1.0,0.0,29.5866,80.2154,India,IN,Uttaranchal
+-1,2016-08-29 04:00:00,04:00,Landslide near Rehamania Hospital,"Rehamania Hospital, Mumbra Bypass, Thane, Maharashtra, India",landslide,rain,0.0,0.0,19.170539,73.022276,India,IN,Maharashtra
+-1,2016-07-16 00:00:00,,"Hoj-Potin Highway, Arunachal Pradesh, India","Hoj-Potin Highway, Arunachal Pradesh, India",mudslide,downpour,1.0,0.0,27.3034,93.804,India,IN,Arunachal Pradesh
+-1,2016-07-19 09:00:00,09:00,"12th Mile area at Jorabat, Meghalaya, India","12th Mile area at Jorabat, Meghalaya, India",landslide,unknown,0.0,1.0,26.09748244,91.8744337,India,IN,Assam
+-1,2016-10-15 00:00:00,,Namchi,Namchi,landslide,rain,0.0,0.0,27.1695,88.3664,India,IN,Sikkim
+-1,2016-07-26 23:00:00,23:00,"Zunheboto, Nagaland, India","Zunheboto, Nagaland, India",landslide,downpour,0.0,0.0,26.0101,94.5282,India,IN,Nagaland
+-1,2016-05-20 01:10:00,01:00,"Eraniel station,  Kanyakumari district, India","Eraniel station,  Kanyakumari district, India",landslide,unknown,0.0,0.0,8.2117,77.312,India,IN,Tamil Nadu
+-1,2016-07-31 11:00:00,11:00,"Parsik/ Nutan Tunnel on Central rail, near Diva, Mumbai, India","Parsik/ Nutan Tunnel on Central rail, near Diva, Mumbai, India",mudslide,downpour,0.0,0.0,19.1869,73.01999999999998,India,IN,Maharashtra
+-1,2016-06-08 22:00:00,22:00,"Srinagar-Leh highway in Shutkady near Sonamarg, Ganderbal district, Jammu and Kashmir, India","Srinagar-Leh highway in Shutkady near Sonamarg, Ganderbal district, Jammu and Kashmir, India",landslide,downpour,0.0,0.0,34.2952,75.32259999999998,India,IN,Jammu and Kashmir
+-1,2016-07-14 00:00:00,,"Noonmati Nijarapar area of the city, Guwahati, Assam, India","Noonmati Nijarapar area of the city, Guwahati, Assam, India",landslide,monsoon,1.0,0.0,26.1963,91.8074,India,IN,Assam
+-1,2016-08-07 00:00:00,,Doda-Kishtwar road,Doda-Kishtwar road,landslide,continuous_rain,0.0,0.0,33.1457,75.7964,India,IN,Jammu and Kashmir
+-1,2016-05-22 15:00:00,15:00,"Chetra Village, Dehradun, India","Chetra Village, Dehradun, India",rock_fall,rain,10.0,6.0,30.306,78.0648,India,IN,Uttaranchal
+-1,2016-06-30 22:00:00,22:00,"Didihat, Uttarakhand, India","Didihat, Uttarakhand, India",mudslide,monsoon,0.0,0.0,29.8002,80.2565,India,IN,Uttaranchal
+-1,2016-05-09 12:10:00,12:00,".5 km away from Valparai Police Station at a construction site, Valparai, Tamil Nadu, India",".5 km away from Valparai Police Station at a construction site, Valparai, Tamil Nadu, India",landslide,construction,1.0,3.0,10.3316,76.95919999999998,India,IN,Tamil Nadu
+-1,2016-06-05 23:00:00,23:00,"Kakolat Falls, Rajauli Sub-division, India","Kakolat Falls, Rajauli Sub-division, India",rock_fall,downpour,0.0,0.0,24.6997,85.6285,India,IN,Bihar
+-1,2016-08-24 00:00:00,,Landslide at Vaishno Devi Shrine,"Cave Shrine of Vaishno Devi, Jammu, India",landslide,unknown,1.0,0.0,33.029976999999995,74.948082,India,IN,Jammu and Kashmir

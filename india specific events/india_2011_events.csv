@@ -1,0 +1,157 @@
+OID,event_date,event_time,event_title,location_description,landslide_category,landslide_trigger,fatality_count,injury_count,latitude,longitude,country_name,country_code,admin_division_name
+-1,2011-02-13 00:00:00,,"Batote-Doda-Kishtwar road, at Jathi(?) and Drabshalla, Jammu and Kashmir","Batote-Doda-Kishtwar road, at Jathi(?) and Drabshalla, Jammu and Kashmir",landslide,snowfall_snowmelt,0.0,,33.1804,75.8101,India,IN,Jammu and Kashmir
+-1,2011-08-09 00:00:00,,"Mount Abu, Harna Hanuman temple","Mount Abu, Harna Hanuman temple",landslide,downpour,0.0,,24.5958,72.71689999999998,India,IN,Rajasthan
+-1,2011-06-17 23:00:00,23:00,Pankhabari and Rohini routes in Kurseong,Pankhabari and Rohini routes in Kurseong,landslide,continuous_rain,0.0,,26.84850975,88.26181744999998,India,IN,West Bengal
+-1,2011-08-28 00:00:00,,Rabale,Rabale,landslide,continuous_rain,2.0,1.0,19.1355,72.99809999999998,India,IN,Maharashtra
+-1,2011-07-09 00:00:00,,Kedarnath,Kedarnath,landslide,downpour,0.0,,30.7331,79.0685,India,IN,Uttaranchal
+-1,2011-04-17 15:00:00,15:00,"Jammu and Srinagar Natl. Hwy., Panthal, Ramban","Jammu and Srinagar Natl. Hwy., Panthal, Ramban",landslide,downpour,0.0,,33.3645,75.1999,India,IN,Jammu and Kashmir
+-1,2011-04-17 00:00:00,,"Kundial village(?) or Bopa Pull(?) of Kashtigarh(Kastigarh )(?) or Bhogal village(?), Doda district, Jammu","Kundial village(?) or Bopa Pull(?) of Kashtigarh(Kastigarh )(?) or Bhogal village(?), Doda district, Jammu",landslide,downpour,5.0,,33.1488,75.5526,India,IN,Jammu and Kashmir
+-1,2011-07-03 00:00:00,,Blocked the track between Railpathri and Baltal,Blocked the track between Railpathri and Baltal,landslide,rain,0.0,,34.1601,75.49599999999998,India,IN,Jammu and Kashmir
+-1,2011-12-10 00:00:00,,Uttarakhand ,Uttarakhand ,landslide,downpour,0.0,,29.913,79.3532,India,IN,Uttaranchal
+-1,2011-07-15 18:00:00,18:00,Itanagar/Naharlagur/Nirjuli,Itanagar/Naharlagur/Nirjuli,landslide,downpour,0.0,,27.125,93.7145,India,IN,Arunachal Pradesh
+-1,2011-08-07 00:00:00,,Manali highway near Shambal village,Manali highway near Shambal village,landslide,downpour,,,31.71456806,77.02239366,India,IN,Himachal Pradesh
+-1,2011-06-14 08:00:00,08:00,"Narvem-Pilgao Road, Bicholim","Narvem-Pilgao Road, Bicholim",landslide,downpour,0.0,,15.5935,73.94339999999998,India,IN,Goa
+-1,2011-01-11 00:00:00,,"St Inez construction site, Panaji","St Inez construction site, Panaji",landslide,construction,0.0,,15.4838,73.8164,India,IN,Goa
+-1,2011-04-19 00:00:00,,"Gudder village(?), Kulgam district, Jammu and Kashmir","Gudder village(?), Kulgam district, Jammu and Kashmir",landslide,downpour,0.0,,33.5808,74.90349999999998,India,IN,Jammu and Kashmir
+-1,2011-06-29 00:00:00,,National Highway leading to Yamunotri from Dehradun,National Highway leading to Yamunotri from Dehradun,landslide,downpour,,,30.81507336,78.2242533,India,IN,Uttaranchal
+-1,2011-06-16 00:00:00,,Munjur near Mettupalayam,Munjur near Mettupalayam,landslide,rain,0.0,,11.2993,76.9354,India,IN,Tamil Nadu
+-1,2011-07-22 00:00:00,,Heibok Hills,Heibok Hills,landslide,downpour,0.0,,24.7992,93.948,India,IN,Manipur
+-1,2011-07-21 00:00:00,,"Garhwal, Uttarakhand","Garhwal, Uttarakhand",landslide,rain,1.0,,30.1665,78.1123,India,IN,Uttaranchal
+-1,2011-07-15 18:00:00,18:00,Rahni,Rahni,landslide,downpour,1.0,,32.3491,77.2181,India,IN,Himachal Pradesh
+-1,2011-08-05 00:00:00,,Itanagar,Itanagar,landslide,downpour,0.0,,27.1034,93.6885,India,IN,Arunachal Pradesh
+-1,2011-07-20 00:00:00,,National Highway 31A in West Bengal's Darjeeling district,National Highway 31A in West Bengal's Darjeeling district,landslide,rain,0.0,,27.1141,88.4658,India,IN,Sikkim
+-1,2011-05-31 00:00:00,,"Kulamavu region, Kerala","Kulamavu region, Kerala",landslide,downpour,0.0,,9.8012,76.90059999999998,India,IN,Kerala
+-1,2011-05-31 14:00:00,14:00,"Roads between Tamei(Tamma?), Kangpokpi and Chalwa, Manipur","Roads between Tamei(Tamma?), Kangpokpi and Chalwa, Manipur",landslide,continuous_rain,0.0,,25.1555,93.8474,India,IN,Manipur
+-1,2011-07-22 00:00:00,,Manipur,Manipur,landslide,downpour,0.0,,24.3527,94.3429,India,IN,Manipur
+-1,2011-10-17 00:00:00,,"Vannappuram, Kerala,","Vannappuram, Kerala,",landslide,downpour,1.0,,9.9903,76.7898,India,IN,Kerala
+-1,2011-07-06 00:00:00,,"Gangortri-Rishikesh highway, at Narendranagar in Tehri district of Uttarakhand","Gangortri-Rishikesh highway, at Narendranagar in Tehri district of Uttarakhand",landslide,downpour,0.0,,30.3214,78.03189999999998,India,IN,Uttaranchal
+-1,2011-06-07 00:00:00,,"road to Badrinath shrine, Uttarakhand","road to Badrinath shrine, Uttarakhand",landslide,downpour,0.0,,30.5319,79.3541,India,IN,Uttaranchal
+-1,2011-07-02 18:00:00,18:00,"National Highway 66, connecting Kerala and Karnataka","National Highway 66, connecting Kerala and Karnataka",landslide,rain,0.0,,13.1819,76.1147,India,IN,Karnataka
+-1,2011-02-16 18:00:00,18:00,"near Digdol, Jammu-Srinagar hwy, Jammu and Kashmir","near Digdol, Jammu-Srinagar hwy, Jammu and Kashmir",landslide,downpour,0.0,,33.3308,75.1774,India,IN,Jammu and Kashmir
+-1,2011-08-11 00:00:00,,Jammu-Srinagar National Highway in Jammu City,Jammu-Srinagar National Highway in Jammu City,landslide,downpour,0.0,,32.7327,74.85559999999998,India,IN,Jammu and Kashmir
+-1,2011-08-07 00:00:00,,"Panthal, Jammu-Srinagar National Highway, between Kashmir and the rest of the country","Panthal, Jammu-Srinagar National Highway, between Kashmir and the rest of the country",landslide,downpour,0.0,,33.0271,75.0018,India,IN,Jammu and Kashmir
+-1,2011-06-27 00:00:00,,Madikeri-Mangalore highway,Madikeri-Mangalore highway,landslide,rain,0.0,,12.6771,75.2565,India,IN,Karnataka
+-1,2011-07-17 00:00:00,,West Bengal-Sikkim at highway Rambi,West Bengal-Sikkim at highway Rambi,landslide,rain,,,26.99195749,88.42280920999998,India,IN,West Bengal
+-1,2011-07-09 00:00:00,,Yamunotri,Yamunotri,landslide,downpour,0.0,,31.0188,78.41289999999998,India,IN,Uttaranchal
+-1,2011-08-12 00:00:00,,"The Chardham yatra, shrines of Badrinath, Kedarnath, Gangotri, and Yamunotri","The Chardham yatra, shrines of Badrinath, Kedarnath, Gangotri, and Yamunotri",landslide,rain,0.0,,29.9121,78.1723,India,IN,Uttaranchal
+-1,2011-06-29 00:00:00,,"Manali-Leh road, between Mari and Rohtang","Manali-Leh road, between Mari and Rohtang",landslide,continuous_rain,0.0,,32.4318,77.21469999999998,India,IN,Himachal Pradesh
+-1,2011-11-03 00:00:00,,"Palani-Kodaikanal Ghat road, Kodaikanal","Palani-Kodaikanal Ghat road, Kodaikanal",landslide,downpour,0.0,,10.2445,77.5146,India,IN,Tamil Nadu
+-1,2011-06-07 09:00:00,09:00,"Rishikesh-Badrinath hwy., near Sirobgarh(Sirobagad), Rudraprayag district, Uttarakhand","Rishikesh-Badrinath hwy., near Sirobgarh(Sirobagad), Rudraprayag district, Uttarakhand",landslide,downpour,0.0,,30.2414,78.908,India,IN,Uttaranchal
+-1,2011-08-16 08:00:00,08:00,"Garo Hills, Tura","Garo Hills, Tura",landslide,downpour,6.0,,25.5144,90.2167,India,IN,Meghalaya
+-1,2011-02-16 18:00:00,18:00,"near Ramban, Jammu-Srinagar hwy, Jammu and Kashmir","near Ramban, Jammu-Srinagar hwy, Jammu and Kashmir",landslide,downpour,0.0,,33.2609,75.244,India,IN,Jammu and Kashmir
+-1,2011-02-25 00:00:00,09:00,near miss,"road near Manali, Kullu",rock_fall,continuous_rain,0.0,0.0,32.18685848,77.17659767,India,IN,Himachal Pradesh
+-1,2011-08-06 22:00:00,22:00,Manali highway near Hanogi temple in Mandi,Manali highway near Hanogi temple in Mandi,landslide,continuous_rain,,,31.69137979,77.13222306,India,IN,Himachal Pradesh
+-1,2011-08-07 07:00:00,07:00,On the Manali highway near Mandi,On the Manali highway near Mandi,landslide,downpour,0.0,,31.7083,76.9316,India,IN,Himachal Pradesh
+-1,2011-07-29 00:00:00,,Uttar Pradesh,Uttar Pradesh,landslide,downpour,6.0,,27.5862,80.1306,India,IN,Uttar Pradesh
+-1,2011-06-14 00:00:00,,Road blocked near Rani Nallah,The Leh-Manali hwy near Rani Nallah,landslide,downpour,0.0,,32.36079826,77.23083056,India,IN,Himachal Pradesh
+-1,2011-08-06 09:00:00,09:00,Kanamala in Erumeli Panchayat,Kanamala in Erumeli Panchayat,landslide,downpour,,,9.49739318,76.86963750000001,India,IN,Kerala
+-1,2011-06-28 00:00:00,,"Ruzapfu valley, Kikruma Village, Phek District, Nagaland","Ruzapfu valley, Kikruma Village, Phek District, Nagaland",landslide,downpour,0.0,,25.6682,94.1099,India,IN,Nagaland
+-1,2011-10-15 00:00:00,,"Palani, Dindigul district","Palani, Dindigul district",landslide,downpour,0.0,,10.4497,77.5206,India,IN,Tamil Nadu
+-1,2011-07-25 08:00:00,08:00,"Manali-Leh road, rohtang Pass","Manali-Leh road, rohtang Pass",landslide,downpour,0.0,,32.1896,77.187,India,IN,Himachal Pradesh
+-1,2011-07-07 00:00:00,,Maram (80 km north of Imphal),Maram (80 km north of Imphal),landslide,rain,0.0,,25.4191,94.1079,India,IN,Manipur
+-1,2011-09-06 08:00:00,08:00,NH 37 at Awang Khul ,NH 37 at Awang Khul ,landslide,rain,3.0,,24.808,93.117,India,IN,Assam
+-1,2011-08-23 00:00:00,00:00,"Samathang, Sikkim","Samathang, Sikkim",landslide,downpour,5.0,,27.13862165,88.22551799,India,IN,Sikkim
+-1,2011-06-17 00:00:00,,"Nathpa village, Kinnaur District, Himachal Pradesh","Nathpa village, Kinnaur District, Himachal Pradesh",landslide,downpour,0.0,,31.5639,77.97979999999998,India,IN,Himachal Pradesh
+-1,2011-06-29 00:00:00,,"Rishikesh-Kedarnath national highway, Sirobagad","Rishikesh-Kedarnath national highway, Sirobagad",landslide,downpour,0.0,,30.2416,78.8996,India,IN,Uttaranchal
+-1,2011-08-13 09:00:00,09:00,"Manali-Leh highway, Rohtang pass","Manali-Leh highway, Rohtang pass",landslide,downpour,2.0,,31.7077,76.93129999999998,India,IN,Himachal Pradesh
+-1,2011-06-21 00:00:00,,"Lasumi village in Phek district, Kohima","Lasumi village in Phek district, Kohima",landslide,rain,,,25.51614662,94.2341227,India,IN,Nagaland
+-1,2011-02-13 22:00:00,22:00,"trail between Adh Kuwari(Adhkuwari) temple and Shri Mata Vaishno Devi Cave Shrine, Trikuta Hills(?), near Katra, Reasi, Jammu and Kashmir","trail between Adh Kuwari(Adhkuwari) temple and Shri Mata Vaishno Devi Cave Shrine, Trikuta Hills(?), near Katra, Reasi, Jammu and Kashmir",landslide,downpour,0.0,,33.0165,74.9437,India,IN,Jammu and Kashmir
+-1,2011-05-31 18:00:00,18:00,"Chhatanga(?) village on Rishikesh-Yamunotri highway, Uttarkashi ","Chhatanga(?) village on Rishikesh-Yamunotri highway, Uttarkashi ",landslide,rain,1.0,,30.4783,78.2741,India,IN,Uttaranchal
+-1,2011-05-24 00:00:00,,"Silchar-Haflong rd., at Reko(Rekha )(?), near Harangajao, Barail Hills, Assam","Silchar-Haflong rd., at Reko(Rekha )(?), near Harangajao, Barail Hills, Assam",complex,downpour,0.0,,25.0888,92.8551,India,IN,Assam
+-1,2011-09-30 00:00:00,,Mangan : The slide which occurred at Thingchim around 18 kilometers from Mangan towards Gangtok has disrupted the Mangan-Gangtok traffic again. The s*,,landslide,unknown,0.0,,27.5161,88.5575,India,IN,Sikkim
+-1,2011-07-06 00:00:00,,"National Highway 53, Sinam Khul (near Kotlen; ~25 km from Imphal)","National Highway 53, Sinam Khul (near Kotlen; ~25 km from Imphal)",landslide,downpour,6.0,,24.8063,93.9482,India,IN,Manipur
+-1,2011-06-29 00:00:00,,Several roads in Uttarakhand,Several roads in Uttarakhand,landslide,downpour,10.0,,30.0667,79.0193,India,IN,Uttaranchal
+-1,2011-06-29 00:00:00,,"Portions of NH 39, Connectin Manipur with Assam via Nagaland","Portions of NH 39, Connectin Manipur with Assam via Nagaland",landslide,downpour,0.0,,25.5125,93.3613,India,IN,Assam
+-1,2011-07-09 00:00:00,,Gangotri,Gangotri,landslide,downpour,0.0,,30.7652,78.5925,India,IN,Uttaranchal
+-1,2011-08-07 01:00:00,01:00,Gumma on Pathankot-Mandi national highway,Gumma on Pathankot-Mandi national highway,landslide,downpour,0.0,,31.2403,77.92579999999998,India,IN,Himachal Pradesh
+-1,2011-08-15 00:00:00,,"East Kameng, Arunachal Pradesh","East Kameng, Arunachal Pradesh",landslide,downpour,0.0,,27.4888,93.0153,India,IN,Arunachal Pradesh
+-1,2011-02-13 23:00:00,23:00,"road between Rajouri(Rajauri) and Poonch(Punch), Jammu and Kashmir","road between Rajouri(Rajauri) and Poonch(Punch), Jammu and Kashmir",landslide,downpour,0.0,,33.577,74.1872,India,IN,Jammu and Kashmir
+-1,2011-02-13 00:00:00,,"Srinagar-Jammu Natl. Hwy., at Panthal, Srinagar, Jammu and Kashmir","Srinagar-Jammu Natl. Hwy., at Panthal, Srinagar, Jammu and Kashmir",landslide,rain,,,33.33875958,75.19210609999999,India,IN,Jammu and Kashmir
+-1,2011-07-21 00:00:00,,"Kumaon, Uttarakhand","Kumaon, Uttarakhand",landslide,rain,1.0,,29.7334,79.6367,India,IN,Uttaranchal
+-1,2011-05-31 00:00:00,,"road to Yamunotri shrine, Uttarakashi","road to Yamunotri shrine, Uttarakashi",landslide,rain,0.0,,30.9206,78.3276,India,IN,Uttaranchal
+-1,2011-06-29 00:00:00,,"National Highway leading to Gangotri, from Dehradun","National Highway leading to Gangotri, from Dehradun",landslide,downpour,0.0,,30.7666,78.7963,India,IN,Uttaranchal
+-1,2011-06-30 00:00:00,,"Pauri-Safdarkhal road, blocked at Khundadhar","Pauri-Safdarkhal road, blocked at Khundadhar",landslide,downpour,0.0,,30.15,78.7753,India,IN,Uttaranchal
+-1,2011-06-17 19:30:00,19:00,"National HWY 31A, Birik (cut off Sikkim)","National HWY 31A, Birik (cut off Sikkim)",mudslide,rain,0.0,,27.4885,88.44509999999998,India,IN,Sikkim
+-1,2011-08-07 00:00:00,,"Sainj, Rishikesh-Gangotri National Highway","Sainj, Rishikesh-Gangotri National Highway",landslide,downpour,0.0,,31.0766,77.39159999999998,India,IN,Himachal Pradesh
+-1,2011-07-19 00:00:00,,Kishtwar,Kishtwar,landslide,rain,3.0,,33.6917,76.0412,India,IN,Jammu and Kashmir
+-1,2011-07-17 00:30:00,00:00,At the Talgaon cutting between Sindhudurg and Kudal section of the Konkan Railway,At the Talgaon cutting between Sindhudurg and Kudal section of the Konkan Railway,landslide,downpour,0.0,,15.8513,73.8161,India,IN,Maharashtra
+-1,2011-06-08 00:00:00,,"Batote-Doda Highway, Ramgarh(?), Baggar(Bagger)(?) area, Doda district, Jammu and Kashmir","Batote-Doda Highway, Ramgarh(?), Baggar(Bagger)(?) area, Doda district, Jammu and Kashmir",landslide,downpour,4.0,,33.1289,75.4325,India,IN,Jammu and Kashmir
+-1,2011-07-16 00:00:00,,Mebua (8 km from Seppa),Mebua (8 km from Seppa),landslide,downpour,0.0,,27.2743,92.9064,India,IN,Arunachal Pradesh
+-1,2011-08-30 00:00:00,,Pomendi cutting near Ratnagiri,Pomendi cutting near Ratnagiri,landslide,continuous_rain,0.0,0.0,17.4303,73.50969999999998,India,IN,Maharashtra
+-1,2011-07-29 00:00:00,,"Maram, Manipur","Maram, Manipur",landslide,rain,0.0,,25.4192,94.108,India,IN,Manipur
+-1,2011-06-17 00:00:00,,"Angod, Mapusa","Angod, Mapusa",landslide,rain,0.0,,15.5931,73.81189999999998,India,IN,Goa
+-1,2011-03-19 00:00:00,,"Jammu-Srinagar hwy, Panthal, Ramban, Jammu and Kashmir","Jammu-Srinagar hwy, Panthal, Ramban, Jammu and Kashmir",landslide,downpour,,,33.3390327,75.1916877,India,IN,Jammu and Kashmir
+-1,2011-08-13 08:00:00,08:00,"Chumukedima, Dimapur","Chumukedima, Dimapur",mudslide,downpour,0.0,,25.7713,93.8067,India,IN,Nagaland
+-1,2011-04-06 00:00:00,,"Latiefabad(?) and Khawar(Kawhar)(?) hamlets, Sheeri(?) area, Baramulla district","Latiefabad(?) and Khawar(Kawhar)(?) hamlets, Sheeri(?) area, Baramulla district",landslide,downpour,0.0,,34.2101,74.34449999999998,India,IN,Jammu and Kashmir
+-1,2011-03-22 00:00:00,,"road from other districts to Hawai(Tawai?) which is  on Lojit river, near Hayuliang,  Anjaw district, Arunachal Pradesh","road from other districts to Hawai(Tawai?) which is  on Lojit river, near Hayuliang,  Anjaw district, Arunachal Pradesh",landslide,downpour,0.0,,28.0791,96.5242,India,IN,Arunachal Pradesh
+-1,2011-07-19 00:00:00,,"Itanagar (one near Pachali power house, one near Heema Hospital, and one nearRomik Colony at P Sector)","Itanagar (one near Pachali power house, one near Heema Hospital, and one nearRomik Colony at P Sector)",landslide,downpour,3.0,,27.1032,93.6884,India,IN,Arunachal Pradesh
+-1,2011-02-13 00:00:00,,"Srinagar-Jammu Natl. Hwy., at Digdole(Digdol)(9 km south of Panthal), Srinagar, Jammu and Kashmir","Srinagar-Jammu Natl. Hwy., at Digdole(Digdol)(9 km south of Panthal), Srinagar, Jammu and Kashmir",landslide,snowfall_snowmelt,0.0,,33.3037,75.18269999999998,India,IN,Jammu and Kashmir
+-1,2011-08-11 04:30:00,04:00,On circular road near Panjtirthi,On circular road near Panjtirthi,landslide,rain,1.0,,32.737,74.876,India,IN,Jammu and Kashmir
+-1,2011-07-10 00:00:00,,Mandi district,Mandi district,landslide,downpour,0.0,,31.7099,76.933,India,IN,Himachal Pradesh
+-1,2011-06-20 20:30:00,20:00,"Birik on NH31A, Kalimpong","Birik on NH31A, Kalimpong",landslide,rain,0.0,,27.0638,88.4659,India,IN,West Bengal
+-1,2011-08-27 00:00:00,,"Shakti Nagar, New Delhi","Shakti Nagar, New Delhi",landslide,downpour,1.0,,28.6809,77.1958,India,IN,Delhi
+-1,2011-07-22 00:00:00,,"Konkan Railway, between Sindhudurg and Kudal","Konkan Railway, between Sindhudurg and Kudal",landslide,downpour,0.0,,16.1078,73.7167,India,IN,Maharashtra
+-1,2011-06-20 00:00:00,,Mokokchung,Mokokchung,landslide,downpour,0.0,,26.3186,94.5121,India,IN,Nagaland
+-1,2011-08-12 00:00:00,,Uttarakhand and the Uttar Pradesh,Uttarakhand and the Uttar Pradesh,landslide,rain,11.0,,28.8665,79.5682,India,IN,Uttaranchal
+-1,2011-07-09 00:00:00,,Badrinath,Badrinath,landslide,downpour,0.0,,30.7412,79.4929,India,IN,Uttaranchal
+-1,2011-08-27 00:00:00,,Basohli-Bani road,Basohli-Bani road,landslide,downpour,0.0,0.0,32.5764,75.84659999999998,India,IN,Jammu and Kashmir
+-1,2011-06-17 00:00:00,,"St Mary's Hill, 3 km from Kurseong, West Bengal","St Mary's Hill, 3 km from Kurseong, West Bengal",mudslide,downpour,4.0,,26.88,88.28,India,IN,West Bengal
+-1,2011-06-14 00:00:00,,Coastal Karnataka,Coastal Karnataka,landslide,downpour,0.0,,14.0354,74.6624,India,IN,Karnataka
+-1,2011-06-23 23:30:00,23:00,Villages surrounding the West Sikkim district of ,Villages surrounding the West Sikkim district of ,landslide,downpour,16.0,,27.2879,88.2579,India,IN,Sikkim
+-1,2011-08-07 00:00:00,,"Digdol, Jammu-Srinagar National Highway, between Kashmir and the rest of the country","Digdol, Jammu-Srinagar National Highway, between Kashmir and the rest of the country",landslide,downpour,0.0,,33.4406,75.1996,India,IN,Jammu and Kashmir
+-1,2011-07-24 12:30:00,12:00,NH 37,NH 37,landslide,downpour,0.0,,26.5836,93.0038,India,IN,Assam
+-1,2011-07-25 00:00:00,,Manipur,Manipur,landslide,downpour,0.0,,24.6869,93.9157,India,IN,Manipur
+-1,2011-06-02 00:00:00,,"Munnar, Idukki district, Kerala","Munnar, Idukki district, Kerala",landslide,downpour,0.0,,10.0838,77.06959999999998,India,IN,Kerala
+-1,2011-02-23 00:00:00,,"Rishikesh-Badrinath national highway to Rudraprayag, Chamoli, and Badrinath, Uttarakhand","Rishikesh-Badrinath national highway to Rudraprayag, Chamoli, and Badrinath, Uttarakhand",landslide,downpour,0.0,,30.4749,79.22929999999998,India,IN,Uttaranchal
+-1,2011-06-02 00:00:00,,"Idukki taluk, Kerala","Idukki taluk, Kerala",landslide,downpour,0.0,,9.8306,76.94079999999998,India,IN,Kerala
+-1,2011-07-12 00:00:00,,the Ridge in downtown Shimla,the Ridge in downtown Shimla,landslide,downpour,,,31.10587659,77.17798484999999,India,IN,Himachal Pradesh
+-1,2011-07-01 00:00:00,,NH-61 between Botsa and Chiechama,NH-61 between Botsa and Chiechama,landslide,downpour,0.0,,25.8782,94.1739,India,IN,Nagaland
+-1,2011-07-10 00:00:00,,Nalupani area in Uttarkashi district,Nalupani area in Uttarkashi district,landslide,downpour,0.0,,30.7333,78.43989999999998,India,IN,Uttaranchal
+-1,2011-06-29 00:00:00,,"Manali-Rohtang road, at Raninalah, Himachal Pradesh","Manali-Rohtang road, at Raninalah, Himachal Pradesh",landslide,continuous_rain,0.0,,32.2282,77.1898,India,IN,Himachal Pradesh
+-1,2011-02-24 00:00:00,,"Jammu-Srinagar National Highway, Digdol area, Jammu and Kashmir","Jammu-Srinagar National Highway, Digdol area, Jammu and Kashmir",landslide,downpour,0.0,,33.3307,75.1772,India,IN,Jammu and Kashmir
+-1,2011-07-11 00:00:00,,Highways leading to Badrinath and Gangotri,Highways leading to Badrinath and Gangotri,landslide,downpour,0.0,,30.506,79.1127,India,IN,Uttaranchal
+-1,2011-09-04 00:30:00,00:00,"Kashedi ghat,  Raigad  Maharashtra (used Raigad Fort for lat lon)","Kashedi ghat,  Raigad  Maharashtra (used Raigad Fort for lat lon)",landslide,rain,0.0,,17.9031,73.43609999999998,India,IN,Maharashtra
+-1,2011-08-29 12:30:00,12:00,the 10-storeyed Hill View building the 10-storeyed Hill View building,the 10-storeyed Hill View building the 10-storeyed Hill View building,landslide,downpour,1.0,3.0,18.9774,72.81019999999998,India,IN,Maharashtra
+-1,2011-08-07 00:00:00,,Kottayam,Kottayam,landslide,downpour,1.0,,9.5988,76.52889999999998,India,IN,Kerala
+-1,2011-06-27 00:00:00,,"Karnataka coast, Mangalore","Karnataka coast, Mangalore",landslide,downpour,0.0,,12.9141,74.85599999999998,India,IN,Karnataka
+-1,2011-07-19 00:00:00,,200 meters from Teesta Bridge towards Siliguri,200 meters from Teesta Bridge towards Siliguri,landslide,rain,0.0,,27.05374234,88.42572376000001,India,IN,West Bengal
+-1,2011-08-07 00:00:00,,"The Rishikesh-Gangotri national highway, Sainj","The Rishikesh-Gangotri national highway, Sainj",landslide,rain,0.0,,31.0766,77.3913,India,IN,Himachal Pradesh
+-1,2011-06-02 00:00:00,,"Peermade(Pīrmed), Idukki district, Kerala","Peermade(Pīrmed), Idukki district, Kerala",landslide,downpour,0.0,,9.5207,77.0198,India,IN,Kerala
+-1,2011-07-08 00:00:00,,Lambagad,Lambagad,landslide,downpour,0.0,,30.6509,79.5192,India,IN,Uttaranchal
+-1,2011-06-29 00:00:00,,National highway leading to Kedarnath,National highway leading to Kedarnath,landslide,downpour,,,30.676294820000003,79.04191790999998,India,IN,Uttaranchal
+-1,2011-08-06 00:00:00,,"Pallippady in Koruthode panchayat, Cholathadam in Poonjar Thekkekkara Pallippady in Koruthode panchayat and Cholathadam in Poonjar Thekkekkara panchay","Pallippady in Koruthode panchayat, Cholathadam in Poonjar Thekkekkara Pallippady in Koruthode panchayat and Cholathadam in Poonjar Thekkekkara panchayat",landslide,downpour,0.0,,9.4237,76.9371,India,IN,Kerala
+-1,2011-05-22 00:00:00,,"Kaiphundai(?)-Tousem(in Assam) road, Tamenglong district, Manipur","Kaiphundai(?)-Tousem(in Assam) road, Tamenglong district, Manipur",landslide,downpour,0.0,,25.0672,93.4093,India,IN,Manipur
+-1,2011-08-07 00:00:00,,Rishikesh- Gangotri national highway in Maneri area of Uttarkashi district,Rishikesh- Gangotri national highway in Maneri area of Uttarkashi district,landslide,downpour,0.0,,15.7067,73.9551,India,IN,Maharashtra
+-1,2011-03-19 00:00:00,,"Jammu-Srinagar hwy, Digdol, Ramban, Jammu and Kashmir","Jammu-Srinagar hwy, Digdol, Ramban, Jammu and Kashmir",landslide,downpour,0.0,,33.3308,75.1773,India,IN,Jammu and Kashmir
+-1,2011-07-08 00:00:00,,Between Manali and Rohtang,Between Manali and Rohtang,landslide,rain,0.0,,30.9209,77.0206,India,IN,Himachal Pradesh
+-1,2011-06-19 00:00:00,,"Cuddegal in Sanvordem, outside the mining lease area","Cuddegal in Sanvordem, outside the mining lease area",landslide,downpour,0.0,,15.2932,74.1447,India,IN,Goa
+-1,2011-03-05 00:00:00,,"Kullu-Manali rd, Himachal Pradesh","Kullu-Manali rd, Himachal Pradesh",landslide,downpour,0.0,,32.0996,77.1586,India,IN,Himachal Pradesh
+-1,2011-08-27 00:00:00,,Kathua-Billawar road,Kathua-Billawar road,landslide,downpour,0.0,0.0,32.6188,75.35039999999998,India,IN,Jammu and Kashmir
+-1,2011-08-10 00:00:00,,Chardham yatra,Chardham yatra,landslide,rain,0.0,,30.2828,78.3041,India,IN,Uttaranchal
+-1,2011-06-01 23:00:00,23:00,"Kottayam-Kattapana road, at Ellapara(Elappara) village, Idukki, Kerala","Kottayam-Kattapana road, at Ellapara(Elappara) village, Idukki, Kerala",landslide,downpour,0.0,,9.6326,76.9792,India,IN,Kerala
+-1,2011-08-08 00:00:00,,"Govindghat, on the Rishikesh-Badrinath highway","Govindghat, on the Rishikesh-Badrinath highway",landslide,downpour,0.0,,30.6521,79.5566,India,IN,Uttaranchal
+-1,2011-03-19 00:00:00,,"Jammu-Srinagar hwy, Sheeri(?), Ramban, Jammu and Kashmir","Jammu-Srinagar hwy, Sheeri(?), Ramban, Jammu and Kashmir",landslide,downpour,0.0,,33.2466,75.1611,India,IN,Jammu and Kashmir
+-1,2011-04-17 00:00:00,,"Shanna(?), Jammu province","Shanna(?), Jammu province",landslide,downpour,1.0,,33.2599,75.88859999999998,India,IN,Jammu and Kashmir
+-1,2011-06-29 00:00:00,,"Almora-Pithoragarh road, between Makrau and Thiari","Almora-Pithoragarh road, between Makrau and Thiari",landslide,downpour,0.0,,29.607,79.9298,India,IN,Uttaranchal
+-1,2011-06-17 04:00:00,04:00,Near Nivar station in the Ratnagiri district of Maharashtra,Near Nivar station in the Ratnagiri district of Maharashtra,landslide,downpour,0.0,,17.0032,73.3572,India,IN,Maharashtra
+-1,2011-07-11 09:00:00,09:00,"NH-61, 1 km before reaching Botsa","NH-61, 1 km before reaching Botsa",landslide,downpour,0.0,,25.6703,94.1095,India,IN,Nagaland
+-1,2011-07-08 00:00:00,,Manali-Leh highway,Manali-Leh highway,landslide,rain,0.0,,32.3237,77.1935,India,IN,Himachal Pradesh
+-1,2011-03-03 23:00:00,23:00,"Srawan village(?), Batote-Doda-Kishtwar road, Kishtwar district","Srawan village(?), Batote-Doda-Kishtwar road, Kishtwar district",landslide,downpour,1.0,,33.2257,75.6695,India,IN,Jammu and Kashmir
+-1,2011-07-12 17:15:00,17:00,Between Kasara and Igatpuri,Between Kasara and Igatpuri,landslide,rain,0.0,,19.6699,73.5111,India,IN,Maharashtra
+-1,2011-06-02 00:00:00,,"Thodpuzha(Thodupuzha) municipality, Idukki, Kerala","Thodpuzha(Thodupuzha) municipality, Idukki, Kerala",landslide,downpour,0.0,,9.8721,76.7046,India,IN,Kerala
+-1,2011-08-12 00:00:00,,East Kameng district in Arunachal Pradesh bordering China,East Kameng district in Arunachal Pradesh bordering China,landslide,rain,0.0,,27.44,92.2833,India,IN,Arunachal Pradesh
+-1,2011-02-07 00:00:00,,"Jammu-Srinagar highway, Pathal area, Ramban district, Jammu and Kashmir","Jammu-Srinagar highway, Pathal area, Ramban district, Jammu and Kashmir",landslide,downpour,,,33.35406635,75.17240669,India,IN,Jammu and Kashmir
+-1,2011-08-08 00:00:00,,"Chhatanga area; Helkugad; and Netala, all on the Rishikesh-Yamunotri National Highway","Chhatanga area; Helkugad; and Netala, all on the Rishikesh-Yamunotri National Highway",landslide,downpour,0.0,,30.2258,78.3755,India,IN,Uttaranchal
+-1,2011-06-28 00:00:00,,"Ikou-Gangpijang road, near: Ikou, Saikul, and Gangpijang; Imphal India","Ikou-Gangpijang road, near: Ikou, Saikul, and Gangpijang; Imphal India",landslide,rain,,,25.03561729,94.0144205,India,IN,Manipur
+-1,2011-04-17 00:00:00,,"Khadpora(?), Kandi area(?) on the outskirts of the Baramulla town, Jammu and Kashmir","Khadpora(?), Kandi area(?) on the outskirts of the Baramulla town, Jammu and Kashmir",landslide,downpour,0.0,,34.1802,74.2718,India,IN,Jammu and Kashmir
+-1,2011-06-09 00:00:00,,"Baglihar Dam, on river Chenab, Chanderkote in Banihal, Ramban , Jammu and Kashmir","Baglihar Dam, on river Chenab, Chanderkote in Banihal, Ramban , Jammu and Kashmir",landslide,downpour,1.0,,33.1617,75.32779999999998,India,IN,Jammu and Kashmir
+-1,2011-07-29 00:00:00,,Kedarnath yatra,Kedarnath yatra,landslide,downpour,0.0,,30.012,78.197,India,IN,Uttaranchal
+-1,2011-09-28 00:00:00,,NH55 at Tindharia,NH55 at Tindharia,landslide,rain,0.0,0.0,26.8545,88.33719999999998,India,IN,West Bengal
+-1,2011-09-25 00:00:00,,"Singamari, Darhelling, West Bengal","Singamari, Darhelling, West Bengal",landslide,downpour,0.0,,27.0605,88.25499999999998,India,IN,West Bengal
+-1,2011-07-21 00:00:00,,"Chamoli , Uttarakhand","Chamoli , Uttarakhand",landslide,rain,1.0,,30.4043,79.3318,India,IN,Uttaranchal
+-1,2011-05-31 14:30:00,14:00,"Gaoilung(Gadailong) village(?), Ward 4(?), Tamenglong, Manipur","Gaoilung(Gadailong) village(?), Ward 4(?), Tamenglong, Manipur",landslide,downpour,2.0,,24.8286,93.5935,India,IN,Manipur
+-1,2011-08-18 00:00:00,, Botsa  and Chiechama, Botsa  and Chiechama,landslide,monsoon,0.0,,25.83,94.13,India,IN,Nagaland
+-1,2011-08-25 00:00:00,,"Hee-Khola, Sikkim","Hee-Khola, Sikkim",landslide,downpour,2.0,,27.7344,88.63299999999998,India,IN,Sikkim
+-1,2011-07-03 00:00:00,,South of Kashmir,South of Kashmir,landslide,downpour,0.0,,34.1491,76.82599999999998,India,IN,Jammu and Kashmir
+-1,2011-03-01 15:00:00,15:00,"Shetani Nallah(?), Jammu-Srinagar National Highway, Jammu and Kashmir","Shetani Nallah(?), Jammu-Srinagar National Highway, Jammu and Kashmir",landslide,downpour,0.0,,33.2477,75.1919,India,IN,Jammu and Kashmir
+-1,2011-09-23 00:00:00,,"Maighuli, Guwahati, Meghalaya","Maighuli, Guwahati, Meghalaya",landslide,downpour,4.0,,26.1548,91.7351,India,IN,Assam

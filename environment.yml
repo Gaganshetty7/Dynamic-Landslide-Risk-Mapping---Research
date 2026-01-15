@@ -1,0 +1,11 @@
+name: landslide37
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - cupy
+  - notebook
+  - geopandas
+  - dask
+  - seaborn
+prefix: C:\Users\gagan\miniconda3\envs\landslide37
